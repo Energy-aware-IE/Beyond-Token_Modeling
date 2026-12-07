@@ -1,0 +1,71 @@
+# Override of config/analysis/energy_model.yaml for the BFCL serving grid (ICS 2027 RQ4; decisions
+# register 2026-11-17). Use: energy-model --config-override config/analysis/energy_model_bfcl.yaml
+#   --runs-root <DATA_ROOT>/outputs/runs
+#   --output-dir data/energy_model/<date>_bfcl
+# B3_bfcl_grid ran in the user's the cluster workspace (<RUNS_ROOT>) and was copied
+# to the analysis filesystem (a second data root): BFCL v4 pycall / fc, BF16, bf16 KV, 3 x 3 serving grid (Qwen 6), MFU on,
+# 3 repetitions. Fitted alone here; the transfer test (frozen IE coefficients) is scripts/bfcl_transfer.py.
+studies:
+  - study: B3_bfcl_grid
+    tasks: []
+    client_protocol: post
+    reason: >-
+      BFCL function calling on B0's serving grid for RQ4 (equation, serving effects and trade-offs on a
+      second structured-output task with a similar token profile).
+    decided: 2026-11-17
+idle_power:
+  _target_: energy_ie_llm.analysis.energy_model.static_power.IdlePowerJsonReader
+  roots:
+    B3_bfcl_grid: <DATA_ROOT>/repo/data/energy_model/2026-11-18_bfcl/analysis
+mfu_details:
+  reader:
+    _target_: energy_ie_llm.analysis.energy_model.mfu_windows.VllmLogMfuReader
+  ladder_windows: switched_on
+# BFCL's two protocols replace the IE formats: pycall is the reference.
+mechanism:
+  formats:
+    reference_format: pycall/none
+# Ladder on BFCL alone: the IE ladder's rungs up to the final rung L4c-a (decisions register 2026-11-17),
+# a protocol shift (fc vs pycall per generated token) instead of the IE format / backend shifts, and the
+# literature baselines. Same term definitions as config/analysis/energy_model.yaml.
+static_split_rungs: ["L3 KV reads (H8)"]
+terms:
+  intercept: &intercept {_target_: energy_ie_llm.analysis.energy_model.features.Intercept}
+  requests: &requests {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: n_requests}
+  output: &output {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: n_gen_tokens}
+  prompt: &prompt {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: n_prompt_tokens}
+  prompt_computed: &prompt_computed {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: n_prompt_tokens_computed}
+  prompt_cached: &prompt_cached {_target_: energy_ie_llm.analysis.energy_model.features.CachedPrompt}
+  batch_shared: &batch_shared {_target_: energy_ie_llm.analysis.energy_model.features.BatchSharedDecode}
+  kv_reads: &kv_reads {_target_: energy_ie_llm.analysis.energy_model.features.KvReads}
+  attention: &attention {_target_: energy_ie_llm.analysis.energy_model.features.Attention}
+  context_ours: &context_ours {_target_: energy_ie_llm.analysis.energy_model.features.PromptOutputContext, prompt: n_prompt_tokens_computed, output_share: 0.0}
+  protocol_shift: &protocol_shift {_target_: energy_ie_llm.analysis.energy_model.features.LevelShift, factor: file_type, reference: pycall, levels: [fc], count: n_gen_tokens}
+ladder:
+  _target_: energy_ie_llm.analysis.energy_model.features.ConfiguredLadder
+  _convert_: all
+  configured:
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "S1 base",
+       terms: [*intercept, *requests, *output, *prompt]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "L1 computed prompt (H5)", parent: "S1 base",
+       terms: [*intercept, *requests, *output, *prompt_computed]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "L2 batch-shared decode (H7)", parent: "L1 computed prompt (H5)",
+       terms: [*intercept, *output, *prompt_computed, *batch_shared]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "L3 KV reads (H8)", parent: "L2 batch-shared decode (H7)",
+       terms: [*intercept, *output, *prompt_computed, *batch_shared, *kv_reads]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "L4c-a recompute as prefill, ours", parent: "L3 KV reads (H8)",
+       terms: [*intercept, *output, *batch_shared, *kv_reads,
+               {_target_: energy_ie_llm.analysis.energy_model.features.PrefillWithRecompute, proxy: *context_ours}]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "P1 L4c-a + protocol shift", parent: "L4c-a recompute as prefill, ours",
+       family: exploratory, terms: [*intercept, *output, *batch_shared, *kv_reads, *protocol_shift,
+               {_target_: energy_ie_llm.analysis.energy_model.features.PrefillWithRecompute, proxy: *context_ours}]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "B Wilkins", family: baseline,
+       terms: [*prompt, *output, *attention]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "B Vellaisamy", family: baseline,
+       terms: [*requests, *output]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "B option 1", family: baseline,
+       terms: [*intercept, *prompt_computed, *prompt_cached, *output, *kv_reads]}
+# RQ3 best sets on BFCL: window energy only (B3 has no per-run E_norm table).
+performance_sets:
+  energies:
+    - {_target_: energy_ie_llm.analysis.energy_model.performance_sets.WindowEnergy}

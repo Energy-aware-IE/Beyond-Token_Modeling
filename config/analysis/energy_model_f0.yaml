@@ -1,0 +1,21 @@
+# Override of config/analysis/energy_model.yaml for the maintainer's F0_format_order BF16 cells (RQ2 format
+# contrasts; decisions register 2026-11-17). Use: energy-model --config-override config/analysis/energy_model_f0.yaml
+#   --runs-root $MAIN_DATA_ROOT/outputs/runs --output-dir data/energy_model/<date>_f0
+# F0: NER and MasakhaNER, 4 LLMs, 512 / 16384, bf16 KV, 7 reps, post-fix; arms B plain JSON without the stop string
+# (json/none, the reference), A JSON+schema (xgrammar) with the few-shot key order, C DST with the few-shot type
+# order. Each arm removes one difference to plain JSON, so A - B is the grammar and C - B the format. The
+# quantised arms of F0 are left out by the main filter (BF16 weights, bf16 KV). Fitted alone: F0 has one serving
+# cell, so only the held-out-cell evaluation is meaningful; format_through_tokens.py pairs the arms.
+studies:
+  - study: F0_format_order
+    tasks: []
+    client_protocol: post
+    reason: >-
+      Format arms with the stop-string and key-order differences removed (one difference per arm), for the
+      RQ2 format contrasts and the "through token counts, not constrained decoding" claim.
+    decided: 2026-11-17
+# P_idle of F0 from the maintainer-side analysis workflow run in the agent root (168 runs = 24 BF16 cells x 7 reps).
+idle_power:
+  _target_: energy_ie_llm.analysis.energy_model.static_power.IdlePowerJsonReader
+  roots:
+    F0_format_order: agent/outputs/analysis

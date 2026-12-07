@@ -1,0 +1,13 @@
+evaluation,scenario,unit,n_cells,mean_cell_ape,low,high,reference,delta,delta_low,delta_high,draws,used_share,skipped_splits
+"known LLM, new task: 10 partial other-task runs",measured inputs,LLM x task,132,6.861460240708177,3.9805412553946136,10.129940092033628,measured inputs,0.0,0.0,0.0,20,0.6274937305756142,0.0
+"known LLM, new task: 10 partial other-task runs + 2 own parts",measured inputs,LLM x task,132,2.005359216663259,1.557596104049206,2.5040713941869313,measured inputs,0.0,0.0,0.0,20,0.6274937305756142,0.0
+"known LLM, new task: 2 own parts (pair of 10 partial other-task runs)",measured inputs,LLM x task,132,2.4025820587483957,1.9152722075989892,2.946929364293092,measured inputs,0.0,0.0,0.0,20,0.6274937305756142,0.0
+"known LLM, new task: 2 own parts (pair of all other-task runs)",measured inputs,LLM x task,132,2.2431566037684876,1.847214386048033,2.63415881692581,measured inputs,0.0,0.0,0.0,20,0.6284595214909258,0.0
+"known LLM, new task: all other-task runs",measured inputs,LLM x task,132,4.420107795405603,2.593002522996892,6.347066589293752,measured inputs,0.0,0.0,0.0,20,0.6284595214909258,0.0
+"known LLM, new task: all other-task runs + 2 own parts",measured inputs,LLM x task,132,3.6336655242432685,2.2140556050132854,5.146687155991484,measured inputs,0.0,0.0,0.0,20,0.6284595214909258,0.0
+"known LLM, new task: 10 partial other-task runs","pilot, corrected cache share",LLM x task,132,10.049769661867241,6.758814647205978,13.459239143867366,"pilot, corrected cache share",0.0,0.0,0.0,20,0.6274937305756142,0.0
+"known LLM, new task: 10 partial other-task runs + 2 own parts","pilot, corrected cache share",LLM x task,132,5.275406082841526,4.049636994655647,6.600537438886684,"pilot, corrected cache share",0.0,0.0,0.0,20,0.6274937305756142,0.0
+"known LLM, new task: 2 own parts (pair of 10 partial other-task runs)","pilot, corrected cache share",LLM x task,132,5.478172088366978,4.440705869541042,6.57609296470858,"pilot, corrected cache share",0.0,0.0,0.0,20,0.6274937305756142,0.0
+"known LLM, new task: 2 own parts (pair of all other-task runs)","pilot, corrected cache share",LLM x task,132,5.081706417057008,4.135995414477478,6.094228349716356,"pilot, corrected cache share",0.0,0.0,0.0,20,0.6284595214909258,0.0
+"known LLM, new task: all other-task runs","pilot, corrected cache share",LLM x task,132,7.335559923584509,4.539501463261963,10.638143073145292,"pilot, corrected cache share",0.0,0.0,0.0,20,0.6284595214909258,0.0
+"known LLM, new task: all other-task runs + 2 own parts","pilot, corrected cache share",LLM x task,132,6.24317509359747,4.088949246478813,8.56210887094994,"pilot, corrected cache share",0.0,0.0,0.0,20,0.6284595214909258,0.0

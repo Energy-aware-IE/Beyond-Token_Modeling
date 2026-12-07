@@ -1,0 +1,17 @@
+model,task,serving_cells,formats,cells,windows,studies,client_protocols
+gemma-4-12B-it,ee,9,1,10,90,B2_mfu_counters,post
+gemma-4-12B-it,masakha,9,1,10,1260,B2_mfu_counters,post
+gemma-4-12B-it,ner,9,1,10,900,B2_mfu_counters,post
+gemma-4-12B-it,re,9,1,10,90,B2_mfu_counters,post
+gemma-4-E4B-it,ee,9,1,10,90,B2_mfu_counters,post
+gemma-4-E4B-it,masakha,9,1,10,1260,B2_mfu_counters,post
+gemma-4-E4B-it,ner,9,1,10,900,B2_mfu_counters,post
+gemma-4-E4B-it,re,9,1,10,90,B2_mfu_counters,post
+llama-3-3-70B-it,ee,9,1,10,90,B2_mfu_counters,post
+llama-3-3-70B-it,masakha,9,1,10,1260,B2_mfu_counters,post
+llama-3-3-70B-it,ner,9,1,10,900,B2_mfu_counters,post
+llama-3-3-70B-it,re,9,1,10,90,B2_mfu_counters,post
+qwen-3.5-35B-A3B,ee,6,1,7,63,B2_mfu_counters,post
+qwen-3.5-35B-A3B,masakha,6,1,7,882,B2_mfu_counters,post
+qwen-3.5-35B-A3B,ner,6,1,7,630,B2_mfu_counters,post
+qwen-3.5-35B-A3B,re,6,1,7,63,B2_mfu_counters,post

@@ -1,0 +1,9 @@
+model,task,serving_cells,formats,cells,windows,studies,client_protocols
+gemma-4-12B-it,masakha,1,3,3,882,F0_format_order,post
+gemma-4-12B-it,ner,1,3,3,630,F0_format_order,post
+gemma-4-E4B-it,masakha,1,3,3,882,F0_format_order,post
+gemma-4-E4B-it,ner,1,3,3,630,F0_format_order,post
+llama-3-3-70B-it,masakha,1,3,3,882,F0_format_order,post
+llama-3-3-70B-it,ner,1,3,3,630,F0_format_order,post
+qwen-3.5-35B-A3B,masakha,1,3,3,882,F0_format_order,post
+qwen-3.5-35B-A3B,ner,1,3,3,630,F0_format_order,post

@@ -1,0 +1,193 @@
+term,coefficient,model,fitted_on,rung
+fixed,108.75651798158519,gemma-4-12B-it,B0,L1 computed prompt (H5)
+n_requests,0.0,gemma-4-12B-it,B0,L1 computed prompt (H5)
+n_gen_tokens,0.10764272628291288,gemma-4-12B-it,B0,L1 computed prompt (H5)
+n_prompt_tokens_computed,0.04179538025077753,gemma-4-12B-it,B0,L1 computed prompt (H5)
+fixed,0.0,gemma-4-E4B-it,B0,L1 computed prompt (H5)
+n_requests,0.0,gemma-4-E4B-it,B0,L1 computed prompt (H5)
+n_gen_tokens,0.044670295663199355,gemma-4-E4B-it,B0,L1 computed prompt (H5)
+n_prompt_tokens_computed,0.01861375313358713,gemma-4-E4B-it,B0,L1 computed prompt (H5)
+fixed,821.0725954233745,llama-3-3-70B-it,B0,L1 computed prompt (H5)
+n_requests,0.0,llama-3-3-70B-it,B0,L1 computed prompt (H5)
+n_gen_tokens,0.3235506801550382,llama-3-3-70B-it,B0,L1 computed prompt (H5)
+n_prompt_tokens_computed,0.23111832227827242,llama-3-3-70B-it,B0,L1 computed prompt (H5)
+fixed,142.52749750459878,qwen-3.5-35B-A3B,B0,L1 computed prompt (H5)
+n_requests,0.0,qwen-3.5-35B-A3B,B0,L1 computed prompt (H5)
+n_gen_tokens,0.13633284256466785,qwen-3.5-35B-A3B,B0,L1 computed prompt (H5)
+n_prompt_tokens_computed,0.014273176062557983,qwen-3.5-35B-A3B,B0,L1 computed prompt (H5)
+fixed,209.4540977852785,gemma-4-12B-it,B2,L1 computed prompt (H5)
+n_requests,0.0,gemma-4-12B-it,B2,L1 computed prompt (H5)
+n_gen_tokens,0.11530495307340699,gemma-4-12B-it,B2,L1 computed prompt (H5)
+n_prompt_tokens_computed,0.04029919658817823,gemma-4-12B-it,B2,L1 computed prompt (H5)
+fixed,60.84253783266739,gemma-4-E4B-it,B2,L1 computed prompt (H5)
+n_requests,0.0,gemma-4-E4B-it,B2,L1 computed prompt (H5)
+n_gen_tokens,0.043925160399653884,gemma-4-E4B-it,B2,L1 computed prompt (H5)
+n_prompt_tokens_computed,0.018957036741239983,gemma-4-E4B-it,B2,L1 computed prompt (H5)
+fixed,210.0998339759694,llama-3-3-70B-it,B2,L1 computed prompt (H5)
+n_requests,0.0,llama-3-3-70B-it,B2,L1 computed prompt (H5)
+n_gen_tokens,0.34250730342490926,llama-3-3-70B-it,B2,L1 computed prompt (H5)
+n_prompt_tokens_computed,0.23174937325580794,llama-3-3-70B-it,B2,L1 computed prompt (H5)
+fixed,279.45316902255803,qwen-3.5-35B-A3B,B2,L1 computed prompt (H5)
+n_requests,0.0,qwen-3.5-35B-A3B,B2,L1 computed prompt (H5)
+n_gen_tokens,0.14423682367373308,qwen-3.5-35B-A3B,B2,L1 computed prompt (H5)
+n_prompt_tokens_computed,0.01393483648929568,qwen-3.5-35B-A3B,B2,L1 computed prompt (H5)
+fixed,99.34346773289872,gemma-4-12B-it,B0,L3 KV reads (H8)
+n_gen_tokens,0.060971407280390175,gemma-4-12B-it,B0,L3 KV reads (H8)
+n_prompt_tokens_computed,0.04336040197669868,gemma-4-12B-it,B0,L3 KV reads (H8)
+out_per_running,0.7729032953731051,gemma-4-12B-it,B0,L3 KV reads (H8)
+kv_reads,6.651343825672862e-05,gemma-4-12B-it,B0,L3 KV reads (H8)
+fixed,0.0,gemma-4-E4B-it,B0,L3 KV reads (H8)
+n_gen_tokens,0.03234739987286825,gemma-4-E4B-it,B0,L3 KV reads (H8)
+n_prompt_tokens_computed,0.017799794564808877,gemma-4-E4B-it,B0,L3 KV reads (H8)
+out_per_running,3.1048189876460848,gemma-4-E4B-it,B0,L3 KV reads (H8)
+kv_reads,7.75763722125602e-06,gemma-4-E4B-it,B0,L3 KV reads (H8)
+fixed,530.5618895326004,llama-3-3-70B-it,B0,L3 KV reads (H8)
+n_gen_tokens,0.15870935925456905,llama-3-3-70B-it,B0,L3 KV reads (H8)
+n_prompt_tokens_computed,0.2325078259646332,llama-3-3-70B-it,B0,L3 KV reads (H8)
+out_per_running,26.510494482026647,llama-3-3-70B-it,B0,L3 KV reads (H8)
+kv_reads,0.00016262574876775085,llama-3-3-70B-it,B0,L3 KV reads (H8)
+fixed,0.0,qwen-3.5-35B-A3B,B0,L3 KV reads (H8)
+n_gen_tokens,0.06158722193687311,qwen-3.5-35B-A3B,B0,L3 KV reads (H8)
+n_prompt_tokens_computed,0.014879156208765728,qwen-3.5-35B-A3B,B0,L3 KV reads (H8)
+out_per_running,8.153024339245341,qwen-3.5-35B-A3B,B0,L3 KV reads (H8)
+kv_reads,1.0341554907210417e-05,qwen-3.5-35B-A3B,B0,L3 KV reads (H8)
+fixed,144.5571162674942,gemma-4-12B-it,B2,L3 KV reads (H8)
+n_gen_tokens,0.0693027722200739,gemma-4-12B-it,B2,L3 KV reads (H8)
+n_prompt_tokens_computed,0.04338943099367453,gemma-4-12B-it,B2,L3 KV reads (H8)
+out_per_running,0.40408478321019403,gemma-4-12B-it,B2,L3 KV reads (H8)
+kv_reads,6.126751327220547e-05,gemma-4-12B-it,B2,L3 KV reads (H8)
+fixed,0.0,gemma-4-E4B-it,B2,L3 KV reads (H8)
+n_gen_tokens,0.028817185899112092,gemma-4-E4B-it,B2,L3 KV reads (H8)
+n_prompt_tokens_computed,0.018557189041088613,gemma-4-E4B-it,B2,L3 KV reads (H8)
+out_per_running,4.310667580408631,gemma-4-E4B-it,B2,L3 KV reads (H8)
+kv_reads,7.186535049648216e-06,gemma-4-E4B-it,B2,L3 KV reads (H8)
+fixed,0.0,llama-3-3-70B-it,B2,L3 KV reads (H8)
+n_gen_tokens,0.1836049032566057,llama-3-3-70B-it,B2,L3 KV reads (H8)
+n_prompt_tokens_computed,0.23228586776691515,llama-3-3-70B-it,B2,L3 KV reads (H8)
+out_per_running,27.02234339626629,llama-3-3-70B-it,B2,L3 KV reads (H8)
+kv_reads,0.00015254566032394542,llama-3-3-70B-it,B2,L3 KV reads (H8)
+fixed,0.0,qwen-3.5-35B-A3B,B2,L3 KV reads (H8)
+n_gen_tokens,0.0553915957845732,qwen-3.5-35B-A3B,B2,L3 KV reads (H8)
+n_prompt_tokens_computed,0.014881489417408253,qwen-3.5-35B-A3B,B2,L3 KV reads (H8)
+out_per_running,10.061884066839392,qwen-3.5-35B-A3B,B2,L3 KV reads (H8)
+kv_reads,8.867588753543143e-06,qwen-3.5-35B-A3B,B2,L3 KV reads (H8)
+fixed,51.45027577373833,gemma-4-12B-it,B0,"L3w KV reads, sliding window capped (H8)"
+n_gen_tokens,0.023299171701915873,gemma-4-12B-it,B0,"L3w KV reads, sliding window capped (H8)"
+n_prompt_tokens_computed,0.04228638212422476,gemma-4-12B-it,B0,"L3w KV reads, sliding window capped (H8)"
+out_per_running,1.0265821193596663,gemma-4-12B-it,B0,"L3w KV reads, sliding window capped (H8)"
+kv_reads_windowed,0.0001486631573542762,gemma-4-12B-it,B0,"L3w KV reads, sliding window capped (H8)"
+fixed,0.0,gemma-4-E4B-it,B0,"L3w KV reads, sliding window capped (H8)"
+n_gen_tokens,0.024568430501571384,gemma-4-E4B-it,B0,"L3w KV reads, sliding window capped (H8)"
+n_prompt_tokens_computed,0.01767872055407871,gemma-4-E4B-it,B0,"L3w KV reads, sliding window capped (H8)"
+out_per_running,3.1003927535844205,gemma-4-E4B-it,B0,"L3w KV reads, sliding window capped (H8)"
+kv_reads_windowed,2.450243176867392e-05,gemma-4-E4B-it,B0,"L3w KV reads, sliding window capped (H8)"
+fixed,530.5618895326004,llama-3-3-70B-it,B0,"L3w KV reads, sliding window capped (H8)"
+n_gen_tokens,0.15870935925456905,llama-3-3-70B-it,B0,"L3w KV reads, sliding window capped (H8)"
+n_prompt_tokens_computed,0.2325078259646332,llama-3-3-70B-it,B0,"L3w KV reads, sliding window capped (H8)"
+out_per_running,26.510494482026647,llama-3-3-70B-it,B0,"L3w KV reads, sliding window capped (H8)"
+kv_reads_windowed,0.00016262574876775085,llama-3-3-70B-it,B0,"L3w KV reads, sliding window capped (H8)"
+fixed,0.0,qwen-3.5-35B-A3B,B0,"L3w KV reads, sliding window capped (H8)"
+n_gen_tokens,0.06158722193687311,qwen-3.5-35B-A3B,B0,"L3w KV reads, sliding window capped (H8)"
+n_prompt_tokens_computed,0.014879156208765728,qwen-3.5-35B-A3B,B0,"L3w KV reads, sliding window capped (H8)"
+out_per_running,8.153024339245341,qwen-3.5-35B-A3B,B0,"L3w KV reads, sliding window capped (H8)"
+kv_reads_windowed,1.0341554907210417e-05,qwen-3.5-35B-A3B,B0,"L3w KV reads, sliding window capped (H8)"
+fixed,73.36323604205583,gemma-4-12B-it,B2,"L3w KV reads, sliding window capped (H8)"
+n_gen_tokens,0.03456083992540933,gemma-4-12B-it,B2,"L3w KV reads, sliding window capped (H8)"
+n_prompt_tokens_computed,0.04161857703645066,gemma-4-12B-it,B2,"L3w KV reads, sliding window capped (H8)"
+out_per_running,0.5298375840285426,gemma-4-12B-it,B2,"L3w KV reads, sliding window capped (H8)"
+kv_reads_windowed,0.00014268068045741097,gemma-4-12B-it,B2,"L3w KV reads, sliding window capped (H8)"
+fixed,0.0,gemma-4-E4B-it,B2,"L3w KV reads, sliding window capped (H8)"
+n_gen_tokens,0.021041845354164004,gemma-4-E4B-it,B2,"L3w KV reads, sliding window capped (H8)"
+n_prompt_tokens_computed,0.01838341495715968,gemma-4-E4B-it,B2,"L3w KV reads, sliding window capped (H8)"
+out_per_running,4.263989116581373,gemma-4-E4B-it,B2,"L3w KV reads, sliding window capped (H8)"
+kv_reads_windowed,2.4275109697646346e-05,gemma-4-E4B-it,B2,"L3w KV reads, sliding window capped (H8)"
+fixed,0.0,llama-3-3-70B-it,B2,"L3w KV reads, sliding window capped (H8)"
+n_gen_tokens,0.1836049032566057,llama-3-3-70B-it,B2,"L3w KV reads, sliding window capped (H8)"
+n_prompt_tokens_computed,0.23228586776691515,llama-3-3-70B-it,B2,"L3w KV reads, sliding window capped (H8)"
+out_per_running,27.02234339626629,llama-3-3-70B-it,B2,"L3w KV reads, sliding window capped (H8)"
+kv_reads_windowed,0.00015254566032394542,llama-3-3-70B-it,B2,"L3w KV reads, sliding window capped (H8)"
+fixed,0.0,qwen-3.5-35B-A3B,B2,"L3w KV reads, sliding window capped (H8)"
+n_gen_tokens,0.0553915957845732,qwen-3.5-35B-A3B,B2,"L3w KV reads, sliding window capped (H8)"
+n_prompt_tokens_computed,0.014881489417408253,qwen-3.5-35B-A3B,B2,"L3w KV reads, sliding window capped (H8)"
+out_per_running,10.061884066839392,qwen-3.5-35B-A3B,B2,"L3w KV reads, sliding window capped (H8)"
+kv_reads_windowed,8.867588753543143e-06,qwen-3.5-35B-A3B,B2,"L3w KV reads, sliding window capped (H8)"
+fixed,100.5746056368643,gemma-4-12B-it,B0,"L4c-a recompute as prefill, ours"
+n_gen_tokens,0.06348161745871768,gemma-4-12B-it,B0,"L4c-a recompute as prefill, ours"
+out_per_running,0.8664207478627375,gemma-4-12B-it,B0,"L4c-a recompute as prefill, ours"
+kv_reads,6.050359523200315e-05,gemma-4-12B-it,B0,"L4c-a recompute as prefill, ours"
+prefill_with_recompute,0.04343873566560172,gemma-4-12B-it,B0,"L4c-a recompute as prefill, ours"
+fixed,0.0,gemma-4-E4B-it,B0,"L4c-a recompute as prefill, ours"
+n_gen_tokens,0.0323473998728683,gemma-4-E4B-it,B0,"L4c-a recompute as prefill, ours"
+out_per_running,3.104818987646083,gemma-4-E4B-it,B0,"L4c-a recompute as prefill, ours"
+kv_reads,7.757637221256007e-06,gemma-4-E4B-it,B0,"L4c-a recompute as prefill, ours"
+prefill_with_recompute,0.017799794564808864,gemma-4-E4B-it,B0,"L4c-a recompute as prefill, ours"
+fixed,632.3500621560822,llama-3-3-70B-it,B0,"L4c-a recompute as prefill, ours"
+n_gen_tokens,0.19750392598043737,llama-3-3-70B-it,B0,"L4c-a recompute as prefill, ours"
+out_per_running,26.22943190980365,llama-3-3-70B-it,B0,"L4c-a recompute as prefill, ours"
+kv_reads,7.66130422668798e-05,llama-3-3-70B-it,B0,"L4c-a recompute as prefill, ours"
+prefill_with_recompute,0.23465084609986767,llama-3-3-70B-it,B0,"L4c-a recompute as prefill, ours"
+fixed,0.0,qwen-3.5-35B-A3B,B0,"L4c-a recompute as prefill, ours"
+n_gen_tokens,0.06318530066058083,qwen-3.5-35B-A3B,B0,"L4c-a recompute as prefill, ours"
+out_per_running,8.045723802652052,qwen-3.5-35B-A3B,B0,"L4c-a recompute as prefill, ours"
+kv_reads,8.034755777653822e-06,qwen-3.5-35B-A3B,B0,"L4c-a recompute as prefill, ours"
+prefill_with_recompute,0.014891145320835093,qwen-3.5-35B-A3B,B0,"L4c-a recompute as prefill, ours"
+fixed,146.6246176233864,gemma-4-12B-it,B2,"L4c-a recompute as prefill, ours"
+n_gen_tokens,0.07141601930000725,gemma-4-12B-it,B2,"L4c-a recompute as prefill, ours"
+out_per_running,0.46446614970820144,gemma-4-12B-it,B2,"L4c-a recompute as prefill, ours"
+kv_reads,5.5857587130332787e-05,gemma-4-12B-it,B2,"L4c-a recompute as prefill, ours"
+prefill_with_recompute,0.043525473882196755,gemma-4-12B-it,B2,"L4c-a recompute as prefill, ours"
+fixed,0.0,gemma-4-E4B-it,B2,"L4c-a recompute as prefill, ours"
+n_gen_tokens,0.028817185899112134,gemma-4-E4B-it,B2,"L4c-a recompute as prefill, ours"
+out_per_running,4.310667580408625,gemma-4-E4B-it,B2,"L4c-a recompute as prefill, ours"
+kv_reads,7.186535049648171e-06,gemma-4-E4B-it,B2,"L4c-a recompute as prefill, ours"
+prefill_with_recompute,0.018557189041088617,gemma-4-E4B-it,B2,"L4c-a recompute as prefill, ours"
+fixed,88.07426571293071,llama-3-3-70B-it,B2,"L4c-a recompute as prefill, ours"
+n_gen_tokens,0.22267654827425204,llama-3-3-70B-it,B2,"L4c-a recompute as prefill, ours"
+out_per_running,26.830275164269683,llama-3-3-70B-it,B2,"L4c-a recompute as prefill, ours"
+kv_reads,6.351779042945226e-05,llama-3-3-70B-it,B2,"L4c-a recompute as prefill, ours"
+prefill_with_recompute,0.2354166340212348,llama-3-3-70B-it,B2,"L4c-a recompute as prefill, ours"
+fixed,0.0,qwen-3.5-35B-A3B,B2,"L4c-a recompute as prefill, ours"
+n_gen_tokens,0.056118660687904165,qwen-3.5-35B-A3B,B2,"L4c-a recompute as prefill, ours"
+out_per_running,9.973714504963345,qwen-3.5-35B-A3B,B2,"L4c-a recompute as prefill, ours"
+kv_reads,6.346314609866245e-06,qwen-3.5-35B-A3B,B2,"L4c-a recompute as prefill, ours"
+prefill_with_recompute,0.014928164994989761,qwen-3.5-35B-A3B,B2,"L4c-a recompute as prefill, ours"
+fixed,101.55775668855487,gemma-4-12B-it,B0,"L4c-b recompute as prefill, maintainer"
+n_gen_tokens,0.06458847501208326,gemma-4-12B-it,B0,"L4c-b recompute as prefill, maintainer"
+out_per_running,0.9079719376846365,gemma-4-12B-it,B0,"L4c-b recompute as prefill, maintainer"
+kv_reads,5.7906154138511746e-05,gemma-4-12B-it,B0,"L4c-b recompute as prefill, maintainer"
+prefill_with_recompute,0.043463339514003156,gemma-4-12B-it,B0,"L4c-b recompute as prefill, maintainer"
+fixed,0.0,gemma-4-E4B-it,B0,"L4c-b recompute as prefill, maintainer"
+n_gen_tokens,0.0323473998728683,gemma-4-E4B-it,B0,"L4c-b recompute as prefill, maintainer"
+out_per_running,3.104818987646083,gemma-4-E4B-it,B0,"L4c-b recompute as prefill, maintainer"
+kv_reads,7.757637221256007e-06,gemma-4-E4B-it,B0,"L4c-b recompute as prefill, maintainer"
+prefill_with_recompute,0.017799794564808864,gemma-4-E4B-it,B0,"L4c-b recompute as prefill, maintainer"
+fixed,698.6777297450091,llama-3-3-70B-it,B0,"L4c-b recompute as prefill, maintainer"
+n_gen_tokens,0.2216814059858088,llama-3-3-70B-it,B0,"L4c-b recompute as prefill, maintainer"
+out_per_running,26.138468184078192,llama-3-3-70B-it,B0,"L4c-b recompute as prefill, maintainer"
+kv_reads,2.2751416877019968e-05,llama-3-3-70B-it,B0,"L4c-b recompute as prefill, maintainer"
+prefill_with_recompute,0.23593018589472903,llama-3-3-70B-it,B0,"L4c-b recompute as prefill, maintainer"
+fixed,0.0,qwen-3.5-35B-A3B,B0,"L4c-b recompute as prefill, maintainer"
+n_gen_tokens,0.06362743187912968,qwen-3.5-35B-A3B,B0,"L4c-b recompute as prefill, maintainer"
+out_per_running,8.021056551549197,qwen-3.5-35B-A3B,B0,"L4c-b recompute as prefill, maintainer"
+kv_reads,7.342030458558473e-06,qwen-3.5-35B-A3B,B0,"L4c-b recompute as prefill, maintainer"
+prefill_with_recompute,0.014894393482870992,qwen-3.5-35B-A3B,B0,"L4c-b recompute as prefill, maintainer"
+fixed,149.11973545537194,gemma-4-12B-it,B2,"L4c-b recompute as prefill, maintainer"
+n_gen_tokens,0.07257950699381906,gemma-4-12B-it,B2,"L4c-b recompute as prefill, maintainer"
+out_per_running,0.4960042645403184,gemma-4-12B-it,B2,"L4c-b recompute as prefill, maintainer"
+kv_reads,5.303689212368302e-05,gemma-4-12B-it,B2,"L4c-b recompute as prefill, maintainer"
+prefill_with_recompute,0.04356972870467653,gemma-4-12B-it,B2,"L4c-b recompute as prefill, maintainer"
+fixed,0.0,gemma-4-E4B-it,B2,"L4c-b recompute as prefill, maintainer"
+n_gen_tokens,0.028817185899112134,gemma-4-E4B-it,B2,"L4c-b recompute as prefill, maintainer"
+out_per_running,4.310667580408625,gemma-4-E4B-it,B2,"L4c-b recompute as prefill, maintainer"
+kv_reads,7.186535049648171e-06,gemma-4-E4B-it,B2,"L4c-b recompute as prefill, maintainer"
+prefill_with_recompute,0.018557189041088617,gemma-4-E4B-it,B2,"L4c-b recompute as prefill, maintainer"
+fixed,174.81859229110717,llama-3-3-70B-it,B2,"L4c-b recompute as prefill, maintainer"
+n_gen_tokens,0.24880890185385676,llama-3-3-70B-it,B2,"L4c-b recompute as prefill, maintainer"
+out_per_running,26.653485893042024,llama-3-3-70B-it,B2,"L4c-b recompute as prefill, maintainer"
+kv_reads,3.995939892330045e-06,llama-3-3-70B-it,B2,"L4c-b recompute as prefill, maintainer"
+prefill_with_recompute,0.2373366382139638,llama-3-3-70B-it,B2,"L4c-b recompute as prefill, maintainer"
+fixed,0.0,qwen-3.5-35B-A3B,B2,"L4c-b recompute as prefill, maintainer"
+n_gen_tokens,0.05629260970388947,qwen-3.5-35B-A3B,B2,"L4c-b recompute as prefill, maintainer"
+out_per_running,9.95437472567972,qwen-3.5-35B-A3B,B2,"L4c-b recompute as prefill, maintainer"
+kv_reads,5.671158502900203e-06,qwen-3.5-35B-A3B,B2,"L4c-b recompute as prefill, maintainer"
+prefill_with_recompute,0.01494040260360334,qwen-3.5-35B-A3B,B2,"L4c-b recompute as prefill, maintainer"

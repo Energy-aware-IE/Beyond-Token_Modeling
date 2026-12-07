@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "run_id": "bfcl__gemma-4-E4B-it__none__none__GRID__decoding.format_pycall_none_none_vllm.max_num_seqs_256_vllm.max_num_batched_tokens_16384__c0e034b43e__rep2",
+  "p_idle_w": 131.932,
+  "energy_static_j": 2731.0000520559997,
+  "energy_dynamic_j": 8055.773947947934,
+  "idle_seconds": 10.621097,
+  "gpus": [
+    {
+      "gpu": "0",
+      "uuid": "GPU-edc4f458-08cb-9563-5609-77fd67b10733",
+      "p_idle_w": 131.932,
+      "q25_w": 131.83249999999998,
+      "q75_w": 132.0625,
+      "n_samples": 107,
+      "temperature_c": 47.0,
+      "p_idle_counter_w": 130.55344042493942,
+      "iqr_w": 0.2300000000000182,
+      "counter_gap": -0.010449015970807414
+    }
+  ],
+  "prompts": [
+    {
+      "prompt_style": "p6_v1_pycall",
+      "energy_corrected_j": 10786.774000003934,
+      "latency_corrected_s": 20.700058,
+      "energy_static_j": 2731.0000520559997,
+      "energy_dynamic_j": 8055.773947947934,
+      "dynamic_fraction": 0.7468195725566324
+    }
+  ],
+  "windows": [
+    {
+      "start": "2026-11-17T21:55:47.163009",
+      "end": "2026-11-17T21:55:49.551657",
+      "seconds": 2.388648
+    },
+    {
+      "start": "2026-11-17T21:56:14.627532",
+      "end": "2026-11-17T21:56:22.859981",
+      "seconds": 8.232449
+    }
+  ],
+  "settings": {
+    "window_selector": {
+      "_target_": "energy_ie_llm.analysis.idle_power.windows.GapsBetweenGroupsSelector",
+      "settle_after_s": 3.0,
+      "lead_before_s": 0.5
+    },
+    "estimator": {
+      "_target_": "energy_ie_llm.analysis.idle_power.estimator.MedianIdlePowerEstimator",
+      "min_samples": 80,
+      "max_iqr_w": 10.0,
+      "max_counter_gap": 0.06
+    }
+  }
+}

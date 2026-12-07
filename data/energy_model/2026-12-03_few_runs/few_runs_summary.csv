@@ -1,0 +1,30 @@
+evaluation,scenario,unit,n_cells,mean_cell_ape,low,high,reference,delta,delta_low,delta_high,draws,skipped_splits
+"other tasks, 10 runs",measured inputs,LLM x task,140,5.71965618930369,3.5084950825162804,8.101771964935658,measured inputs,0.0,0.0,0.0,20,0.0
+"other tasks, 2 runs",measured inputs,LLM x task,140,20.828356392159197,15.004769401527785,27.63694064107486,measured inputs,0.0,0.0,0.0,20,0.0
+"other tasks, 3 runs",measured inputs,LLM x task,140,13.204522771625323,7.89845464487679,19.68589932980607,measured inputs,0.0,0.0,0.0,20,0.0
+"other tasks, 5 runs",measured inputs,LLM x task,140,7.880924862678863,4.683385489722428,11.874406667571359,measured inputs,0.0,0.0,0.0,20,0.0
+"other tasks, all runs",measured inputs,LLM x task,140,4.498130838830369,2.638000273629706,6.462422471798396,measured inputs,0.0,0.0,0.0,1,0.0
+"own task, 1 settings x 1 rep",measured inputs,LLM x task,66,4.033743016215327,2.382457827727987,5.808143756884796,measured inputs,0.0,0.0,0.0,20,160.0
+"own task, 1 settings x 3 rep",measured inputs,LLM x task,132,4.772972133050472,3.2519451696842574,6.382740145370759,measured inputs,0.0,0.0,0.0,20,0.0
+"own task, 2 settings x 1 rep",measured inputs,LLM x task,132,2.077238380213737,1.659741912132437,2.527058443506227,measured inputs,0.0,0.0,0.0,20,0.0
+"own task, 2 settings x 3 rep",measured inputs,LLM x task,132,1.906382943991049,1.5151210479897463,2.3487048933706616,measured inputs,0.0,0.0,0.0,20,0.0
+"own task, 3 settings x 1 rep",measured inputs,LLM x task,132,1.5974493494172735,1.3243117187834954,1.9013580394881666,measured inputs,0.0,0.0,0.0,20,0.0
+"own task, 3 settings x 3 rep",measured inputs,LLM x task,132,1.2937197024123002,1.0397810096864522,1.5590228449026322,measured inputs,0.0,0.0,0.0,20,0.0
+"own task, short pilot only",measured inputs,LLM x task,105,47.165209625463895,29.294441666870874,67.29912261470373,measured inputs,0.0,0.0,0.0,1,2.0
+"own task, 1 settings x 1 rep",own runs' cache share,LLM x task,66,5.923727087433146,3.565162124689819,8.28363005311224,own runs' cache share,0.0,0.0,0.0,20,160.0
+"own task, 1 settings x 3 rep",own runs' cache share,LLM x task,132,7.058786325763227,4.974968081840712,9.253792875379702,own runs' cache share,0.0,0.0,0.0,20,0.0
+"own task, 2 settings x 1 rep",own runs' cache share,LLM x task,132,3.954232742813512,2.842192795801308,5.204864159564341,own runs' cache share,0.0,0.0,0.0,20,0.0
+"own task, 2 settings x 3 rep",own runs' cache share,LLM x task,132,3.3974847311085874,2.5408049426509876,4.270809802775957,own runs' cache share,0.0,0.0,0.0,20,0.0
+"own task, 3 settings x 1 rep",own runs' cache share,LLM x task,132,3.3541143823610553,2.4656420148350837,4.372078485453802,own runs' cache share,0.0,0.0,0.0,20,0.0
+"own task, 3 settings x 3 rep",own runs' cache share,LLM x task,132,2.8188417495550913,2.0376320475683456,3.6445010927894295,own runs' cache share,0.0,0.0,0.0,20,0.0
+"other tasks, 10 runs","pilot, corrected cache share",LLM x task,140,8.745587139988892,5.970457730538902,11.748716298669889,"pilot, corrected cache share",0.0,0.0,0.0,20,0.0
+"other tasks, 2 runs","pilot, corrected cache share",LLM x task,140,22.45137862420499,16.673662345268614,29.29295457152029,"pilot, corrected cache share",0.0,0.0,0.0,20,0.0
+"other tasks, 3 runs","pilot, corrected cache share",LLM x task,140,15.96709904416854,10.339441606913788,22.676763210333046,"pilot, corrected cache share",0.0,0.0,0.0,20,0.0
+"other tasks, 5 runs","pilot, corrected cache share",LLM x task,140,10.744894035709539,7.445948400393781,14.620435368928906,"pilot, corrected cache share",0.0,0.0,0.0,20,0.0
+"other tasks, all runs","pilot, corrected cache share",LLM x task,140,7.451566284011937,4.434365112291445,11.146825435901034,"pilot, corrected cache share",0.0,0.0,0.0,1,0.0
+"own task, short pilot only","pilot, corrected cache share",LLM x task,105,45.1432401717864,26.034500862981528,66.56667654334122,"pilot, corrected cache share",0.0,0.0,0.0,1,2.0
+"other tasks, 10 runs","pilot, template cache share",LLM x task,140,10.533912634713387,7.5211802807782755,13.69296500820921,"pilot, template cache share",0.0,0.0,0.0,20,0.0
+"other tasks, 2 runs","pilot, template cache share",LLM x task,140,24.707292374857506,19.120371618286548,31.3314818166921,"pilot, template cache share",0.0,0.0,0.0,20,0.0
+"other tasks, 3 runs","pilot, template cache share",LLM x task,140,17.811786863344604,12.373506736953733,24.24163724811455,"pilot, template cache share",0.0,0.0,0.0,20,0.0
+"other tasks, 5 runs","pilot, template cache share",LLM x task,140,12.597679992657374,9.179278938535786,16.53618961432191,"pilot, template cache share",0.0,0.0,0.0,20,0.0
+"other tasks, all runs","pilot, template cache share",LLM x task,140,9.41493680258251,6.099043283221921,13.21009677807446,"pilot, template cache share",0.0,0.0,0.0,1,0.0

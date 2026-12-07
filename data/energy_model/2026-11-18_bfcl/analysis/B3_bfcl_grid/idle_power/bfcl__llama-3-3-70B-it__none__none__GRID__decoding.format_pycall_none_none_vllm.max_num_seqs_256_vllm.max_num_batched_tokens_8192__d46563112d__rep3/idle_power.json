@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "run_id": "bfcl__llama-3-3-70B-it__none__none__GRID__decoding.format_pycall_none_none_vllm.max_num_seqs_256_vllm.max_num_batched_tokens_8192__d46563112d__rep3",
+  "p_idle_w": 257.256,
+  "energy_static_j": 19474.334252784,
+  "energy_dynamic_j": 79437.31674720909,
+  "idle_seconds": 10.873313,
+  "gpus": [
+    {
+      "gpu": "0",
+      "uuid": "GPU-9fb22b3d-c3f5-4e5f-c8a5-488c53af9af1",
+      "p_idle_w": 131.381,
+      "q25_w": 131.11325,
+      "q75_w": 131.6935,
+      "n_samples": 110,
+      "temperature_c": 49.0,
+      "p_idle_counter_w": 131.34850294875554,
+      "iqr_w": 0.5802500000000066,
+      "counter_gap": -0.0002473497023501285
+    },
+    {
+      "gpu": "1",
+      "uuid": "GPU-c8b20319-ddb2-dc01-409d-03a5c6f883bc",
+      "p_idle_w": 125.875,
+      "q25_w": 125.65325,
+      "q75_w": 125.95425,
+      "n_samples": 110,
+      "temperature_c": 47.0,
+      "p_idle_counter_w": 124.60536764832554,
+      "iqr_w": 0.30100000000000193,
+      "counter_gap": -0.010086453637930167
+    }
+  ],
+  "prompts": [
+    {
+      "prompt_style": "p6_v1_pycall",
+      "energy_corrected_j": 98911.65099999309,
+      "latency_corrected_s": 75.700214,
+      "energy_static_j": 19474.334252784,
+      "energy_dynamic_j": 79437.31674720909,
+      "dynamic_fraction": 0.8031138490167821
+    }
+  ],
+  "windows": [
+    {
+      "start": "2026-11-17T22:07:18.311394",
+      "end": "2026-11-17T22:07:20.642784",
+      "seconds": 2.33139
+    },
+    {
+      "start": "2026-11-17T22:08:40.766561",
+      "end": "2026-11-17T22:08:49.308484",
+      "seconds": 8.541923
+    }
+  ],
+  "settings": {
+    "window_selector": {
+      "_target_": "energy_ie_llm.analysis.idle_power.windows.GapsBetweenGroupsSelector",
+      "settle_after_s": 3.0,
+      "lead_before_s": 0.5
+    },
+    "estimator": {
+      "_target_": "energy_ie_llm.analysis.idle_power.estimator.MedianIdlePowerEstimator",
+      "min_samples": 80,
+      "max_iqr_w": 10.0,
+      "max_counter_gap": 0.06
+    }
+  }
+}

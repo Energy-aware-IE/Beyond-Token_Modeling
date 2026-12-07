@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "run_id": "ee__llama-3-3-70B-it__none__none__GRID__vllm.max_num_seqs_256_vllm.max_num_batched_tokens_16384__bf9df786c1__rep3",
+  "p_idle_w": 254.225,
+  "energy_static_j": 8914.773420491665,
+  "energy_dynamic_j": 35771.75557950998,
+  "idle_seconds": 51.606926,
+  "gpus": [
+    {
+      "gpu": "0",
+      "uuid": "GPU-96a11823-05a1-df2e-48bb-109481555186",
+      "p_idle_w": 127.732,
+      "q25_w": 127.529,
+      "q75_w": 128.17,
+      "n_samples": 517,
+      "temperature_c": 48.0,
+      "p_idle_counter_w": 128.01419972949665,
+      "iqr_w": 0.6409999999999911,
+      "counter_gap": 0.0022093111318749695
+    },
+    {
+      "gpu": "1",
+      "uuid": "GPU-1b343527-8c18-19cc-fd36-6cb035b80fb8",
+      "p_idle_w": 126.493,
+      "q25_w": 126.105,
+      "q75_w": 126.854,
+      "n_samples": 517,
+      "temperature_c": 48.0,
+      "p_idle_counter_w": 126.42797221794766,
+      "iqr_w": 0.7489999999999952,
+      "counter_gap": -0.0005140820602906086
+    }
+  ],
+  "prompts": [
+    {
+      "prompt_style": "p6_v1",
+      "energy_corrected_j": 44471.30800000578,
+      "latency_corrected_s": 35.300734,
+      "energy_static_j": 8974.329101149999,
+      "energy_dynamic_j": 35496.978898855785,
+      "dynamic_fraction": 0.7981995694583836
+    },
+    {
+      "prompt_style": "p6_v2",
+      "energy_corrected_j": 44959.3219999969,
+      "latency_corrected_s": 35.098396,
+      "energy_static_j": 8922.8897231,
+      "energy_dynamic_j": 36036.4322768969,
+      "dynamic_fraction": 0.801534157407876
+    },
+    {
+      "prompt_style": "p6_v3",
+      "energy_corrected_j": 44628.957000002265,
+      "latency_corrected_s": 34.800281,
+      "energy_static_j": 8847.101437225,
+      "energy_dynamic_j": 35781.855562777266,
+      "dynamic_fraction": 0.8017632041630606
+    }
+  ],
+  "windows": [
+    {
+      "start": "2026-11-17T03:47:14.088721",
+      "end": "2026-11-17T03:47:15.986954",
+      "seconds": 1.898233
+    },
+    {
+      "start": "2026-11-17T03:47:55.346618",
+      "end": "2026-11-17T03:48:16.864184",
+      "seconds": 21.517566
+    },
+    {
+      "start": "2026-11-17T03:48:56.022627",
+      "end": "2026-11-17T03:49:16.574067",
+      "seconds": 20.55144
+    },
+    {
+      "start": "2026-11-17T03:49:55.347245",
+      "end": "2026-11-17T03:50:02.986932",
+      "seconds": 7.639687
+    }
+  ],
+  "settings": {
+    "window_selector": {
+      "_target_": "energy_ie_llm.analysis.idle_power.windows.GapsBetweenGroupsSelector",
+      "settle_after_s": 3.0,
+      "lead_before_s": 0.5
+    },
+    "estimator": {
+      "_target_": "energy_ie_llm.analysis.idle_power.estimator.MedianIdlePowerEstimator",
+      "min_samples": 100,
+      "max_iqr_w": 10.0,
+      "max_counter_gap": 0.05
+    }
+  }
+}

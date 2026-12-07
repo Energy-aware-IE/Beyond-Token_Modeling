@@ -1,0 +1,29 @@
+outer_task,current,candidate,inner_error,current_error,accepted
+ee,S1 base,L1 computed prompt (H5),16.013537135642167,33.56940031532637,True
+ee,L1 computed prompt (H5),L2 batch-shared decode (H7),11.0648797739974,16.013537135642167,True
+ee,L2 batch-shared decode (H7),L3 KV reads (H8),7.418987447848212,11.0648797739974,True
+ee,L2 batch-shared decode (H7),"L3w KV reads, sliding window capped (H8)",8.12336995372535,11.0648797739974,False
+ee,L3 KV reads (H8),"L4a preemptions, ours (H6)",7.40774026053719,7.418987447848212,False
+ee,L3 KV reads (H8),"L4b preemptions, maintainer (H6)",7.441848786113759,7.418987447848212,False
+ee,L3 KV reads (H8),"L4c-a recompute as prefill, ours",6.199000113354577,7.418987447848212,False
+ee,L3 KV reads (H8),"L4c-b recompute as prefill, maintainer",5.454915119412423,7.418987447848212,True
+masakha,S1 base,L1 computed prompt (H5),24.811635190948188,64.91254959278523,True
+masakha,L1 computed prompt (H5),L2 batch-shared decode (H7),16.951246158984187,24.811635190948188,True
+masakha,L2 batch-shared decode (H7),L3 KV reads (H8),11.678498620784735,16.951246158984187,False
+masakha,L2 batch-shared decode (H7),"L3w KV reads, sliding window capped (H8)",10.27321671431854,16.951246158984187,True
+ner,S1 base,L1 computed prompt (H5),17.520050491344527,39.06495423480639,True
+ner,L1 computed prompt (H5),L2 batch-shared decode (H7),13.647118873456309,17.520050491344527,True
+ner,L2 batch-shared decode (H7),L3 KV reads (H8),9.70674539554415,13.647118873456309,True
+ner,L2 batch-shared decode (H7),"L3w KV reads, sliding window capped (H8)",10.909465409934047,13.647118873456309,False
+ner,L3 KV reads (H8),"L4a preemptions, ours (H6)",9.642830691642045,9.70674539554415,False
+ner,L3 KV reads (H8),"L4b preemptions, maintainer (H6)",9.923833508505306,9.70674539554415,False
+ner,L3 KV reads (H8),"L4c-a recompute as prefill, ours",7.450822991246124,9.70674539554415,True
+ner,L3 KV reads (H8),"L4c-b recompute as prefill, maintainer",9.35662727775215,9.70674539554415,False
+re,S1 base,L1 computed prompt (H5),3.0283474644391855,29.732622693285602,True
+re,L1 computed prompt (H5),L2 batch-shared decode (H7),2.260654410334901,3.0283474644391855,True
+re,L2 batch-shared decode (H7),L3 KV reads (H8),2.186592236320931,2.260654410334901,True
+re,L2 batch-shared decode (H7),"L3w KV reads, sliding window capped (H8)",2.274924344666233,2.260654410334901,False
+re,L3 KV reads (H8),"L4a preemptions, ours (H6)",2.189966483281834,2.186592236320931,False
+re,L3 KV reads (H8),"L4b preemptions, maintainer (H6)",2.1899420372726537,2.186592236320931,False
+re,L3 KV reads (H8),"L4c-a recompute as prefill, ours",2.194100555922366,2.186592236320931,False
+re,L3 KV reads (H8),"L4c-b recompute as prefill, maintainer",2.1949594154853376,2.186592236320931,False

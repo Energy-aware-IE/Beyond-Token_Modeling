@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "run_id": "bfcl__llama-3-3-70B-it__none__none__GRID__decoding.format_pycall_none_none_vllm.max_num_seqs_256_vllm.max_num_batched_tokens_32768__7f36fc85c7__rep2",
+  "p_idle_w": 249.205,
+  "energy_static_j": 19039.349969365,
+  "energy_dynamic_j": 79501.41703063966,
+  "idle_seconds": 10.52869,
+  "gpus": [
+    {
+      "gpu": "0",
+      "uuid": "GPU-21bfb3f4-ccbc-4eed-9743-065afbf2cd9f",
+      "p_idle_w": 125.555,
+      "q25_w": 125.27725000000001,
+      "q75_w": 125.8665,
+      "n_samples": 106,
+      "temperature_c": 48.0,
+      "p_idle_counter_w": 125.43119938005381,
+      "iqr_w": 0.5892499999999927,
+      "counter_gap": -0.000986026999690932
+    },
+    {
+      "gpu": "1",
+      "uuid": "GPU-3c5eec55-2a19-ab02-3e21-d37da8af2027",
+      "p_idle_w": 123.65,
+      "q25_w": 123.497,
+      "q75_w": 123.89675,
+      "n_samples": 106,
+      "temperature_c": 47.0,
+      "p_idle_counter_w": 123.52512261112898,
+      "iqr_w": 0.3997499999999974,
+      "counter_gap": -0.0010099263151720785
+    }
+  ],
+  "prompts": [
+    {
+      "prompt_style": "p6_v1_pycall",
+      "energy_corrected_j": 98540.76700000465,
+      "latency_corrected_s": 76.400353,
+      "energy_static_j": 19039.349969365,
+      "energy_dynamic_j": 79501.41703063966,
+      "dynamic_fraction": 0.8067870735229401
+    }
+  ],
+  "windows": [
+    {
+      "start": "2026-11-17T22:05:06.775177",
+      "end": "2026-11-17T22:05:08.737676",
+      "seconds": 1.962499
+    },
+    {
+      "start": "2026-11-17T22:06:29.406589",
+      "end": "2026-11-17T22:06:37.972780",
+      "seconds": 8.566191
+    }
+  ],
+  "settings": {
+    "window_selector": {
+      "_target_": "energy_ie_llm.analysis.idle_power.windows.GapsBetweenGroupsSelector",
+      "settle_after_s": 3.0,
+      "lead_before_s": 0.5
+    },
+    "estimator": {
+      "_target_": "energy_ie_llm.analysis.idle_power.estimator.MedianIdlePowerEstimator",
+      "min_samples": 80,
+      "max_iqr_w": 10.0,
+      "max_counter_gap": 0.06
+    }
+  }
+}

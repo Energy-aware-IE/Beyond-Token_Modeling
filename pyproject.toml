@@ -1,0 +1,152 @@
+[build-system]
+requires = ["uv_build>=0.10.12,<0.11"]
+build-backend = "uv_build"
+
+[project]
+name = "energy-ie-llm"
+version = "0.1.0"
+description = "Energy-aware benchmarking utilities for generative information extraction with LLMs."
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+  { name = "Energy IE LLM contributors" },
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "aiohttp>=3.12",
+  "datasets>=4.1",
+  "dspy>=3.1",
+  "hydra-core>=1.3",
+  "huggingface-hub>=0.35",
+  "jinja2>=3.1",
+  "numpy>=2.0",
+  "omegaconf>=2.1",
+  "pandas>=2.0",
+  "python-dotenv>=1.0",
+  "pyyaml>=6.0",
+  "requests>=2.32",
+  "rich>=15.0",
+  "scipy>=1.13",
+  "seqeval>=1.2",
+  "snakemake>=8.0",
+  "snakemake-executor-plugin-cluster-generic>=1.0.9",
+  "snakemake-executor-plugin-slurm>=2.7.1",
+  "textual>=1.0",
+  "textual-plotext>=1.0.1",
+  "tqdm>=4.67",
+  "pymupdf4llm>=1.27.2.3",
+  "ipykernel>=7.3.0",
+  "matplotlib>=3.11.1",
+  "seaborn>=0.13.2",
+  "llmcompressor>=0.13,<0.14",
+  "torchvision>=0.26.0",
+  "statsmodels>=0.15.0",
+  "pydoe>=1.5.0",
+  "pymupdf>=1.27.2.3",
+  "bfcl-eval==2026.3.23",
+]
+
+[project.scripts]
+aggregate-results = "energy_ie_llm.workflow.aggregate_results:main"
+aggregate-run-results = "energy_ie_llm.workflow.aggregate_run_results:main"
+bootstrap-test-set = "energy_ie_llm.analysis.bootstrap.cli:main"
+check-model-artifact = "energy_ie_llm.workflow.check_model_artifact:main"
+check-vllm-kernels = "energy_ie_llm.compression.check_vllm_kernels:main"
+classify-anomalies = "energy_ie_llm.analysis.anomaly.cli:main"
+describe-serving = "energy_ie_llm.analysis.serving.describe.cli:main"
+bfcl-token-census = "energy_ie_llm.evaluation.bfcl.census:main"
+energy-model = "energy_ie_llm.analysis.energy_model.cli:main"
+energy-model-predictive = "energy_ie_llm.analysis.energy_model.predictive:main"
+energy-model-template-share = "energy_ie_llm.analysis.energy_model.template_share:main"
+energy-model-bootstrap = "energy_ie_llm.analysis.energy_model.bootstrap:main"
+energy-model-performance = "energy_ie_llm.analysis.energy_model.performance:main"
+energy-model-performance-sets = "energy_ie_llm.analysis.energy_model.performance_sets:main"
+energy-model-rq1 = "energy_ie_llm.analysis.energy_model.rq1:main"
+node-power = "energy_ie_llm.analysis.node_power.cli:main"
+download-bfcl ="energy_ie_llm.evaluation.bfcl.download_dataset:main"
+download-masakhaner2 = "energy_ie_llm.evaluation.masakha.download_dataset:main"
+download-rams = "energy_ie_llm.evaluation.ee.download_dataset:main"
+download-redocred = "energy_ie_llm.evaluation.re.download_redocred:main"
+materialize-compression = "energy_ie_llm.compression.materialize_compression:main"
+materialize-sweep = "energy_ie_llm.workflow.materialize_sweep:main"
+node-leases = "energy_ie_llm.workflow.node_leases:main"
+preserve-run-config-mtimes = "energy_ie_llm.workflow.config_mtime_preservation:main"
+repair-compression-companions = "energy_ie_llm.compression.repair_companion_files:main"
+rescore-ner = "energy_ie_llm.evaluation.ner_rescore.cli:main"
+rescore-redocred = "energy_ie_llm.evaluation.re.redocred.cli:main"
+run-compression = "energy_ie_llm.compression.run_compression:main"
+run-config = "energy_ie_llm.workflow.run_config:main"
+run-study = "energy_ie_llm.workflow.run_study:main"
+q-monitor = "energy_ie_llm.monitor.app:q_main"
+s-monitor = "energy_ie_llm.monitor.app:main"
+study-monitor = "energy_ie_llm.monitor.app:main"
+study-status = "energy_ie_llm.status:main"
+summarize-serving = "energy_ie_llm.analysis.serving.tables.cli:main"
+sync-models = "energy_ie_llm.sync_models:main"
+
+[project.optional-dependencies]
+notebooks = [
+  "ipykernel>=6.0",
+  "jupyter>=1.0",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.8",
+]
+
+[tool.uv]
+package = true
+
+# bfcl-eval pins numpy==1.26.4 and pulls every API-provider SDK for its model
+# handlers. We only import its AST checker and prompt-mode decoder, so its
+# declared requirements are replaced with the modules those two import; the
+# handler registry they reference is stubbed in evaluation/bfcl/upstream.py.
+[[tool.uv.dependency-metadata]]
+name = "bfcl-eval"
+version = "2026.3.23"
+requires-dist = [
+  "filelock",
+  "tree-sitter==0.21.3",
+  "tree-sitter-java==0.21.0",
+  "tree-sitter-javascript==0.21.4",
+]
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cu130", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+torchvision = [
+  { index = "pytorch-cu130", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[tool.uv.build-backend]
+module-name = "energy_ie_llm"
+module-root = "src"
+namespace = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: builds a tiny model and runs llm-compressor tracing on CPU (tens of seconds)",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]

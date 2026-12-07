@@ -1,0 +1,4 @@
+evaluation,scenario,unit,n_cells,mean_cell_ape,low,high,reference,delta,delta_low,delta_high
+"held-out task, nested selection","held-out task, nested selection",LLM x task,468,5.296140523868889,2.7599115140617436,8.508493267174352,"held-out task, nested selection",0.0,0.0,0.0
+"held-out task, fixed L4c-a recompute as prefill, ours","held-out task, fixed L4c-a recompute as prefill, ours",LLM x task,468,4.452019236996887,2.7606558478298355,6.302385384700281,"held-out task, fixed L4c-a recompute as prefill, ours",0.0,0.0,0.0
+"untouched study, fixed L4c-a recompute as prefill, ours","untouched study, fixed L4c-a recompute as prefill, ours",LLM x task,24,1.4872344179953079,0.9598582767856773,2.034337014903404,"untouched study, fixed L4c-a recompute as prefill, ours",0.0,0.0,0.0

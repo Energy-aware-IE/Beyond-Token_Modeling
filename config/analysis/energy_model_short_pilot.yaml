@@ -1,0 +1,44 @@
+# Override of config/analysis/energy_model.yaml: before-run prediction for a task that was never run before
+# (2026-12-03, a colleague's question on Section 4.2). The prefix-cache share comes from the real short pilot runs
+# (P1_short_pilot, scripts/pilot_runs_check.py -> pilot_cache_shares.csv), as measured and corrected for the cold
+# start of every language window, instead of from another full run of the task (PilotCachedShare). The output length
+# stays the 50-request pilot of the main config. The two reference scenarios (pilot share of a full run, calibrated
+# template) are repeated so that all four are scored on the same folds. Use:
+#   energy-model-predictive --config-override config/analysis/energy_model_short_pilot.yaml \
+#     --windows-from data/energy_model/2026-11-14_ladder2/windows.csv --output-dir data/energy_model/2026-12-03_short_pilot_share
+predictive:
+  short_pilot_shares: data/energy_model/2026-11-28_pilot_runs/pilot_cache_shares.csv
+  scenarios:
+    - {_target_: energy_ie_llm.analysis.energy_model.predictive.Measured}
+    # Reference: cache share of another full run of the task (the paper's 2.9 / 5.9 %).
+    - _target_: energy_ie_llm.analysis.energy_model.predictive.Combined
+      _convert_: object
+      estimates:
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.PilotCachedShare}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.PilotOutputLength}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityPreemptions}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityParallelism, calibrated: true}
+    # Reference: template share calibrated on the LLM's other tasks (no run of the task).
+    - _target_: energy_ie_llm.analysis.energy_model.predictive.Combined
+      _convert_: object
+      estimates:
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.TemplateCachedShare, calibrated: true}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.PilotOutputLength}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityPreemptions}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityParallelism, calibrated: true}
+    # New: share of the real short pilot run, as measured.
+    - _target_: energy_ie_llm.analysis.energy_model.predictive.Combined
+      _convert_: object
+      estimates:
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.ShortPilotCachedShare}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.PilotOutputLength}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityPreemptions}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityParallelism, calibrated: true}
+    # New: share of the real short pilot run, corrected for the cold first request of every language window.
+    - _target_: energy_ie_llm.analysis.energy_model.predictive.Combined
+      _convert_: object
+      estimates:
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.ShortPilotCachedShare, first_request: true}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.PilotOutputLength}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityPreemptions}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityParallelism, calibrated: true}

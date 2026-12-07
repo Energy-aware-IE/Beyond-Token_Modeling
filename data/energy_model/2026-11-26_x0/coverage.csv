@@ -1,0 +1,10 @@
+model,task,serving_cells,formats,cells,windows,studies,client_protocols
+gemma-4-12B-it,ee,1,1,1,9,X0_node_boundary,post
+gemma-4-12B-it,ner,1,2,2,180,X0_node_boundary,post
+gemma-4-12B-it,re,1,1,1,9,X0_node_boundary,post
+llama-3-3-70B-it,ee,1,1,1,9,X0_node_boundary,post
+llama-3-3-70B-it,ner,1,2,2,180,X0_node_boundary,post
+llama-3-3-70B-it,re,1,1,1,9,X0_node_boundary,post
+qwen-3.5-35B-A3B,ee,1,1,1,9,X0_node_boundary,post
+qwen-3.5-35B-A3B,ner,1,2,2,180,X0_node_boundary,post
+qwen-3.5-35B-A3B,re,1,1,1,9,X0_node_boundary,post

@@ -1,0 +1,2 @@
+"""Shared telemetry validation helpers."""
+

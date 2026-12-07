@@ -1,0 +1,35 @@
+,,,median_cell_ape,median_cell_ape,median_cell_ape,passes,passes,passes
+boundary,,,allocation,gpu,node,allocation,gpu,node
+evaluation,model,task,,,,,,
+held-out task,gemma-4-12B-it,ee,1.2307408010625245,0.901133366107344,1.886184954993964,True,True,True
+held-out task,gemma-4-12B-it,masakha,1.434988398116959,1.4622673367817385,1.7474491499279226,True,True,True
+held-out task,gemma-4-12B-it,ner,1.4264028160791915,1.8132037333602888,1.4044956045729289,True,True,True
+held-out task,gemma-4-12B-it,re,8.829483848288543,12.22479694125529,4.244730711066612,True,False,True
+held-out task,gemma-4-E4B-it,ee,3.706984654075049,2.99653673387453,5.441666110435597,True,True,True
+held-out task,gemma-4-E4B-it,masakha,1.4980560102992548,1.3418868408774554,3.7519517689132593,True,True,True
+held-out task,gemma-4-E4B-it,ner,4.3718571189575615,2.074318059356953,8.927865250146175,True,True,False
+held-out task,gemma-4-E4B-it,re,10.245793451190284,11.381642616336071,4.777144074559804,False,False,True
+held-out task,llama-3-3-70B-it,ee,1.3428049390368182,1.3590772322181586,1.4157825548705671,True,True,True
+held-out task,llama-3-3-70B-it,masakha,1.8645569183455597,1.7378586427561027,1.9872338576239617,True,True,True
+held-out task,llama-3-3-70B-it,ner,6.301666739651324,5.455180665884064,7.22848430127608,True,True,True
+held-out task,llama-3-3-70B-it,re,14.3147258190703,13.343048688341298,15.150196212545216,False,False,False
+held-out task,qwen-3.5-35B-A3B,ee,1.075020312054888,1.11113424180219,0.7972304390946987,True,True,True
+held-out task,qwen-3.5-35B-A3B,masakha,0.5982482358472805,0.5912337047093974,0.6108422618124619,True,True,True
+held-out task,qwen-3.5-35B-A3B,ner,0.4059012188482187,0.4889800101890876,0.5519619352638454,True,True,True
+held-out task,qwen-3.5-35B-A3B,re,8.378868301087401,7.896703796439369,9.436260785988743,True,True,True
+held-out task (baseline cell),gemma-4-12B-it,ee,2.433840251498925,1.917712513971196,3.6768995759268064,True,True,True
+held-out task (baseline cell),gemma-4-12B-it,masakha,2.277461437936557,2.086376536963998,2.51450680968612,True,True,True
+held-out task (baseline cell),gemma-4-12B-it,ner,0.8934964154132576,1.1078856172583929,0.4616259194293429,True,True,True
+held-out task (baseline cell),gemma-4-12B-it,re,14.233886840820944,17.005515238948703,8.014509666136002,False,False,True
+held-out task (baseline cell),gemma-4-E4B-it,ee,1.1079177343648117,1.4949139953839097,1.9011659603751097,True,True,True
+held-out task (baseline cell),gemma-4-E4B-it,masakha,2.6913198618688936,1.9420467743482748,4.839644974833837,True,True,True
+held-out task (baseline cell),gemma-4-E4B-it,ner,7.64366911012641,4.553651264966492,13.893335005317356,True,True,False
+held-out task (baseline cell),gemma-4-E4B-it,re,17.71577050581122,20.65816711320373,11.550352113434544,False,False,False
+held-out task (baseline cell),llama-3-3-70B-it,ee,0.6687811620498633,0.5629121068654341,0.7766648005206953,True,True,True
+held-out task (baseline cell),llama-3-3-70B-it,masakha,1.865001893380926,1.7254493243287414,2.0514840608404423,True,True,True
+held-out task (baseline cell),llama-3-3-70B-it,ner,1.219155241881476,1.2345013748756215,1.2094875291569576,True,True,True
+held-out task (baseline cell),llama-3-3-70B-it,re,21.68662557614015,18.26592540300317,25.37428737799815,False,False,False
+held-out task (baseline cell),qwen-3.5-35B-A3B,ee,1.152194633208686,1.0187786171188595,1.0569288685325842,True,True,True
+held-out task (baseline cell),qwen-3.5-35B-A3B,masakha,0.6889226723559811,0.6940878529116379,0.8759434242920405,True,True,True
+held-out task (baseline cell),qwen-3.5-35B-A3B,ner,0.2723997339544018,0.5517257058373966,0.6237734662110415,True,True,True
+held-out task (baseline cell),qwen-3.5-35B-A3B,re,4.638605487729574,3.742286335156142,6.119423608741311,True,True,True

@@ -1,0 +1,129 @@
+evaluation,rung,parent,estimator,delta_mean_cell_ape,delta_mape_preempted,judged,exploratory,verdict
+held-out cells,L1 computed prompt (H5),S1 base,NonNegativeRelativeLeastSquares,-12.18192274844011,-8.133543056015494,False,False,stays
+held-out cells,L1 computed prompt (H5),S1 base,RelativeLeastSquares,1.3257839110996388,8.100272933657656,False,False,dropped
+held-out cells,L2 batch-shared decode (H7),L1 computed prompt (H5),NonNegativeRelativeLeastSquares,-2.5536951598907036,-9.420381889692397,False,False,stays
+held-out cells,L2 batch-shared decode (H7),L1 computed prompt (H5),RelativeLeastSquares,-1.634658091967247,-4.175002797328807,False,False,stays
+held-out cells,L3 KV reads (H8),L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,-4.191447358194276,-13.31641687072564,False,False,stays
+held-out cells,L3 KV reads (H8),L2 batch-shared decode (H7),RelativeLeastSquares,-4.078845608347716,-13.324491592188195,False,False,stays
+held-out cells,"L3w KV reads, sliding window capped (H8)",L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,-3.998840275862109,-13.022806368712043,False,False,stays
+held-out cells,"L3w KV reads, sliding window capped (H8)",L2 batch-shared decode (H7),RelativeLeastSquares,-3.901029694691868,-13.030881090174569,False,False,stays
+held-out cells,"L4a preemptions, ours (H6)",L3 KV reads (H8),NonNegativeRelativeLeastSquares,0.0031129475460267564,0.31525394473568324,True,False,dropped
+held-out cells,"L4a preemptions, ours (H6)",L3 KV reads (H8),RelativeLeastSquares,0.006115725445938747,0.3174085449580395,True,False,dropped
+held-out cells,"L4b preemptions, maintainer (H6)",L3 KV reads (H8),NonNegativeRelativeLeastSquares,0.009971764524951077,0.30167597623679887,True,False,dropped
+held-out cells,"L4b preemptions, maintainer (H6)",L3 KV reads (H8),RelativeLeastSquares,0.013243431912356218,0.30438064081285043,True,False,dropped
+held-out cells,"L4c-a recompute as prefill, ours",L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.03389374398891887,0.10632683852177394,True,False,stays
+held-out cells,"L4c-a recompute as prefill, ours",L3 KV reads (H8),RelativeLeastSquares,-0.03215930441219639,0.10572830155677027,True,False,stays
+held-out cells,"L4c-b recompute as prefill, maintainer",L3 KV reads (H8),NonNegativeRelativeLeastSquares,0.0746394152649903,0.7707201406337449,True,False,dropped
+held-out cells,"L4c-b recompute as prefill, maintainer",L3 KV reads (H8),RelativeLeastSquares,0.07656195715056358,0.7704463829700914,True,False,dropped
+held-out cells,"L5a format + backend (H1, H2), on L4a","L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,-0.08246128152559917,-0.2216470516784077,True,False,stays
+held-out cells,"L5a format + backend (H1, H2), on L4a","L4a preemptions, ours (H6)",RelativeLeastSquares,-0.0565826297519576,-0.1074337992540424,True,False,dropped
+held-out cells,"L5b format + backend (H1, H2), on L4b","L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,-0.08404123858212564,-0.21616208704635742,True,False,stays
+held-out cells,"L5b format + backend (H1, H2), on L4b","L4b preemptions, maintainer (H6)",RelativeLeastSquares,-0.050663998836585344,-0.08157435622407627,True,False,dropped
+held-out cells,"X1 L3w, share by attention ops",L3 KV reads (H8),NonNegativeRelativeLeastSquares,0.08908594080395882,0.07144711887090471,False,True,not judged
+held-out cells,"X1 L3w, share by attention ops",L3 KV reads (H8),RelativeLeastSquares,0.07429477212763747,0.07144711887091315,False,True,not judged
+held-out cells,X2 L3 + prefill attention,L3 KV reads (H8),NonNegativeRelativeLeastSquares,0.008669727371585445,0.009549696419870024,False,True,not judged
+held-out cells,X2 L3 + prefill attention,L3 KV reads (H8),RelativeLeastSquares,-0.00948578337763939,0.05203078244852133,False,True,not judged
+held-out cells,X3 L4c-b + prefill attention,"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,0.018744687448702058,-0.09631290969409934,False,True,not judged
+held-out cells,X3 L4c-b + prefill attention,"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,0.024283555750143737,-0.09256510192396794,False,True,not judged
+held-out cells,X4 L3 without batch-shared decode,L3 KV reads (H8),NonNegativeRelativeLeastSquares,0.8492415960005237,1.201456264661961,False,False,not judged
+held-out cells,X4 L3 without batch-shared decode,L3 KV reads (H8),RelativeLeastSquares,0.8427839921440461,1.2086484087214577,False,False,not judged
+held-out cells,B Wilkins + c0,B Wilkins,NonNegativeRelativeLeastSquares,-3.931647771545995,-2.782398147240748,False,False,not judged
+held-out cells,B Wilkins + c0,B Wilkins,RelativeLeastSquares,-3.9054496409856423,-4.6296513100182555,False,False,not judged
+held-out cells,B Vellaisamy + c0,B Vellaisamy,NonNegativeRelativeLeastSquares,-7.517185079758274,1.26903198770842,False,False,not judged
+held-out cells,B Vellaisamy + c0,B Vellaisamy,RelativeLeastSquares,-7.51718507975826,1.2690319877084946,False,False,not judged
+held-out task,L1 computed prompt (H5),S1 base,NonNegativeRelativeLeastSquares,-22.192363874770457,-11.612342540896055,True,False,stays
+held-out task,L1 computed prompt (H5),S1 base,RelativeLeastSquares,2.3248320473633104,13.46393092053449,True,False,dropped
+held-out task,L2 batch-shared decode (H7),L1 computed prompt (H5),NonNegativeRelativeLeastSquares,-3.085392563053299,-7.127867600150601,True,False,stays
+held-out task,L2 batch-shared decode (H7),L1 computed prompt (H5),RelativeLeastSquares,-1.7186477718769133,-7.197602625333062,True,False,stays
+held-out task,L3 KV reads (H8),L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,-3.2704052477091397,-8.88495610009312,True,False,stays
+held-out task,L3 KV reads (H8),L2 batch-shared decode (H7),RelativeLeastSquares,-3.2498130509491086,-3.669841869098356,True,False,stays
+held-out task,"L3w KV reads, sliding window capped (H8)",L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,-2.018658339908363,-5.026656325530812,True,False,stays
+held-out task,"L3w KV reads, sliding window capped (H8)",L2 batch-shared decode (H7),RelativeLeastSquares,-2.1297839428998007,0.18845790546323116,True,False,stays
+held-out task,"L4a preemptions, ours (H6)",L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.07425197002404715,0.01326166950201113,False,False,dropped
+held-out task,"L4a preemptions, ours (H6)",L3 KV reads (H8),RelativeLeastSquares,1.265150256966371,7.094040278048613,False,False,dropped
+held-out task,"L4b preemptions, maintainer (H6)",L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.03868502826807507,-0.003249925115008878,False,False,dropped
+held-out task,"L4b preemptions, maintainer (H6)",L3 KV reads (H8),RelativeLeastSquares,1.6985284152159812,9.198293780727642,False,False,dropped
+held-out task,"L4c-a recompute as prefill, ours",L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.9625040347952467,-4.612169719203063,False,True,stays
+held-out task,"L4c-a recompute as prefill, ours",L3 KV reads (H8),RelativeLeastSquares,-0.9401922892918648,-4.506899561678187,False,True,stays
+held-out task,"L4c-b recompute as prefill, maintainer",L3 KV reads (H8),NonNegativeRelativeLeastSquares,-1.552050011434658,-7.30657344360218,False,True,dropped
+held-out task,"L4c-b recompute as prefill, maintainer",L3 KV reads (H8),RelativeLeastSquares,-1.5429069949820953,-7.365903103988945,False,True,dropped
+held-out task,"L5a format + backend (H1, H2), on L4a","L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,-0.28937357452069445,1.0289120054681824,True,False,stays
+held-out task,"L5a format + backend (H1, H2), on L4a","L4a preemptions, ours (H6)",RelativeLeastSquares,1.4443808813339842,3.7997144517255386,True,False,dropped
+held-out task,"L5b format + backend (H1, H2), on L4b","L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,-0.3160466502632371,1.0339294514938757,True,False,stays
+held-out task,"L5b format + backend (H1, H2), on L4b","L4b preemptions, maintainer (H6)",RelativeLeastSquares,1.4501650190501607,3.952970095789503,True,False,dropped
+held-out task,"X1 L3w, share by attention ops",L3 KV reads (H8),NonNegativeRelativeLeastSquares,0.6288164671153202,2.140093322619439,False,True,not judged
+held-out task,"X1 L3w, share by attention ops",L3 KV reads (H8),RelativeLeastSquares,0.4970986673640079,2.140093322619215,False,True,not judged
+held-out task,X2 L3 + prefill attention,L3 KV reads (H8),NonNegativeRelativeLeastSquares,0.3008382781746013,0.005753666005954727,False,True,not judged
+held-out task,X2 L3 + prefill attention,L3 KV reads (H8),RelativeLeastSquares,1.8077150009284049,2.631681027922742,False,True,not judged
+held-out task,X3 L4c-b + prefill attention,"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,0.6055270118812839,0.26569202200240927,False,True,not judged
+held-out task,X3 L4c-b + prefill attention,"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,2.4380269106370465,4.664755979394467,False,True,not judged
+held-out task,X4 L3 without batch-shared decode,L3 KV reads (H8),NonNegativeRelativeLeastSquares,1.9006462084561297,5.694163522919567,False,False,not judged
+held-out task,X4 L3 without batch-shared decode,L3 KV reads (H8),RelativeLeastSquares,2.858347637039315,5.169996616322983,False,False,not judged
+held-out task,B Wilkins + c0,B Wilkins,NonNegativeRelativeLeastSquares,-5.0859655750280055,-14.651276233890364,False,False,not judged
+held-out task,B Wilkins + c0,B Wilkins,RelativeLeastSquares,-13.686642625053437,-48.62109360162472,False,False,not judged
+held-out task,B Vellaisamy + c0,B Vellaisamy,NonNegativeRelativeLeastSquares,-5.904894887981662,5.123676394557442,False,False,not judged
+held-out task,B Vellaisamy + c0,B Vellaisamy,RelativeLeastSquares,-5.904894887981726,5.123676394557528,False,False,not judged
+held-out task (baseline cell),L1 computed prompt (H5),S1 base,NonNegativeRelativeLeastSquares,-20.55763298126824,-5.801298128148275,False,False,stays
+held-out task (baseline cell),L1 computed prompt (H5),S1 base,RelativeLeastSquares,2.3758491726804554,15.773600613100864,False,False,dropped
+held-out task (baseline cell),L2 batch-shared decode (H7),L1 computed prompt (H5),NonNegativeRelativeLeastSquares,-5.991367719538611,-15.939471922131013,False,False,stays
+held-out task (baseline cell),L2 batch-shared decode (H7),L1 computed prompt (H5),RelativeLeastSquares,-3.125419053927704,-8.803583197372799,False,False,stays
+held-out task (baseline cell),L3 KV reads (H8),L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,-2.12447429580687,-10.724383031877153,False,False,stays
+held-out task (baseline cell),L3 KV reads (H8),L2 batch-shared decode (H7),RelativeLeastSquares,-1.7071082850390695,-11.596802241245092,False,False,stays
+held-out task (baseline cell),"L3w KV reads, sliding window capped (H8)",L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,-1.6510049215233522,-9.041271451765653,False,False,stays
+held-out task (baseline cell),"L3w KV reads, sliding window capped (H8)",L2 batch-shared decode (H7),RelativeLeastSquares,-1.9487248070479257,-9.913690661133524,False,False,stays
+held-out task (baseline cell),"L4a preemptions, ours (H6)",L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.002884565876950518,-5.950795411990839e-14,False,False,dropped
+held-out task (baseline cell),"L4a preemptions, ours (H6)",L3 KV reads (H8),RelativeLeastSquares,1.265281151543923,6.193528664098407,False,False,dropped
+held-out task (baseline cell),"L4b preemptions, maintainer (H6)",L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.003006118611278197,-5.950795411990839e-14,False,False,dropped
+held-out task (baseline cell),"L4b preemptions, maintainer (H6)",L3 KV reads (H8),RelativeLeastSquares,3.4059661977485884,16.862652464485024,False,False,dropped
+held-out task (baseline cell),"L4c-a recompute as prefill, ours",L3 KV reads (H8),NonNegativeRelativeLeastSquares,1.1675494075684298,5.768404716729148,False,False,stays
+held-out task (baseline cell),"L4c-a recompute as prefill, ours",L3 KV reads (H8),RelativeLeastSquares,1.2244452680514852,5.8108473109307095,False,False,stays
+held-out task (baseline cell),"L4c-b recompute as prefill, maintainer",L3 KV reads (H8),NonNegativeRelativeLeastSquares,1.8710695674606495,9.268843946018603,False,False,dropped
+held-out task (baseline cell),"L4c-b recompute as prefill, maintainer",L3 KV reads (H8),RelativeLeastSquares,1.9898330832809643,9.34028816457255,False,False,dropped
+held-out task (baseline cell),"L5a format + backend (H1, H2), on L4a","L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,-0.8555405725227145,1.1648091776485057,False,False,stays
+held-out task (baseline cell),"L5a format + backend (H1, H2), on L4a","L4a preemptions, ours (H6)",RelativeLeastSquares,-0.9469723304751287,3.9904748068484714,False,False,dropped
+held-out task (baseline cell),"L5b format + backend (H1, H2), on L4b","L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,-0.8525138915368475,1.1648091776485057,False,False,stays
+held-out task (baseline cell),"L5b format + backend (H1, H2), on L4b","L4b preemptions, maintainer (H6)",RelativeLeastSquares,-1.0587545574695891,3.4003759922900407,False,False,dropped
+held-out task (baseline cell),"X1 L3w, share by attention ops",L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.025618387075580173,-0.5624125126691357,False,False,not judged
+held-out task (baseline cell),"X1 L3w, share by attention ops",L3 KV reads (H8),RelativeLeastSquares,-0.7747925431000313,-0.5624125126690931,False,False,not judged
+held-out task (baseline cell),X2 L3 + prefill attention,L3 KV reads (H8),NonNegativeRelativeLeastSquares,0.6892302577711504,0.00541474262052688,False,False,not judged
+held-out task (baseline cell),X2 L3 + prefill attention,L3 KV reads (H8),RelativeLeastSquares,2.9284290124299908,8.284310446288126,False,False,not judged
+held-out task (baseline cell),X3 L4c-b + prefill attention,"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,0.8860934368503264,0.011404494427448952,False,False,not judged
+held-out task (baseline cell),X3 L4c-b + prefill attention,"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,3.6477795307639207,10.357125490775417,False,False,not judged
+held-out task (baseline cell),X4 L3 without batch-shared decode,L3 KV reads (H8),NonNegativeRelativeLeastSquares,2.2930317211892133,9.861377209202992,False,False,not judged
+held-out task (baseline cell),X4 L3 without batch-shared decode,L3 KV reads (H8),RelativeLeastSquares,1.3604386379499696,4.100383618386358,False,False,not judged
+held-out task (baseline cell),B Wilkins + c0,B Wilkins,NonNegativeRelativeLeastSquares,-5.086472503724359,-14.684202457955557,False,False,not judged
+held-out task (baseline cell),B Wilkins + c0,B Wilkins,RelativeLeastSquares,-13.72643984202476,-52.909855176444694,False,False,not judged
+held-out task (baseline cell),B Vellaisamy + c0,B Vellaisamy,NonNegativeRelativeLeastSquares,-4.7044457096892955,8.14230011160329,False,False,not judged
+held-out task (baseline cell),B Vellaisamy + c0,B Vellaisamy,RelativeLeastSquares,-4.704445709689338,8.142300111603259,False,False,not judged
+held-out serving cell,L1 computed prompt (H5),S1 base,NonNegativeRelativeLeastSquares,-12.072207872554198,-8.065677616320343,False,False,stays
+held-out serving cell,L1 computed prompt (H5),S1 base,RelativeLeastSquares,1.23696272207878,7.990995383913349,False,False,dropped
+held-out serving cell,L2 batch-shared decode (H7),L1 computed prompt (H5),NonNegativeRelativeLeastSquares,-2.5133566937127423,-9.304578557747504,False,False,stays
+held-out serving cell,L2 batch-shared decode (H7),L1 computed prompt (H5),RelativeLeastSquares,-1.5181225001100778,-4.019974341840852,False,False,stays
+held-out serving cell,L3 KV reads (H8),L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,-4.177138249221425,-13.238380830552211,False,False,stays
+held-out serving cell,L3 KV reads (H8),L2 batch-shared decode (H7),RelativeLeastSquares,-4.070942132494681,-13.25380274146727,False,False,stays
+held-out serving cell,"L3w KV reads, sliding window capped (H8)",L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,-3.998366698114581,-12.939920949068863,False,False,stays
+held-out serving cell,"L3w KV reads, sliding window capped (H8)",L2 batch-shared decode (H7),RelativeLeastSquares,-3.904624694955647,-12.955342859983865,False,False,stays
+held-out serving cell,"L4a preemptions, ours (H6)",L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.0291222093007375,0.18622805150916655,True,False,dropped
+held-out serving cell,"L4a preemptions, ours (H6)",L3 KV reads (H8),RelativeLeastSquares,-0.027474212374372753,0.18928562371394886,True,False,dropped
+held-out serving cell,"L4b preemptions, maintainer (H6)",L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.0210711959123977,0.17669324349631355,True,False,dropped
+held-out serving cell,"L4b preemptions, maintainer (H6)",L3 KV reads (H8),RelativeLeastSquares,-0.019121709153375743,0.1804421693803726,True,False,dropped
+held-out serving cell,"L4c-a recompute as prefill, ours",L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.053868357972869374,0.01916858946046096,True,False,stays
+held-out serving cell,"L4c-a recompute as prefill, ours",L3 KV reads (H8),RelativeLeastSquares,-0.05348288828643821,0.019045758754715703,True,False,stays
+held-out serving cell,"L4c-b recompute as prefill, maintainer",L3 KV reads (H8),NonNegativeRelativeLeastSquares,0.04369895562551607,0.6404166000277187,True,False,dropped
+held-out serving cell,"L4c-b recompute as prefill, maintainer",L3 KV reads (H8),RelativeLeastSquares,0.045246718246953144,0.6410950210598236,True,False,dropped
+held-out serving cell,"L5a format + backend (H1, H2), on L4a","L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,-0.07695085547174552,-0.2183165699580778,False,False,stays
+held-out serving cell,"L5a format + backend (H1, H2), on L4a","L4a preemptions, ours (H6)",RelativeLeastSquares,-0.08031065044307817,-0.12609836871374736,False,False,dropped
+held-out serving cell,"L5b format + backend (H1, H2), on L4b","L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,-0.08001936026555012,-0.21227258296038665,False,False,stays
+held-out serving cell,"L5b format + backend (H1, H2), on L4b","L4b preemptions, maintainer (H6)",RelativeLeastSquares,-0.07644733080890886,-0.10222647916745276,False,False,dropped
+held-out serving cell,"X1 L3w, share by attention ops",L3 KV reads (H8),NonNegativeRelativeLeastSquares,0.0817157001416553,0.08020164971195598,False,False,not judged
+held-out serving cell,"X1 L3w, share by attention ops",L3 KV reads (H8),RelativeLeastSquares,0.06926158657382486,0.08020164971193866,False,False,not judged
+held-out serving cell,X2 L3 + prefill attention,L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.014970405619818328,0.011444119275381581,False,False,not judged
+held-out serving cell,X2 L3 + prefill attention,L3 KV reads (H8),RelativeLeastSquares,-0.037853122495186575,0.03341593738134252,False,False,not judged
+held-out serving cell,X3 L4c-b + prefill attention,"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,-0.009935683952437158,-0.09291468148422588,False,False,not judged
+held-out serving cell,X3 L4c-b + prefill attention,"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,-0.003333949050943641,-0.09112193392005619,False,False,not judged
+held-out serving cell,X4 L3 without batch-shared decode,L3 KV reads (H8),NonNegativeRelativeLeastSquares,0.8669032849730447,1.23737279554364,False,False,not judged
+held-out serving cell,X4 L3 without batch-shared decode,L3 KV reads (H8),RelativeLeastSquares,0.865574638063876,1.2491316398804493,False,False,not judged
+held-out serving cell,B Wilkins + c0,B Wilkins,NonNegativeRelativeLeastSquares,-3.790674535775821,-2.5949443638658583,False,False,not judged
+held-out serving cell,B Wilkins + c0,B Wilkins,RelativeLeastSquares,-3.7812208769950377,-4.396616527043506,False,False,not judged
+held-out serving cell,B Vellaisamy + c0,B Vellaisamy,NonNegativeRelativeLeastSquares,-7.3910754591947025,1.2288012458510806,False,False,not judged
+held-out serving cell,B Vellaisamy + c0,B Vellaisamy,RelativeLeastSquares,-7.39107545919472,1.2288012458510629,False,False,not judged

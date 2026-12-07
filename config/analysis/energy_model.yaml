@@ -1,0 +1,327 @@
+# Data selection and strategies of the `energy-model` CLI (src/energy_ie_llm/analysis/energy_model/).
+#
+# This file is the ONE place the study selection lives. Every entry records why it is used and
+# when that was decided; the reasons are summarised in docs/handoff/decisions.md, and
+# tests/analysis/test_energy_model.py checks the rules below. Change the selection here, never as
+# a CLI default, and add the decision to docs/handoff/decisions.md.
+
+studies:
+  - study: B0_serving_sweep_ner_postfix
+    tasks: [ner]
+    client_protocol: post
+    reason: NER serving grid re-measured after the client fix (the fix changed NER energy).
+    decided: 2026-10-27
+  - study: B0_serving_sweep_ee_postfix
+    tasks: [ee]
+    client_protocol: post
+    reason: EE serving grid re-measured after the client fix (time metrics).
+    decided: 2026-10-27
+  - study: B0_serving_sweep
+    tasks: [masakha, re]
+    client_protocol: pre
+    reason: >-
+      No post-fix serving grid for MasakhaNER and RE; the client fix did not change their energy,
+      so the pre-fix B0 grid is used (maintainer). No time to finish the post-fix Masakha/RE grids;
+      they are needed only for per-cell DCGM activity later.
+    decided: 2026-11-10
+  - study: B0_serving_baseline_kv_masakha_re_postfix
+    tasks: [masakha, re]
+    client_protocol: post
+    reason: Post-fix baseline cell of MasakhaNER and RE (bf16 KV kept by the filter).
+    decided: 2026-11-10
+  - study: B1_extended_formats
+    tasks: []
+    client_protocol: post
+    reason: Output formats missing from B0 (yaml, ebnf grammars, guidance) at the baseline cell.
+    decided: 2026-11-10
+
+# Strategies (Hydra targets). Scope: no quantisation, BF16 weights with bf16 KV cache.
+filter:
+  _target_: energy_ie_llm.analysis.energy_model.collect.UnquantisedBf16Filter
+# Main estimator: all coefficients >= 0 (decisions register 2026-11-13/14); the unconstrained one is
+# scored next to it.
+estimator:
+  _target_: energy_ie_llm.analysis.energy_model.estimators.NonNegativeRelativeLeastSquares
+reference_estimator:
+  _target_: energy_ie_llm.analysis.energy_model.estimators.RelativeLeastSquares
+# Per-request output lengths (sum of T_out^2 / 2 per window, for the KV term), read from the
+# responses files when the window table lacks them.
+request_tokens:
+  _target_: energy_ie_llm.analysis.energy_model.request_tokens.GeneratedResponsesReader
+  workers: 8
+# Loaded-idle GPU power per run, from the idle_power rule of notebooks/workflow (same settings for
+# every study, asserted). Roots are relative to $MAIN_DATA_ROOT (else $DATA_ROOT). B0_serving_sweep's
+# outputs are in the main analysis root; the other four studies' outputs exist only in the maintainer's
+# agent analysis root (decisions register 2026-11-15).
+idle_power:
+  _target_: energy_ie_llm.analysis.energy_model.static_power.IdlePowerJsonReader
+  roots:
+    B0_serving_sweep: outputs/analysis
+    B0_serving_sweep_ner_postfix: agent/outputs/analysis
+    B0_serving_sweep_ee_postfix: agent/outputs/analysis
+    B0_serving_baseline_kv_masakha_re_postfix: agent/outputs/analysis
+    B1_extended_formats: agent/outputs/analysis
+# Rungs whose coefficients are split into static (P_idle x time) and dynamic parts (static_split.csv);
+# X4 drops N_out/B̄ to show the fixed time per window it absorbs (A2, 2026-11-15).
+static_split_rungs: ["L3 KV reads (H8)", "X4 L3 without batch-shared decode"]
+# RQ2 comparisons (A3, decisions register 2026-11-15): serving cells within LLM x task x format x backend
+# x study on the serving grid (reference = the CLI baseline cell, asserted); output formats within LLM x
+# task x client protocol at the baseline cell (pre and post never mixed).
+mechanism:
+  serving:
+    _target_: energy_ie_llm.analysis.energy_model.mechanism.ServingCellFactor
+    key: [model, task, file_type, decoding, study]
+    max_num_seqs: 512
+    max_num_batched_tokens: 16384
+  formats:
+    _target_: energy_ie_llm.analysis.energy_model.mechanism.OutputFormatFactor
+    key: [model, task, client_protocol]
+    reference_format: json/none
+# RQ3 (decisions register 2026-11-17): serving cells compared on energy and on latency / throughput
+# (energy-model-performance), within the mechanism serving key. TPOT and output throughput are the main
+# metrics, TTFT and end-to-end latency secondary (offline batch load: mostly queueing). Latencies are
+# vLLM's server-side request histograms averaged per window; run time is the energy window's duration.
+# RQ3 with best sets (energy_model/performance_sets.py; statistics rules of dev/quantization,
+# docs/handoff/ics2027_statistics_rules.md): Gupta best sets (Welch / Bonferroni, P* 0.95) per key and measure,
+# energy two ways: our window energy (every run) and the maintainer's E_norm after the edge_undercount exclusion.
+performance_sets:
+  rule: {_target_: energy_ie_llm.analysis.serving_optimum.selection.WelchGuptaSubset, level: 0.95}
+  energies:
+    - {_target_: energy_ie_llm.analysis.energy_model.performance_sets.WindowEnergy}
+    - _target_: energy_ie_llm.analysis.energy_model.performance_sets.RunTableEnergy
+      name: energy_norm
+      column: energy_norm
+      roots:
+        B0_serving_sweep: agent/outputs/analysis
+        B0_serving_sweep_ner_postfix: agent/outputs/analysis
+        B0_serving_sweep_ee_postfix: agent/outputs/analysis
+        B0_serving_baseline_kv_masakha_re_postfix: agent/outputs/analysis
+        B1_extended_formats: agent/outputs/analysis
+performance:
+  energy: {_target_: energy_ie_llm.analysis.energy_model.performance.ColumnMetric, metric: energy_j, column: energy_j}
+  metrics:
+    - {_target_: energy_ie_llm.analysis.energy_model.performance.OutputThroughput}
+    - {_target_: energy_ie_llm.analysis.energy_model.performance.ColumnMetric, metric: tpot_s, column: tpot_s}
+    - {_target_: energy_ie_llm.analysis.energy_model.performance.ColumnMetric, metric: ttft_s, column: ttft_mean_s}
+    - {_target_: energy_ie_llm.analysis.energy_model.performance.ColumnMetric, metric: e2e_s, column: e2e_latency_mean_s}
+    - {_target_: energy_ie_llm.analysis.energy_model.performance.ColumnMetric, metric: run_time_s, column: time_s}
+# A5 predictive version (energy-model-predictive; decisions register 2026-11-15, 2026-11-28): coefficients fitted on
+# measured training inputs, held-out windows scored with estimated inputs; estimates learn per fold only
+# from the training windows (see predictive.py). Estimator = the main `estimator` above. Rung = the final rung
+# (2026-11-28; was L3 before the preemption estimate existed). The cache share comes from the prompt template
+# (energy-model-template-share), so no input of a held-out window is measured.
+predictive:
+  rung: "L4c-a recompute as prefill, ours"
+  evaluations: ["held-out cells", "held-out serving cell", "held-out task"]
+  folds: 10
+  seed: 0
+  pilot_size: 50
+  pilot_seed: 0
+  # How the pilot's requests are drawn: in proportion to the request strata (BFCL categories, known before the run),
+  # share-weighted means (2026-11-28; 20-seed check on B3: |N_out error| of a 50-request pilot 5.3-14.5 % random vs
+  # 4.1-10.6 % stratified per LLM x protocol). IE tasks have one stratum per window, so it equals the random sample.
+  pilot_sampler: {_target_: energy_ie_llm.analysis.energy_model.predictive.StratifiedPilotSampler}
+  # Pilot draws (seeds pilot_seed ... pilot_seed + pilot_draws - 1): every pilot-based scenario is scored on each;
+  # tables report the mean over draws with its range (decisions register 2026-11-28). The first draw is the main one
+  # (predictive_scores.csv, bootstrap intervals in predictive_intervals.csv).
+  pilot_draws: 10
+  template_prefix: data/energy_model/2026-11-28_template_share/template_prefix.csv
+  # KV-cache groups that hold a fixed per-request state block (hybrid LLMs; the capacity estimates count the pool in
+  # num_gpu_blocks and add these blocks per running request). Qwen3.5-35B-A3B: 40 layers = 10 full attention + 30 Gated
+  # DeltaNet (docs/architectures/qwen-3.5-35B-A3B.md), grouped by vLLM into 4 groups of 10 = 1 attention + 3 state
+  # groups; measured peak running requests = num_gpu_blocks / 4 in every task and budget (findings "What bounds
+  # parallelism", 2026-11-28). Dense LLMs are absent (0).
+  state_groups:
+    qwen-3.5-35B-A3B: 3
+  scenarios:
+    - {_target_: energy_ie_llm.analysis.energy_model.predictive.Measured}
+    - {_target_: energy_ie_llm.analysis.energy_model.predictive.OutputLengthError, error: 0.15}
+    - {_target_: energy_ie_llm.analysis.energy_model.predictive.OutputLengthError, error: -0.15}
+    - {_target_: energy_ie_llm.analysis.energy_model.predictive.PilotOutputLength}
+    - {_target_: energy_ie_llm.analysis.energy_model.predictive.DonorCachedShare}
+    - {_target_: energy_ie_llm.analysis.energy_model.predictive.PilotCachedShare}
+    - {_target_: energy_ie_llm.analysis.energy_model.predictive.TemplateCachedShare}
+    - {_target_: energy_ie_llm.analysis.energy_model.predictive.TemplateCachedShare, calibrated: true}
+    - {_target_: energy_ie_llm.analysis.energy_model.predictive.NoPreemptions}
+    - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityPreemptions}
+    - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityParallelism}
+    - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityParallelism, calibrated: true}
+    # Known task (history of the same LLM x task x prompt x language): donor cache share.
+    - _target_: energy_ie_llm.analysis.energy_model.predictive.Combined
+      _convert_: object  # nested estimates as objects, not structured configs
+      estimates:
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.DonorCachedShare}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.PilotOutputLength}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityPreemptions}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityParallelism, calibrated: true}
+    # New task with a pilot: output length and cache share from a 50-request pilot of the task.
+    - _target_: energy_ie_llm.analysis.energy_model.predictive.Combined
+      _convert_: object
+      estimates:
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.PilotCachedShare}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.PilotOutputLength}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityPreemptions}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityParallelism, calibrated: true}
+    # New task without a pilot run of its cache: template cache share calibrated on the LLM's other tasks.
+    - _target_: energy_ie_llm.analysis.energy_model.predictive.Combined
+      _convert_: object
+      estimates:
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.TemplateCachedShare, calibrated: true}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.PilotOutputLength}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityPreemptions}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityParallelism, calibrated: true}
+    # Uncalibrated: only the template, the pilot and the KV capacity.
+    - _target_: energy_ie_llm.analysis.energy_model.predictive.Combined
+      _convert_: object
+      estimates:
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.TemplateCachedShare}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.PilotOutputLength}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityPreemptions}
+        - {_target_: energy_ie_llm.analysis.energy_model.predictive.CapacityParallelism}
+# Final rung of the energy equation (decisions register 2026-11-17); energy-model asserts it is in the ladder.
+final_rung: "L4c-a recompute as prefill, ours"
+# RQ1 tables (energy-model-rq1, 2026-11-27): per-task held-out errors of the final rung next to the published
+# forms and option 1, and the task-weight sensitivity (decisions register 2026-11-13: main fit relative error per
+# window, task-balanced weights only as sensitivity). The first weighting must be the main fit.
+rq1:
+  compare_rungs: ["B option 1", "B Wilkins + c0", "B Vellaisamy + c0", "L3 KV reads (H8)"]
+  weightings:
+    - {_target_: energy_ie_llm.analysis.energy_model.evaluation.RelativeErrorWeighting}
+    - {_target_: energy_ie_llm.analysis.energy_model.evaluation.TaskBalancedWeighting}
+# Pass criteria on cell means per LLM x held-out task, fixed before the step-2 results (2026-11-14).
+thresholds:
+  median_cell_ape: 10.0
+  max_cell_ape: 20.0
+  evaluations: ["held-out task", "held-out task (baseline cell)"]
+serving_metrics:
+  _target_: energy_ie_llm.analysis.energy_model.serving_metrics.VllmDcgmMetrics
+
+# Coverage check: an LLM x task measured at fewer serving cells than expected is reported.
+# B0 grid = max_num_seqs {256, 512, 768} x max_num_batched_tokens {8192, 16384, 32768}.
+expected_serving_cells:
+  default: 9
+  # max_num_seqs 768 is not possible for Qwen at 0.9 GPU memory utilisation
+  # (config/studies/B0_serving_sweep.yaml), so its grid has 6 cells by design.
+  qwen-3.5-35B-A3B: 6
+
+# Ladder (decisions register 2026-11-13/14, docs/handoff/energy_prediction.md §2a "Step 2 run sheet").
+# Each rung lists all its terms; `parent` is the rung it is compared with, `judged_on` the
+# evaluations ("held-out cells", "held-out task", "held-out task (baseline cell)",
+# "held-out serving cell") that decide whether the added term stays (any decrease of the mean
+# cell APE). The preemption term is judged on held-out cells / serving cells only: preemptions
+# occur almost only in RE, so a held-out RE has no c_pre data. The 2026-11-12 ladder S0..S5 stays
+# selectable: `ladder: {_target_: energy_ie_llm.analysis.energy_model.features.LegacyLadder}`.
+terms:
+  intercept: &intercept {_target_: energy_ie_llm.analysis.energy_model.features.Intercept}
+  requests: &requests {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: n_requests}
+  output: &output {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: n_gen_tokens}
+  prompt: &prompt {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: n_prompt_tokens}
+  prompt_computed: &prompt_computed {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: n_prompt_tokens_computed}
+  prompt_cached: &prompt_cached {_target_: energy_ie_llm.analysis.energy_model.features.CachedPrompt}
+  batch_shared: &batch_shared {_target_: energy_ie_llm.analysis.energy_model.features.BatchSharedDecode}
+  kv_reads: &kv_reads {_target_: energy_ie_llm.analysis.energy_model.features.KvReads}
+  attention: &attention {_target_: energy_ie_llm.analysis.energy_model.features.Attention}
+  # Sliding-window-aware KV reads (rung L3w, decided 2026-11-14). full_share = KV elements read per
+  # context token in full-attention layers / all attention layers, from docs/architectures/<model>.md:
+  # gemma-4-12B-it: 40 sliding layers K 2048 + V 2048, 8 full layers K 512 (attention_k_eq_v, counted
+  #   as K and V reads: 1024), sliding_window 1024 -> 8192 / 172032 = 0.048;
+  # gemma-4-E4B-it: 35 sliding layers 512 + 512, 7 full layers 1024 + 1024 (18 KV-shared layers read
+  #   their source layer's KV and follow layer_types), sliding_window 512 -> 14336 / 50176 = 0.286;
+  # llama: all layers full attention; qwen: 10 full-attention layers, 30 GDN layers without
+  #   context-growing KV (a constant factor, absorbed by c_kv).
+  kv_windowed: &kv_windowed
+    _target_: energy_ie_llm.analysis.energy_model.features.WindowedKvReads
+    layouts:
+      gemma-4-12B-it: {full_share: 0.048, window: 1024}
+      gemma-4-E4B-it: {full_share: 0.286, window: 512}
+      llama-3-3-70B-it: {full_share: 1.0, window: null}
+      qwen-3.5-35B-A3B: {full_share: 1.0, window: null}
+  # Exploratory (added 2026-11-14 after the first step-2 results, decisions register): full_share by
+  # attention operations instead of KV bytes. q_proj widths in docs/architectures/: Gemma-12B sliding
+  # 4096 (16 heads x 256), full 8192 (16 x 512) -> 8*8192 / (40*4096 + 8*8192) = 0.286; Gemma-E4B
+  # sliding 2048, full 4096 -> 7*4096 / (35*2048 + 7*4096) = 0.286.
+  kv_windowed_ops: &kv_windowed_ops
+    _target_: energy_ie_llm.analysis.energy_model.features.WindowedKvReads
+    layouts:
+      gemma-4-12B-it: {full_share: 0.286, window: 1024}
+      gemma-4-E4B-it: {full_share: 0.286, window: 512}
+      llama-3-3-70B-it: {full_share: 1.0, window: null}
+      qwen-3.5-35B-A3B: {full_share: 1.0, window: null}
+  prefill_attention: &prefill_attention {_target_: energy_ie_llm.analysis.energy_model.features.PrefillAttention}
+  # L-bar_ctx estimates, not decided (2026-11-13): (a) ours, (b) the maintainer's.
+  context_ours: &context_ours {_target_: energy_ie_llm.analysis.energy_model.features.PromptOutputContext, prompt: n_prompt_tokens_computed, output_share: 0.0}
+  context_maintainer: &context_maintainer {_target_: energy_ie_llm.analysis.energy_model.features.PromptOutputContext, prompt: n_prompt_tokens_computed, output_share: 0.5}
+  format_shift: &format_shift {_target_: energy_ie_llm.analysis.energy_model.features.LevelShift, factor: file_type, reference: json, levels: [dst, yaml], count: n_gen_tokens}
+  backend_shift: &backend_shift {_target_: energy_ie_llm.analysis.energy_model.features.LevelShift, factor: decoding, reference: none, levels: [xgrammar, guidance], count: n_gen_tokens}
+
+ladder:
+  _target_: energy_ie_llm.analysis.energy_model.features.ConfiguredLadder
+  _convert_: all
+  configured:
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "S1 base",
+       terms: [*intercept, *requests, *output, *prompt]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "L1 computed prompt (H5)", parent: "S1 base",
+       judged_on: ["held-out task"], terms: [*intercept, *requests, *output, *prompt_computed]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "L2 batch-shared decode (H7)", parent: "L1 computed prompt (H5)",
+       judged_on: ["held-out task"], terms: [*intercept, *output, *prompt_computed, *batch_shared]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "L3 KV reads (H8)", parent: "L2 batch-shared decode (H7)",
+       judged_on: ["held-out task"], terms: [*intercept, *output, *prompt_computed, *batch_shared, *kv_reads]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "L3w KV reads, sliding window capped (H8)", parent: "L2 batch-shared decode (H7)",
+       judged_on: ["held-out task"], terms: [*intercept, *output, *prompt_computed, *batch_shared, *kv_windowed]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "L4a preemptions, ours (H6)", parent: "L3 KV reads (H8)",
+       judged_on: ["held-out cells", "held-out serving cell"],
+       terms: [*intercept, *output, *prompt_computed, *batch_shared, *kv_reads,
+               {_target_: energy_ie_llm.analysis.energy_model.features.PreemptionRecompute, proxy: *context_ours}]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "L4b preemptions, maintainer (H6)", parent: "L3 KV reads (H8)",
+       judged_on: ["held-out cells", "held-out serving cell"],
+       terms: [*intercept, *output, *prompt_computed, *batch_shared, *kv_reads,
+               {_target_: energy_ie_llm.analysis.energy_model.features.PreemptionRecompute, proxy: *context_maintainer}]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "L4c-a recompute as prefill, ours", parent: "L3 KV reads (H8)",
+       judged_on: ["held-out cells", "held-out serving cell"], explored_on: ["held-out task"],
+       terms: [*intercept, *output, *batch_shared, *kv_reads,
+               {_target_: energy_ie_llm.analysis.energy_model.features.PrefillWithRecompute, proxy: *context_ours}]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "L4c-b recompute as prefill, maintainer", parent: "L3 KV reads (H8)",
+       judged_on: ["held-out cells", "held-out serving cell"], explored_on: ["held-out task"],
+       terms: [*intercept, *output, *batch_shared, *kv_reads,
+               {_target_: energy_ie_llm.analysis.energy_model.features.PrefillWithRecompute, proxy: *context_maintainer}]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "L5a format + backend (H1, H2), on L4a", parent: "L4a preemptions, ours (H6)",
+       judged_on: ["held-out cells", "held-out task"],
+       terms: [*intercept, *output, *prompt_computed, *batch_shared, *kv_reads,
+               {_target_: energy_ie_llm.analysis.energy_model.features.PreemptionRecompute, proxy: *context_ours},
+               *format_shift, *backend_shift]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "L5b format + backend (H1, H2), on L4b", parent: "L4b preemptions, maintainer (H6)",
+       judged_on: ["held-out cells", "held-out task"],
+       terms: [*intercept, *output, *prompt_computed, *batch_shared, *kv_reads,
+               {_target_: energy_ie_llm.analysis.energy_model.features.PreemptionRecompute, proxy: *context_maintainer},
+               *format_shift, *backend_shift]}
+    # Exploratory rungs (2026-11-14, after the first results; judged rows are reported, not decisive;
+    # confirm on BFCL): L3w with full_share by attention operations, and L3 + prefill attention.
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "X1 L3w, share by attention ops", parent: "L3 KV reads (H8)",
+       family: exploratory, explored_on: ["held-out task", "held-out cells"],
+       terms: [*intercept, *output, *prompt_computed, *batch_shared, *kv_windowed_ops]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "X2 L3 + prefill attention", parent: "L3 KV reads (H8)",
+       family: exploratory, explored_on: ["held-out task", "held-out cells"],
+       terms: [*intercept, *output, *prompt_computed, *batch_shared, *kv_reads, *prefill_attention]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "X3 L4c-b + prefill attention", parent: "L4c-b recompute as prefill, maintainer",
+       family: exploratory, explored_on: ["held-out task", "held-out cells"],
+       terms: [*intercept, *output, *batch_shared, *kv_reads, *prefill_attention,
+               {_target_: energy_ie_llm.analysis.energy_model.features.PrefillWithRecompute, proxy: *context_maintainer}]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "X4 L3 without batch-shared decode", parent: "L3 KV reads (H8)",
+       family: diagnostic, terms: [*intercept, *output, *prompt_computed, *kv_reads]}
+    # Option 3 (A3 / RQ2, 2026-11-15): power per active second x measured time + the L3 work terms.
+    # Explanatory (time is an outcome): coefficients only, never scored on held-out windows. Time is
+    # nearly linear in the work terms, so the time coefficient is not a static power (§4.5).
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "O3 static power x time + L3 work",
+       family: explanatory, terms: [{_target_: energy_ie_llm.analysis.energy_model.features.ActiveTime},
+                                    *output, *prompt_computed, *batch_shared, *kv_reads]}
+    # Literature baselines at window level (2026-11-14, A1): without intercept (main), with c0 (check).
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "B Wilkins", family: baseline,
+       terms: [*prompt, *output, *attention]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "B Wilkins + c0", family: baseline, parent: "B Wilkins",
+       terms: [*intercept, *prompt, *output, *attention]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "B Vellaisamy", family: baseline,
+       terms: [*requests, *output]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "B Vellaisamy + c0", family: baseline, parent: "B Vellaisamy",
+       terms: [*intercept, *requests, *output]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "B option 1", family: baseline,
+       terms: [*intercept, *prompt_computed, *prompt_cached, *output, *kv_reads]}

@@ -1,0 +1,1 @@
+model,task,client_protocol,level,energy_j,time_s,e_static_j,p_idle_w,running_mean,sm_active,dram_active,power_cap_share,energy_j_ref,time_s_ref,e_static_j_ref,p_idle_w_ref,running_mean_ref,sm_active_ref,dram_active_ref,power_cap_share_ref,n_strata,dlog_energy,dlog_time,d_energy_pct,static_time_pct,static_idle_pct,dlog_power,dynamic_pct,factor,reference

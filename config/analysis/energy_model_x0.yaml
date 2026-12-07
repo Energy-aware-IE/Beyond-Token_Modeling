@@ -1,0 +1,24 @@
+# Override of config/analysis/energy_model.yaml for the X0 node-boundary study (ICS energy validation plan P0,
+# approved 2026-11-25). Use: energy-model --config-override config/analysis/energy_model_x0.yaml
+#   --runs-root <RUNS_ROOT>/outputs/runs --output-dir data/energy_model/<date>_x0
+# Whole-node (sbatch --exclusive) runs at the baseline cell 512 / 16384, BF16, bf16 KV, MFU switch on, 3 reps:
+# NER json and json+schema (xgrammar), EE, RE; Gemma-4-12B, Qwen-3.5-35B (1 GPU), Llama-3.3-70B (2 GPUs).
+# Used only for the window table (DCGM energy per window, joined with BMC telemetry node power by node-power); X0 has
+# one serving cell, so the serving evaluations of the ladder are not meaningful on it.
+studies:
+  - study: X0_node_boundary
+    tasks: []
+    client_protocol: post
+    reason: >-
+      Node-boundary energy (CPU side, idle GPUs) of baseline-cell runs on whole nodes, joined with BMC telemetry;
+      separate from the main selection.
+    decided: 2026-11-25
+# P_idle of the X0 runs: scripts/idle_power_for_study.py with the workflow's default strategies (as B2).
+idle_power:
+  _target_: energy_ie_llm.analysis.energy_model.static_power.IdlePowerJsonReader
+  roots:
+    X0_node_boundary: <DATA_ROOT>/repo/data/energy_model/2026-11-26_x0/analysis
+mfu_details:
+  reader:
+    _target_: energy_ie_llm.analysis.energy_model.mfu_windows.VllmLogMfuReader
+  ladder_windows: switched_on

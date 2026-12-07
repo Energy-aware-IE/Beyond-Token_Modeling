@@ -1,0 +1,17 @@
+# Override of config/analysis/energy_model.yaml for the BF16 arms of the maintainer's BFCL studies at the baseline
+# cell (decisions register 2026-11-17, RQ4: T2_bfcl_transfer(+_qwen), T2_bfcl_constrained(+_qwen); post-fix, 7 reps;
+# protocols pycall, fc, pycall + ebnf, fc + structural_tag). Idle power with T2's own study override (as written
+# by the maintainer's workflow). Use: energy-model --config-override config/analysis/energy_model_t2.yaml
+#   --windows-only --output-dir data/energy_model/<date>_t2   (quantised arms dropped by the BF16 filter)
+studies:
+  - {study: T2_bfcl_transfer, tasks: [], client_protocol: post, reason: "RQ4 BFCL BF16 arms, baseline cell", decided: 2026-11-17}
+  - {study: T2_bfcl_transfer_qwen, tasks: [], client_protocol: post, reason: "RQ4 BFCL BF16 arms (Qwen)", decided: 2026-11-17}
+  - {study: T2_bfcl_constrained, tasks: [], client_protocol: post, reason: "RQ4 BFCL BF16 arms with grammar", decided: 2026-11-17}
+  - {study: T2_bfcl_constrained_qwen, tasks: [], client_protocol: post, reason: "RQ4 BFCL BF16 arms with grammar (Qwen)", decided: 2026-11-17}
+idle_power:
+  _target_: energy_ie_llm.analysis.energy_model.static_power.IdlePowerJsonReader
+  roots:
+    T2_bfcl_transfer: agent/outputs/analysis
+    T2_bfcl_transfer_qwen: agent/outputs/analysis
+    T2_bfcl_constrained: agent/outputs/analysis
+    T2_bfcl_constrained_qwen: agent/outputs/analysis

@@ -1,0 +1,25 @@
+# Override of config/analysis/energy_model.yaml for the B2 MFU grid (energy-model plan B; decisions
+# register 2026-11-17). Use: energy-model --config-override config/analysis/energy_model_mfu.yaml
+#   --runs-root <copy of the study>/outputs/runs --output-dir data/energy_model/<date>_mfu
+# The study ran in the user's the cluster workspace and was copied to
+# <DATA_ROOT> (post-fix client protocol, json, bf16 KV,
+# 3 x 3 serving grid, 4 tasks, 4 LLMs, 3 repetitions, flag-off twins at 512 / 16384).
+studies:
+  - study: B2_mfu_counters
+    tasks: []
+    client_protocol: post
+    reason: >-
+      B0 grid re-measured with vLLM's MFU accounting (--enable-mfu-metrics, VLLM_DEBUG_MFU_METRICS) for
+      measured recompute (L_ctx), KV reads and engine steps; separate from the main selection.
+    decided: 2026-11-17
+# P_idle of the B2 runs: written by scripts/idle_power_for_study.py with the workflow's default
+# strategies (same settings block as the other studies) into this repository-local analysis root.
+idle_power:
+  _target_: energy_ie_llm.analysis.energy_model.static_power.IdlePowerJsonReader
+  roots:
+    B2_mfu_counters: <DATA_ROOT>/repo/data/energy_model/2026-11-17_mfu/analysis
+# Per-window sums of the MFU details (mfu_windows); the flag-off twins serve only the overhead check.
+mfu_details:
+  reader:
+    _target_: energy_ie_llm.analysis.energy_model.mfu_windows.VllmLogMfuReader
+  ladder_windows: switched_on

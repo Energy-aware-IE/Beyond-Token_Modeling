@@ -1,0 +1,18 @@
+# Override of config/analysis/energy_model.yaml: windows of the real short pilot runs (P1_short_pilot, 50 requests per
+# window key at the baseline cell, 2 repetitions), for fitting the equation on a pilot alone (2026-12-03, prediction
+# scenarios 1 and 3: new LLM; docs/handoff/ics2027_prediction_scenarios.md). The runs are read from the VM backup of
+# the run root (HPC down until 2026-12-11); idle power written by scripts/idle_power_for_study.py. Use:
+#   energy-model --config-override config/analysis/energy_model_p1.yaml --runs-root /data/backup_ics2027/runs \
+#     --output-dir data/energy_model/2026-12-03_p1_windows --windows-only
+studies:
+  - study: P1_short_pilot
+    tasks: []
+    client_protocol: post
+    reason: >-
+      Real short pilot runs (first 50 requests per window key, baseline cell); used only to fit the equation on a
+      pilot alone and to read the pilot's own inputs, never pooled with the B0 ladder.
+    decided: 2026-12-03
+idle_power:
+  _target_: energy_ie_llm.analysis.energy_model.static_power.IdlePowerJsonReader
+  roots:
+    P1_short_pilot: /data/backup_ics2027/repo/data/energy_model/2026-12-03_p1_windows/analysis

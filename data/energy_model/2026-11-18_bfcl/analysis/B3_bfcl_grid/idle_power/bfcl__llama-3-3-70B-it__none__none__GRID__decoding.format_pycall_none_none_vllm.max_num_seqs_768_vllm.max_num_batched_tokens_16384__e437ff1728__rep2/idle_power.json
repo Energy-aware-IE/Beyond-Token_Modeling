@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "run_id": "bfcl__llama-3-3-70B-it__none__none__GRID__decoding.format_pycall_none_none_vllm.max_num_seqs_768_vllm.max_num_batched_tokens_16384__e437ff1728__rep2",
+  "p_idle_w": 248.27249999999998,
+  "energy_static_j": 19191.374623627496,
+  "energy_dynamic_j": 80268.5683763762,
+  "idle_seconds": 9.684424,
+  "gpus": [
+    {
+      "gpu": "0",
+      "uuid": "GPU-21bfb3f4-ccbc-4eed-9743-065afbf2cd9f",
+      "p_idle_w": 125.3635,
+      "q25_w": 125.28475,
+      "q75_w": 125.69749999999999,
+      "n_samples": 98,
+      "temperature_c": 48.0,
+      "p_idle_counter_w": 125.40955722965471,
+      "iqr_w": 0.4127499999999884,
+      "counter_gap": 0.000367389468662785
+    },
+    {
+      "gpu": "1",
+      "uuid": "GPU-3c5eec55-2a19-ab02-3e21-d37da8af2027",
+      "p_idle_w": 122.90899999999999,
+      "q25_w": 122.6965,
+      "q75_w": 123.084,
+      "n_samples": 98,
+      "temperature_c": 46.0,
+      "p_idle_counter_w": 122.84034001311751,
+      "iqr_w": 0.38750000000000284,
+      "counter_gap": -0.0005586245668134961
+    }
+  ],
+  "prompts": [
+    {
+      "prompt_style": "p6_v1_pycall",
+      "energy_corrected_j": 99459.9430000037,
+      "latency_corrected_s": 77.299639,
+      "energy_static_j": 19191.374623627496,
+      "energy_dynamic_j": 80268.5683763762,
+      "dynamic_fraction": 0.80704418236368
+    }
+  ],
+  "windows": [
+    {
+      "start": "2026-11-17T22:26:05.935603",
+      "end": "2026-11-17T22:26:07.856885",
+      "seconds": 1.921282
+    },
+    {
+      "start": "2026-11-17T22:27:29.370360",
+      "end": "2026-11-17T22:27:37.133502",
+      "seconds": 7.763142
+    }
+  ],
+  "settings": {
+    "window_selector": {
+      "_target_": "energy_ie_llm.analysis.idle_power.windows.GapsBetweenGroupsSelector",
+      "settle_after_s": 3.0,
+      "lead_before_s": 0.5
+    },
+    "estimator": {
+      "_target_": "energy_ie_llm.analysis.idle_power.estimator.MedianIdlePowerEstimator",
+      "min_samples": 80,
+      "max_iqr_w": 10.0,
+      "max_counter_gap": 0.06
+    }
+  }
+}

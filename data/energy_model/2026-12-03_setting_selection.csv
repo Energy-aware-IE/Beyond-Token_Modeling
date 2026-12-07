@@ -1,0 +1,161 @@
+model,task,study,file_type,decoding,settings,hit,regret_pct,chosen_vs_default_pct,best_vs_default_pct,spread_pct,source
+gemma-4-12B-it,ee,B0_serving_sweep_ee_postfix,dst,none,9.0,0.0,1.8398084240312196,0.0,-1.8065709789739537,3.510259088606249,explanation after the run
+gemma-4-12B-it,ee,B0_serving_sweep_ee_postfix,json,none,9.0,0.0,2.31845972680067,0.0,-2.265925164424054,2.904580457804151,explanation after the run
+gemma-4-12B-it,ee,B0_serving_sweep_ee_postfix,json,xgrammar,9.0,0.0,1.999442569275267,0.0,-1.9602485257870894,2.737568080196584,explanation after the run
+gemma-4-12B-it,masakha,B0_serving_sweep,dst,none,9.0,0.0,1.0653657139072958,0.0,-1.0541353176548252,2.237817149024779,explanation after the run
+gemma-4-12B-it,masakha,B0_serving_sweep,json,none,9.0,0.0,1.9645456568583297,1.6068257942046582,-0.35082769245843304,1.9645456568583297,explanation after the run
+gemma-4-12B-it,masakha,B0_serving_sweep,json,xgrammar,9.0,0.0,1.1608056436992253,1.0378615879506947,-0.12153329045397898,2.5547232978868184,explanation after the run
+gemma-4-12B-it,ner,B0_serving_sweep_ner_postfix,dst,none,9.0,0.0,1.1180109585838816,0.5581635803495466,-0.5536574275216366,2.1383254853408973,explanation after the run
+gemma-4-12B-it,ner,B0_serving_sweep_ner_postfix,json,none,9.0,0.0,1.277348418805091,1.277348418805091,0.0,2.2421729837165616,explanation after the run
+gemma-4-12B-it,ner,B0_serving_sweep_ner_postfix,json,xgrammar,9.0,0.0,0.5456060724771561,0.5456060724771561,0.0,2.7567459735848843,explanation after the run
+gemma-4-12B-it,re,B0_serving_sweep,dst,none,9.0,0.0,0.5495256696854245,-3.804678566221109,-4.3304075349002495,5.915444596285546,explanation after the run
+gemma-4-12B-it,re,B0_serving_sweep,json,none,9.0,0.0,1.2297923008622869,-10.167714063624011,-11.259043514197964,12.687539057570717,explanation after the run
+gemma-4-12B-it,re,B0_serving_sweep,json,xgrammar,9.0,1.0,0.0,-9.702948258806277,-9.702948258806277,11.534880862265574,explanation after the run
+gemma-4-E4B-it,ee,B0_serving_sweep_ee_postfix,dst,none,9.0,0.0,1.5447623191945814,0.0,-1.5212624303937994,3.2858763884255904,explanation after the run
+gemma-4-E4B-it,ee,B0_serving_sweep_ee_postfix,json,none,9.0,0.0,1.6300580344261517,0.41633859255856276,-1.194252434113996,2.7143642022804837,explanation after the run
+gemma-4-E4B-it,ee,B0_serving_sweep_ee_postfix,json,xgrammar,9.0,0.0,2.6823441382111124,1.0087211778374794,-1.6299033435786536,4.17503287051173,explanation after the run
+gemma-4-E4B-it,masakha,B0_serving_sweep,dst,none,9.0,0.0,1.5052296439415747,-0.3282241134528685,-1.8062653164037101,6.210191635837781,explanation after the run
+gemma-4-E4B-it,masakha,B0_serving_sweep,json,none,9.0,0.0,0.8329454006098524,-0.39153362491028965,-1.2143640361344854,8.178501839613173,explanation after the run
+gemma-4-E4B-it,masakha,B0_serving_sweep,json,xgrammar,9.0,0.0,1.3016618190534457,1.3016618190534457,0.0,11.082674422179606,explanation after the run
+gemma-4-E4B-it,ner,B0_serving_sweep_ner_postfix,dst,none,9.0,0.0,1.250542924829845,1.250542924829845,0.0,4.312791874095612,explanation after the run
+gemma-4-E4B-it,ner,B0_serving_sweep_ner_postfix,json,none,9.0,0.0,1.079627976001718,-3.205591004302366,-4.239448706045379,26.005072650582207,explanation after the run
+gemma-4-E4B-it,ner,B0_serving_sweep_ner_postfix,json,xgrammar,9.0,0.0,2.1126067370222934,-1.595625381908683,-3.631512540347781,25.743057863346188,explanation after the run
+gemma-4-E4B-it,re,B0_serving_sweep,dst,none,9.0,1.0,0.0,-2.6053629542702295,-2.6053629542702295,8.908047005839116,explanation after the run
+gemma-4-E4B-it,re,B0_serving_sweep,json,none,9.0,0.0,0.8892023250790526,0.8892023250790526,0.0,7.482478611939203,explanation after the run
+gemma-4-E4B-it,re,B0_serving_sweep,json,xgrammar,9.0,0.0,0.5978576994618567,0.31391393661799327,-0.28225627198955605,8.206594284696633,explanation after the run
+llama-3-3-70B-it,ee,B0_serving_sweep_ee_postfix,dst,none,9.0,0.0,0.14343090996913332,-0.44644198657328715,-0.5890280482528376,1.929022689457871,explanation after the run
+llama-3-3-70B-it,ee,B0_serving_sweep_ee_postfix,json,none,9.0,0.0,0.6871335231662279,0.6871335231662279,0.0,2.7480972009550353,explanation after the run
+llama-3-3-70B-it,ee,B0_serving_sweep_ee_postfix,json,xgrammar,9.0,0.0,0.7785123709397102,0.7785123709397102,0.0,2.3709696099985855,explanation after the run
+llama-3-3-70B-it,masakha,B0_serving_sweep,dst,none,9.0,1.0,0.0,-0.8508001735391235,-0.8508001735391235,2.483867380314031,explanation after the run
+llama-3-3-70B-it,masakha,B0_serving_sweep,json,none,9.0,0.0,0.4512388576808801,-0.4526582570197002,-0.8998367018461684,5.4242296566683335,explanation after the run
+llama-3-3-70B-it,masakha,B0_serving_sweep,json,xgrammar,9.0,0.0,0.4950661907158649,-1.384680475832334,-1.8704865201848775,5.463102710890921,explanation after the run
+llama-3-3-70B-it,ner,B0_serving_sweep_ner_postfix,dst,none,9.0,1.0,0.0,-0.8539878530737455,-0.8539878530737455,8.021732925227543,explanation after the run
+llama-3-3-70B-it,ner,B0_serving_sweep_ner_postfix,json,none,9.0,1.0,0.0,-2.5056000695369174,-2.5056000695369174,15.670419275929003,explanation after the run
+llama-3-3-70B-it,ner,B0_serving_sweep_ner_postfix,json,xgrammar,9.0,0.0,0.05379297919019255,-2.4204150587137874,-2.472877803261875,14.925270692659364,explanation after the run
+llama-3-3-70B-it,re,B0_serving_sweep,dst,none,9.0,1.0,0.0,-4.43048580087445,-4.43048580087445,10.392856479243617,explanation after the run
+llama-3-3-70B-it,re,B0_serving_sweep,json,none,9.0,1.0,0.0,-3.1794833555073954,-3.1794833555073954,7.978262847461148,explanation after the run
+llama-3-3-70B-it,re,B0_serving_sweep,json,xgrammar,9.0,1.0,0.0,-4.037890789875254,-4.037890789875254,9.511722226225295,explanation after the run
+qwen-3.5-35B-A3B,ee,B0_serving_sweep_ee_postfix,dst,none,6.0,1.0,0.0,-0.3088477799262801,-0.3088477799262801,3.6876960184849983,explanation after the run
+qwen-3.5-35B-A3B,ee,B0_serving_sweep_ee_postfix,json,none,6.0,0.0,2.006061337260867,1.7697618579669339,-0.23165239025616513,2.006061337260867,explanation after the run
+qwen-3.5-35B-A3B,ee,B0_serving_sweep_ee_postfix,json,xgrammar,6.0,0.0,1.3256470844070778,1.134006381034025,-0.18913346115955187,2.9918194799174014,explanation after the run
+qwen-3.5-35B-A3B,masakha,B0_serving_sweep,dst,none,6.0,0.0,1.444632676413482,1.444632676413482,0.0,4.345691600167423,explanation after the run
+qwen-3.5-35B-A3B,masakha,B0_serving_sweep,json,none,6.0,1.0,0.0,-0.8124860451334093,-0.8124860451334093,2.533882717941016,explanation after the run
+qwen-3.5-35B-A3B,masakha,B0_serving_sweep,json,xgrammar,6.0,1.0,0.0,-1.6204362575249598,-1.6204362575249598,5.58686982631591,explanation after the run
+qwen-3.5-35B-A3B,ner,B0_serving_sweep_ner_postfix,dst,none,6.0,0.0,0.22938898814486297,-0.6022552808211623,-0.8297409346318507,2.8562271935345995,explanation after the run
+qwen-3.5-35B-A3B,ner,B0_serving_sweep_ner_postfix,json,none,6.0,1.0,0.0,-1.9217004294366014,-1.9217004294366014,5.625460524972681,explanation after the run
+qwen-3.5-35B-A3B,ner,B0_serving_sweep_ner_postfix,json,xgrammar,6.0,1.0,0.0,-1.1482997117351457,-1.1482997117351457,5.256960613818329,explanation after the run
+qwen-3.5-35B-A3B,re,B0_serving_sweep,dst,none,6.0,1.0,0.0,-5.9766666509976645,-5.9766666509976645,19.797351530386308,explanation after the run
+qwen-3.5-35B-A3B,re,B0_serving_sweep,json,none,6.0,1.0,0.0,-5.956111111424756,-5.956111111424756,14.304222503832364,explanation after the run
+qwen-3.5-35B-A3B,re,B0_serving_sweep,json,xgrammar,6.0,1.0,0.0,-4.767739699158602,-4.767739699158602,15.883825060952494,explanation after the run
+gemma-4-12B-it,ee,B0_serving_sweep_ee_postfix,dst,none,9.0,0.0,1.8398084240312196,0.0,-1.8065709789739537,3.510259088606249,new serving setting (S)
+gemma-4-12B-it,ee,B0_serving_sweep_ee_postfix,json,none,9.0,0.0,2.31845972680067,0.0,-2.265925164424054,2.904580457804151,new serving setting (S)
+gemma-4-12B-it,ee,B0_serving_sweep_ee_postfix,json,xgrammar,9.0,0.0,1.999442569275267,0.0,-1.9602485257870894,2.737568080196584,new serving setting (S)
+gemma-4-12B-it,masakha,B0_serving_sweep,dst,none,9.0,0.0,1.0653657139072958,0.0,-1.0541353176548252,2.237817149024779,new serving setting (S)
+gemma-4-12B-it,masakha,B0_serving_sweep,json,none,9.0,0.0,1.9645456568583297,1.6068257942046582,-0.35082769245843304,1.9645456568583297,new serving setting (S)
+gemma-4-12B-it,masakha,B0_serving_sweep,json,xgrammar,9.0,0.0,1.1608056436992253,1.0378615879506947,-0.12153329045397898,2.5547232978868184,new serving setting (S)
+gemma-4-12B-it,ner,B0_serving_sweep_ner_postfix,dst,none,9.0,0.0,1.1180109585838816,0.5581635803495466,-0.5536574275216366,2.1383254853408973,new serving setting (S)
+gemma-4-12B-it,ner,B0_serving_sweep_ner_postfix,json,none,9.0,0.0,1.277348418805091,1.277348418805091,0.0,2.2421729837165616,new serving setting (S)
+gemma-4-12B-it,ner,B0_serving_sweep_ner_postfix,json,xgrammar,9.0,0.0,0.5456060724771561,0.5456060724771561,0.0,2.7567459735848843,new serving setting (S)
+gemma-4-12B-it,re,B0_serving_sweep,dst,none,9.0,0.0,0.5495256696854245,-3.804678566221109,-4.3304075349002495,5.915444596285546,new serving setting (S)
+gemma-4-12B-it,re,B0_serving_sweep,json,none,9.0,0.0,0.5464054378245597,-10.774158102382003,-11.259043514197964,12.687539057570717,new serving setting (S)
+gemma-4-12B-it,re,B0_serving_sweep,json,xgrammar,9.0,0.0,0.6572615007544247,-9.109460501395095,-9.702948258806277,11.534880862265574,new serving setting (S)
+gemma-4-E4B-it,ee,B0_serving_sweep_ee_postfix,dst,none,9.0,0.0,1.5924481576253147,0.04696041168605891,-1.5212624303937994,3.2858763884255904,new serving setting (S)
+gemma-4-E4B-it,ee,B0_serving_sweep_ee_postfix,json,none,9.0,0.0,2.3283960259707914,1.106336665640839,-1.194252434113996,2.7143642022804837,new serving setting (S)
+gemma-4-E4B-it,ee,B0_serving_sweep_ee_postfix,json,xgrammar,9.0,0.0,4.17503287051173,2.477080526581088,-1.6299033435786536,4.17503287051173,new serving setting (S)
+gemma-4-E4B-it,masakha,B0_serving_sweep,dst,none,9.0,0.0,1.5052296439415747,-0.3282241134528685,-1.8062653164037101,6.210191635837781,new serving setting (S)
+gemma-4-E4B-it,masakha,B0_serving_sweep,json,none,9.0,0.0,1.5782577967521583,0.3447279655364177,-1.2143640361344854,8.178501839613173,new serving setting (S)
+gemma-4-E4B-it,masakha,B0_serving_sweep,json,xgrammar,9.0,0.0,3.246702915237809,3.246702915237809,0.0,11.082674422179606,new serving setting (S)
+gemma-4-E4B-it,ner,B0_serving_sweep_ner_postfix,dst,none,9.0,0.0,1.250542924829845,1.250542924829845,0.0,4.312791874095612,new serving setting (S)
+gemma-4-E4B-it,ner,B0_serving_sweep_ner_postfix,json,none,9.0,0.0,1.079627976001718,-3.205591004302366,-4.239448706045379,26.005072650582207,new serving setting (S)
+gemma-4-E4B-it,ner,B0_serving_sweep_ner_postfix,json,xgrammar,9.0,0.0,2.1126067370222934,-1.595625381908683,-3.631512540347781,25.743057863346188,new serving setting (S)
+gemma-4-E4B-it,re,B0_serving_sweep,dst,none,9.0,0.0,0.6814899276186726,-1.941628312762811,-2.6053629542702295,8.908047005839116,new serving setting (S)
+gemma-4-E4B-it,re,B0_serving_sweep,json,none,9.0,0.0,0.7266235277634703,0.7266235277634703,0.0,7.482478611939203,new serving setting (S)
+gemma-4-E4B-it,re,B0_serving_sweep,json,xgrammar,9.0,0.0,1.2259855341790304,0.9402688411255689,-0.28225627198955605,8.206594284696633,new serving setting (S)
+llama-3-3-70B-it,ee,B0_serving_sweep_ee_postfix,dst,none,9.0,0.0,0.7448053357479223,0.15139017516263564,-0.5890280482528376,1.929022689457871,new serving setting (S)
+llama-3-3-70B-it,ee,B0_serving_sweep_ee_postfix,json,none,9.0,0.0,0.5486960133924246,0.5486960133924246,0.0,2.7480972009550353,new serving setting (S)
+llama-3-3-70B-it,ee,B0_serving_sweep_ee_postfix,json,xgrammar,9.0,0.0,0.12100065009061911,0.12100065009061911,0.0,2.3709696099985855,new serving setting (S)
+llama-3-3-70B-it,masakha,B0_serving_sweep,dst,none,9.0,0.0,1.2802388140214394,0.41854636643090526,-0.8508001735391235,2.483867380314031,new serving setting (S)
+llama-3-3-70B-it,masakha,B0_serving_sweep,json,none,9.0,0.0,0.2682672697723598,-0.6339833994262634,-0.8998367018461684,5.4242296566683335,new serving setting (S)
+llama-3-3-70B-it,masakha,B0_serving_sweep,json,xgrammar,9.0,0.0,1.010361720246733,-0.8790234797204755,-1.8704865201848775,5.463102710890921,new serving setting (S)
+llama-3-3-70B-it,ner,B0_serving_sweep_ner_postfix,dst,none,9.0,0.0,0.6763834405898006,-0.18338064490677208,-0.8539878530737455,8.021732925227543,new serving setting (S)
+llama-3-3-70B-it,ner,B0_serving_sweep_ner_postfix,json,none,9.0,0.0,0.4355344907033265,-2.0809783313355035,-2.5056000695369174,15.670419275929003,new serving setting (S)
+llama-3-3-70B-it,ner,B0_serving_sweep_ner_postfix,json,xgrammar,9.0,0.0,0.698031977341329,-1.7921073037478918,-2.472877803261875,14.925270692659364,new serving setting (S)
+llama-3-3-70B-it,re,B0_serving_sweep,dst,none,9.0,1.0,0.0,-4.43048580087445,-4.43048580087445,10.392856479243617,new serving setting (S)
+llama-3-3-70B-it,re,B0_serving_sweep,json,none,9.0,1.0,0.0,-3.1794833555073954,-3.1794833555073954,7.978262847461148,new serving setting (S)
+llama-3-3-70B-it,re,B0_serving_sweep,json,xgrammar,9.0,1.0,0.0,-4.037890789875254,-4.037890789875254,9.511722226225295,new serving setting (S)
+qwen-3.5-35B-A3B,ee,B0_serving_sweep_ee_postfix,dst,none,6.0,0.0,3.200328171733502,2.881596249298468,-0.3088477799262801,3.6876960184849983,new serving setting (S)
+qwen-3.5-35B-A3B,ee,B0_serving_sweep_ee_postfix,json,none,6.0,0.0,1.3241377117486408,1.089417924832925,-0.23165239025616513,2.006061337260867,new serving setting (S)
+qwen-3.5-35B-A3B,ee,B0_serving_sweep_ee_postfix,json,xgrammar,6.0,0.0,1.3256470844070778,1.134006381034025,-0.18913346115955187,2.9918194799174014,new serving setting (S)
+qwen-3.5-35B-A3B,masakha,B0_serving_sweep,dst,none,6.0,0.0,2.1722868856470345,2.1722868856470345,0.0,4.345691600167423,new serving setting (S)
+qwen-3.5-35B-A3B,masakha,B0_serving_sweep,json,none,6.0,0.0,0.3693509262088668,-0.44613604365756343,-0.8124860451334093,2.533882717941016,new serving setting (S)
+qwen-3.5-35B-A3B,masakha,B0_serving_sweep,json,xgrammar,6.0,0.0,1.5807938319394532,-0.06525818199497602,-1.6204362575249598,5.58686982631591,new serving setting (S)
+qwen-3.5-35B-A3B,ner,B0_serving_sweep_ner_postfix,dst,none,6.0,1.0,0.0,-0.8297409346318507,-0.8297409346318507,2.8562271935345995,new serving setting (S)
+qwen-3.5-35B-A3B,ner,B0_serving_sweep_ner_postfix,json,none,6.0,0.0,0.13785906901002676,-1.7864905987477586,-1.9217004294366014,5.625460524972681,new serving setting (S)
+qwen-3.5-35B-A3B,ner,B0_serving_sweep_ner_postfix,json,xgrammar,6.0,0.0,0.7480982245297474,-0.40879189696116924,-1.1482997117351457,5.256960613818329,new serving setting (S)
+qwen-3.5-35B-A3B,re,B0_serving_sweep,dst,none,6.0,0.0,3.871997135331018,-2.3360858771815596,-5.9766666509976645,19.797351530386308,new serving setting (S)
+qwen-3.5-35B-A3B,re,B0_serving_sweep,json,none,6.0,0.0,2.6870790754932594,-3.4290774513197286,-5.956111111424756,14.304222503832364,new serving setting (S)
+qwen-3.5-35B-A3B,re,B0_serving_sweep,json,xgrammar,6.0,0.0,0.5709393949802299,-4.224021208370987,-4.767739699158602,15.883825060952494,new serving setting (S)
+gemma-4-12B-it,ee,B0_serving_sweep_ee_postfix,dst,none,9.0,0.0,2.331618074052133,0.4829247596118469,-1.8065709789739537,3.510259088606249,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-12B-it,ee,B0_serving_sweep_ee_postfix,json,none,9.0,0.0,2.904580457804151,0.572839673865766,-2.265925164424054,2.904580457804151,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-12B-it,ee,B0_serving_sweep_ee_postfix,json,xgrammar,9.0,0.0,1.0867259817704866,-0.8948250740536068,-1.9602485257870894,2.737568080196584,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-12B-it,masakha,B0_serving_sweep,dst,none,9.0,0.0,2.237817149024779,1.160092210457564,-1.0541353176548252,2.237817149024779,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-12B-it,masakha,B0_serving_sweep,json,none,9.0,1.0,0.0,-0.35082769245843304,-0.35082769245843304,1.9645456568583297,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-12B-it,masakha,B0_serving_sweep,json,xgrammar,9.0,0.0,1.2625900301949766,1.1395222725323562,-0.12153329045397898,2.5547232978868184,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-12B-it,ner,B0_serving_sweep_ner_postfix,dst,none,9.0,0.0,0.7354125663162625,0.1776834724982912,-0.5536574275216366,2.1383254853408973,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-12B-it,ner,B0_serving_sweep_ner_postfix,json,none,9.0,0.0,1.3616391769673886,1.3616391769673886,0.0,2.2421729837165616,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-12B-it,ner,B0_serving_sweep_ner_postfix,json,xgrammar,9.0,0.0,1.2462900926500486,1.2462900926500486,0.0,2.7567459735848843,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-12B-it,re,B0_serving_sweep,dst,none,9.0,0.0,0.5495256696854245,-3.804678566221109,-4.3304075349002495,5.915444596285546,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-12B-it,re,B0_serving_sweep,json,none,9.0,0.0,12.10779919228171,-0.5144667015869464,-11.259043514197964,12.687539057570717,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-12B-it,re,B0_serving_sweep,json,xgrammar,9.0,0.0,10.777816437324205,0.02910222617524827,-9.702948258806277,11.534880862265574,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-E4B-it,ee,B0_serving_sweep_ee_postfix,dst,none,9.0,0.0,3.2858763884255904,1.7146271550255054,-1.5212624303937994,3.2858763884255904,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-E4B-it,ee,B0_serving_sweep_ee_postfix,json,none,9.0,0.0,1.6300580344261517,0.41633859255856276,-1.194252434113996,2.7143642022804837,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-E4B-it,ee,B0_serving_sweep_ee_postfix,json,xgrammar,9.0,0.0,2.6823441382111124,1.0087211778374794,-1.6299033435786536,4.17503287051173,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-E4B-it,masakha,B0_serving_sweep,dst,none,9.0,0.0,1.5052296439415747,-0.3282241134528685,-1.8062653164037101,6.210191635837781,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-E4B-it,masakha,B0_serving_sweep,json,none,9.0,0.0,1.5782577967521583,0.3447279655364177,-1.2143640361344854,8.178501839613173,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-E4B-it,masakha,B0_serving_sweep,json,xgrammar,9.0,0.0,3.246702915237809,3.246702915237809,0.0,11.082674422179606,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-E4B-it,ner,B0_serving_sweep_ner_postfix,dst,none,9.0,0.0,1.250542924829845,1.250542924829845,0.0,4.312791874095612,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-E4B-it,ner,B0_serving_sweep_ner_postfix,json,none,9.0,0.0,0.5862059930077601,-3.6780946154229444,-4.239448706045379,26.005072650582207,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-E4B-it,ner,B0_serving_sweep_ner_postfix,json,xgrammar,9.0,0.0,0.38320058848950733,-3.262227929283945,-3.631512540347781,25.743057863346188,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-E4B-it,re,B0_serving_sweep,dst,none,9.0,0.0,0.6814899276186726,-1.941628312762811,-2.6053629542702295,8.908047005839116,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-E4B-it,re,B0_serving_sweep,json,none,9.0,0.0,0.7266235277634703,0.7266235277634703,0.0,7.482478611939203,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-E4B-it,re,B0_serving_sweep,json,xgrammar,9.0,0.0,1.2259855341790304,0.9402688411255689,-0.28225627198955605,8.206594284696633,"known LLM, new task not measured (P+S, all earlier runs)"
+llama-3-3-70B-it,ee,B0_serving_sweep_ee_postfix,dst,none,9.0,0.0,0.7448053357479223,0.15139017516263564,-0.5890280482528376,1.929022689457871,"known LLM, new task not measured (P+S, all earlier runs)"
+llama-3-3-70B-it,ee,B0_serving_sweep_ee_postfix,json,none,9.0,0.0,0.5486960133924246,0.5486960133924246,0.0,2.7480972009550353,"known LLM, new task not measured (P+S, all earlier runs)"
+llama-3-3-70B-it,ee,B0_serving_sweep_ee_postfix,json,xgrammar,9.0,0.0,1.4215404529427156,1.4215404529427156,0.0,2.3709696099985855,"known LLM, new task not measured (P+S, all earlier runs)"
+llama-3-3-70B-it,masakha,B0_serving_sweep,dst,none,9.0,0.0,0.10830704016118187,-0.7434146098635908,-0.8508001735391235,2.483867380314031,"known LLM, new task not measured (P+S, all earlier runs)"
+llama-3-3-70B-it,masakha,B0_serving_sweep,json,none,9.0,0.0,0.4512388576808801,-0.4526582570197002,-0.8998367018461684,5.4242296566683335,"known LLM, new task not measured (P+S, all earlier runs)"
+llama-3-3-70B-it,masakha,B0_serving_sweep,json,xgrammar,9.0,0.0,0.4950661907158649,-1.384680475832334,-1.8704865201848775,5.463102710890921,"known LLM, new task not measured (P+S, all earlier runs)"
+llama-3-3-70B-it,ner,B0_serving_sweep_ner_postfix,dst,none,9.0,0.0,0.6763834405898006,-0.18338064490677208,-0.8539878530737455,8.021732925227543,"known LLM, new task not measured (P+S, all earlier runs)"
+llama-3-3-70B-it,ner,B0_serving_sweep_ner_postfix,json,none,9.0,0.0,0.22622550160527055,-2.2850428742571816,-2.5056000695369174,15.670419275929003,"known LLM, new task not measured (P+S, all earlier runs)"
+llama-3-3-70B-it,ner,B0_serving_sweep_ner_postfix,json,xgrammar,9.0,1.0,0.0,-2.472877803261875,-2.472877803261875,14.925270692659364,"known LLM, new task not measured (P+S, all earlier runs)"
+llama-3-3-70B-it,re,B0_serving_sweep,dst,none,9.0,1.0,0.0,-4.43048580087445,-4.43048580087445,10.392856479243617,"known LLM, new task not measured (P+S, all earlier runs)"
+llama-3-3-70B-it,re,B0_serving_sweep,json,none,9.0,1.0,0.0,-3.1794833555073954,-3.1794833555073954,7.978262847461148,"known LLM, new task not measured (P+S, all earlier runs)"
+llama-3-3-70B-it,re,B0_serving_sweep,json,xgrammar,9.0,1.0,0.0,-4.037890789875254,-4.037890789875254,9.511722226225295,"known LLM, new task not measured (P+S, all earlier runs)"
+qwen-3.5-35B-A3B,ee,B0_serving_sweep_ee_postfix,dst,none,6.0,0.0,3.6876960184849983,3.3674588712751863,-0.3088477799262801,3.6876960184849983,"known LLM, new task not measured (P+S, all earlier runs)"
+qwen-3.5-35B-A3B,ee,B0_serving_sweep_ee_postfix,json,none,6.0,0.0,2.006061337260867,1.7697618579669339,-0.23165239025616513,2.006061337260867,"known LLM, new task not measured (P+S, all earlier runs)"
+qwen-3.5-35B-A3B,ee,B0_serving_sweep_ee_postfix,json,xgrammar,6.0,1.0,0.0,-0.18913346115955187,-0.18913346115955187,2.9918194799174014,"known LLM, new task not measured (P+S, all earlier runs)"
+qwen-3.5-35B-A3B,masakha,B0_serving_sweep,dst,none,6.0,0.0,1.7650705876851358,1.7650705876851358,0.0,4.345691600167423,"known LLM, new task not measured (P+S, all earlier runs)"
+qwen-3.5-35B-A3B,masakha,B0_serving_sweep,json,none,6.0,1.0,0.0,-0.8124860451334093,-0.8124860451334093,2.533882717941016,"known LLM, new task not measured (P+S, all earlier runs)"
+qwen-3.5-35B-A3B,masakha,B0_serving_sweep,json,xgrammar,6.0,1.0,0.0,-1.6204362575249598,-1.6204362575249598,5.58686982631591,"known LLM, new task not measured (P+S, all earlier runs)"
+qwen-3.5-35B-A3B,ner,B0_serving_sweep_ner_postfix,dst,none,6.0,0.0,0.46280041707826847,-0.37078056205972487,-0.8297409346318507,2.8562271935345995,"known LLM, new task not measured (P+S, all earlier runs)"
+qwen-3.5-35B-A3B,ner,B0_serving_sweep_ner_postfix,json,none,6.0,1.0,0.0,-1.9217004294366014,-1.9217004294366014,5.625460524972681,"known LLM, new task not measured (P+S, all earlier runs)"
+qwen-3.5-35B-A3B,ner,B0_serving_sweep_ner_postfix,json,xgrammar,6.0,1.0,0.0,-1.1482997117351457,-1.1482997117351457,5.256960613818329,"known LLM, new task not measured (P+S, all earlier runs)"
+qwen-3.5-35B-A3B,re,B0_serving_sweep,dst,none,6.0,0.0,3.871997135331018,-2.3360858771815596,-5.9766666509976645,19.797351530386308,"known LLM, new task not measured (P+S, all earlier runs)"
+qwen-3.5-35B-A3B,re,B0_serving_sweep,json,none,6.0,1.0,0.0,-5.956111111424756,-5.956111111424756,14.304222503832364,"known LLM, new task not measured (P+S, all earlier runs)"
+qwen-3.5-35B-A3B,re,B0_serving_sweep,json,xgrammar,6.0,1.0,0.0,-4.767739699158602,-4.767739699158602,15.883825060952494,"known LLM, new task not measured (P+S, all earlier runs)"
+gemma-4-12B-it,ee,B0_serving_sweep_ee_postfix,json,none,7.0,0.15,1.3910893988209339,-0.5073593652916881,-1.9068686133880501,2.527212653382135,new task (2M+P+S)
+gemma-4-12B-it,masakha,B0_serving_sweep,json,none,7.0,0.3,0.46319607502022686,0.008889707293535665,-0.3249350077124672,1.814233320473575,new task (2M+P+S)
+gemma-4-12B-it,ner,B0_serving_sweep_ner_postfix,json,none,7.0,0.25,1.0882735488464068,1.0208871109862445,0.0,2.1565387673442573,new task (2M+P+S)
+gemma-4-12B-it,re,B0_serving_sweep,json,none,7.0,0.75,3.0650924411565463,-9.684325328415188,-11.162066431834772,12.473515288634351,new task (2M+P+S)
+gemma-4-E4B-it,ee,B0_serving_sweep_ee_postfix,json,none,7.0,0.05,1.219186407385996,0.14587847557237316,-1.1228399934515731,2.530082867843859,new task (2M+P+S)
+gemma-4-E4B-it,masakha,B0_serving_sweep,json,none,7.0,0.0,3.791914508213413,2.485353610621879,-1.144921835340601,8.09227210108827,new task (2M+P+S)
+gemma-4-E4B-it,ner,B0_serving_sweep_ner_postfix,json,none,7.0,0.55,1.8070908617916603,-2.1283840654353416,-3.9899579991020744,25.590990725060287,new task (2M+P+S)
+gemma-4-E4B-it,re,B0_serving_sweep,json,none,7.0,0.05,0.6507168611428404,0.4895681010485403,0.0,7.405174845580532,new task (2M+P+S)
+llama-3-3-70B-it,ee,B0_serving_sweep_ee_postfix,json,none,7.0,0.2,0.5218841536016472,0.6683091273688765,0.0,2.4755478367643002,new task (2M+P+S)
+llama-3-3-70B-it,masakha,B0_serving_sweep,json,none,7.0,0.15,0.33920224803185683,-0.5082130743609317,-0.8333733762411921,5.3167498156071975,new task (2M+P+S)
+llama-3-3-70B-it,ner,B0_serving_sweep_ner_postfix,json,none,7.0,0.25,0.2429272723882725,-2.2121626803565824,-2.4583378134055454,15.55335756026562,new task (2M+P+S)
+llama-3-3-70B-it,re,B0_serving_sweep,json,none,7.0,0.85,0.11203693665286951,-2.6141458290448374,-2.7591637131465774,7.483549959423009,new task (2M+P+S)
+qwen-3.5-35B-A3B,ee,B0_serving_sweep_ee_postfix,json,none,4.0,0.15,1.1145731941575787,1.1205514504180298,-0.142555317080717,1.715451150195554,new task (2M+P+S)
+qwen-3.5-35B-A3B,masakha,B0_serving_sweep,json,none,4.0,0.55,0.4083539988799522,-0.25619844538481984,-0.7151858313639815,2.0193050127113477,new task (2M+P+S)
+qwen-3.5-35B-A3B,ner,B0_serving_sweep_ner_postfix,json,none,4.0,0.8,0.3721638298895058,-1.3160809319393008,-1.7346392234729753,4.64208695992979,new task (2M+P+S)
+qwen-3.5-35B-A3B,re,B0_serving_sweep,json,none,4.0,0.55,2.194342340108497,-2.4425806973175486,-5.008960175201324,12.733187758290486,new task (2M+P+S)

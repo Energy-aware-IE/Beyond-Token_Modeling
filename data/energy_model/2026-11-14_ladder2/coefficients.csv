@@ -1,0 +1,857 @@
+rung,estimator,model,term,coefficient,unfitted
+S1 base,NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,1629.0223445331355,False
+S1 base,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_requests,0.0,False
+S1 base,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.14653537590818105,False
+S1 base,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens,0.0026472620199776043,False
+S1 base,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,377.859351915098,False
+S1 base,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_requests,0.0,False
+S1 base,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.049564558650841674,False
+S1 base,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens,0.0012333568114373445,False
+S1 base,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,9309.336537261603,False
+S1 base,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_requests,0.0,False
+S1 base,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.3548213989679134,False
+S1 base,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens,0.010254026069593,False
+S1 base,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,113.92034982379933,False
+S1 base,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_requests,0.2307777520829015,False
+S1 base,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.10470086047740186,False
+S1 base,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens,0.01486843927043494,False
+S1 base,RelativeLeastSquares,gemma-4-12B-it,fixed,708.0624972117647,False
+S1 base,RelativeLeastSquares,gemma-4-12B-it,n_requests,-6.297135864458002,False
+S1 base,RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.15503251272557303,False
+S1 base,RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens,0.015384606108768151,False
+S1 base,RelativeLeastSquares,gemma-4-E4B-it,fixed,51.041736460812935,False
+S1 base,RelativeLeastSquares,gemma-4-E4B-it,n_requests,-2.359589561626687,False
+S1 base,RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.050875561428064646,False
+S1 base,RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens,0.006115920376991211,False
+S1 base,RelativeLeastSquares,llama-3-3-70B-it,fixed,729.1278536425132,False
+S1 base,RelativeLeastSquares,llama-3-3-70B-it,n_requests,-34.44985603079001,False
+S1 base,RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.43122979675911616,False
+S1 base,RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens,0.08139739887733037,False
+S1 base,RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,113.92034982381321,False
+S1 base,RelativeLeastSquares,qwen-3.5-35B-A3B,n_requests,0.2307777520828895,False
+S1 base,RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.10470086047740175,False
+S1 base,RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens,0.014868439270434944,False
+L1 computed prompt (H5),NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,108.75651798157469,False
+L1 computed prompt (H5),NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_requests,0.0,False
+L1 computed prompt (H5),NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.10764272628291335,False
+L1 computed prompt (H5),NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.041795380250777475,False
+L1 computed prompt (H5),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+L1 computed prompt (H5),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_requests,0.0,False
+L1 computed prompt (H5),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.04467029566319928,False
+L1 computed prompt (H5),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.018613753133587197,False
+L1 computed prompt (H5),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,821.072595423345,False
+L1 computed prompt (H5),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_requests,0.0,False
+L1 computed prompt (H5),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.3235506801550389,False
+L1 computed prompt (H5),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23111832227827248,False
+L1 computed prompt (H5),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,142.52749750454163,False
+L1 computed prompt (H5),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_requests,0.0,False
+L1 computed prompt (H5),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.13633284256466807,False
+L1 computed prompt (H5),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.014273176062558008,False
+L1 computed prompt (H5),RelativeLeastSquares,gemma-4-12B-it,fixed,156.0623473670543,False
+L1 computed prompt (H5),RelativeLeastSquares,gemma-4-12B-it,n_requests,-0.393749202243768,False
+L1 computed prompt (H5),RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.12127192310397461,False
+L1 computed prompt (H5),RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.044027264192510754,False
+L1 computed prompt (H5),RelativeLeastSquares,gemma-4-E4B-it,fixed,-5.674103511732181,False
+L1 computed prompt (H5),RelativeLeastSquares,gemma-4-E4B-it,n_requests,-0.009265301926341818,False
+L1 computed prompt (H5),RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.044951997222537704,False
+L1 computed prompt (H5),RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.018756555977692702,False
+L1 computed prompt (H5),RelativeLeastSquares,llama-3-3-70B-it,fixed,531.206677823423,False
+L1 computed prompt (H5),RelativeLeastSquares,llama-3-3-70B-it,n_requests,-2.049351871182062,False
+L1 computed prompt (H5),RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.4079681098842915,False
+L1 computed prompt (H5),RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.2457446666535898,False
+L1 computed prompt (H5),RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-15.405871470212219,False
+L1 computed prompt (H5),RelativeLeastSquares,qwen-3.5-35B-A3B,n_requests,-0.5205875416107206,False
+L1 computed prompt (H5),RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.13685401120167623,False
+L1 computed prompt (H5),RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.015356252488997819,False
+L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,0.0,False
+L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.09079136256267019,False
+L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.042086153829622656,False
+L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,6.020315104007367,False
+L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.03708411706819014,False
+L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.01745087710870748,False
+L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.371307816916211,False
+L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,292.1805914668183,False
+L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.20067809208686843,False
+L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.2330875225806293,False
+L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,45.13125804378804,False
+L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,0.0,False
+L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.06869641330016113,False
+L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.01449061024882329,False
+L2 batch-shared decode (H7),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,9.805264733356799,False
+L2 batch-shared decode (H7),RelativeLeastSquares,gemma-4-12B-it,fixed,-3.0724541846672566,False
+L2 batch-shared decode (H7),RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.09075220422331608,False
+L2 batch-shared decode (H7),RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.04210578596783448,False
+L2 batch-shared decode (H7),RelativeLeastSquares,gemma-4-12B-it,out_per_running,6.032207790476746,False
+L2 batch-shared decode (H7),RelativeLeastSquares,gemma-4-E4B-it,fixed,-114.82654450751194,False
+L2 batch-shared decode (H7),RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.03556751361486182,False
+L2 batch-shared decode (H7),RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.018276049020910488,False
+L2 batch-shared decode (H7),RelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.974400642575608,False
+L2 batch-shared decode (H7),RelativeLeastSquares,llama-3-3-70B-it,fixed,292.1805914667914,False
+L2 batch-shared decode (H7),RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.20067809208686865,False
+L2 batch-shared decode (H7),RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23308752258062945,False
+L2 batch-shared decode (H7),RelativeLeastSquares,llama-3-3-70B-it,out_per_running,45.13125804378805,False
+L2 batch-shared decode (H7),RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-35.49842053601284,False
+L2 batch-shared decode (H7),RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.06786509137130822,False
+L2 batch-shared decode (H7),RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.014523045399640267,False
+L2 batch-shared decode (H7),RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,9.922897941605063,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,99.34346773289916,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.060971407280390924,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.043360401976698534,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,0.7729032953731568,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads,6.651343825672794e-05,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.032347399872868506,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.017799794564808853,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.1048189876460937,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads,7.757637221255853e-06,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,530.5618895325892,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.1587093592545675,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23250782596463415,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.510494482026957,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads,0.00016262574876774785,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,0.0,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.06158722193687473,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.014879156208765721,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.153024339245016,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,1.034155490721083e-05,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-12B-it,fixed,99.34346773290787,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06097140728039077,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.043360401976698555,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-12B-it,out_per_running,0.7729032953731555,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-12B-it,kv_reads,6.651343825672794e-05,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-E4B-it,fixed,-98.02451477413167,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.03145172869308474,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.018474830595221474,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.642112735717073,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-E4B-it,kv_reads,7.104144103681591e-06,False
+L3 KV reads (H8),RelativeLeastSquares,llama-3-3-70B-it,fixed,530.5618895326159,False
+L3 KV reads (H8),RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.15870935925456733,False
+L3 KV reads (H8),RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23250782596463407,False
+L3 KV reads (H8),RelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.51049448202695,False
+L3 KV reads (H8),RelativeLeastSquares,llama-3-3-70B-it,kv_reads,0.00016262574876774795,False
+L3 KV reads (H8),RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-82.83981703228382,False
+L3 KV reads (H8),RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.059318340282714176,False
+L3 KV reads (H8),RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.014972822810877442,False
+L3 KV reads (H8),RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.351097967457513,False
+L3 KV reads (H8),RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,1.081998600114577e-05,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,51.45027577373813,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.02329917170191598,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.04228638212422464,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,1.0265821193596463,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads_windowed,0.00014866315735427696,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.024568430501571776,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.01767872055407869,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.1003927535844307,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads_windowed,2.450243176867343e-05,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,530.5618895325892,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.1587093592545675,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23250782596463415,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.510494482026957,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads_windowed,0.00016262574876774785,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,0.0,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.06158722193687473,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.014879156208765721,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.153024339245016,False
+"L3w KV reads, sliding window capped (H8)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads_windowed,1.034155490721083e-05,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,gemma-4-12B-it,fixed,51.45027577374115,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.02329917170191583,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.04228638212422464,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,gemma-4-12B-it,out_per_running,1.0265821193596438,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,gemma-4-12B-it,kv_reads_windowed,0.00014866315735427682,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,gemma-4-E4B-it,fixed,-102.24641241656111,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.02406537298954266,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.018398062101612624,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.6557547627992584,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,gemma-4-E4B-it,kv_reads_windowed,2.28434637004346e-05,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,llama-3-3-70B-it,fixed,530.5618895326159,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.15870935925456733,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23250782596463407,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.51049448202695,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,llama-3-3-70B-it,kv_reads_windowed,0.00016262574876774795,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-82.83981703228382,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.059318340282714176,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.014972822810877442,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.351097967457513,False
+"L3w KV reads, sliding window capped (H8)",RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads_windowed,1.081998600114577e-05,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,100.96925861186199,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06393646541920191,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.04344938354362424,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,0.8828767308401007,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads,5.943514065064227e-05,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,preempt_recompute,0.05114646290632235,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.032347399872868506,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.017799794564808853,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.1048189876460937,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads,7.757637221255853e-06,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,preempt_recompute,0.0,True
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,672.5488631783334,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.2120570802614447,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23540517415050594,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.123158764589586,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads,4.447185518334243e-05,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,preempt_recompute,0.3223434417962631,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,0.0,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.0634232322332435,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.014892788630859173,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.030220989476993,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,7.693037479749273e-06,False
+"L4a preemptions, ours (H6)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,preempt_recompute,0.017082461692279203,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,gemma-4-12B-it,fixed,100.96925861186698,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.0639364654192018,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.04344938354362421,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,gemma-4-12B-it,out_per_running,0.8828767308401074,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,gemma-4-12B-it,kv_reads,5.9435140650642266e-05,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,gemma-4-12B-it,preempt_recompute,0.051146462906322375,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,gemma-4-E4B-it,fixed,-98.02451477413167,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.03145172869308474,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.018474830595221474,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.642112735717073,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,gemma-4-E4B-it,kv_reads,7.104144103681591e-06,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,gemma-4-E4B-it,preempt_recompute,0.0,True
+"L4a preemptions, ours (H6)",RelativeLeastSquares,llama-3-3-70B-it,fixed,672.5488631785057,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.21205708026144474,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23540517415050602,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.12315876458955,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,llama-3-3-70B-it,kv_reads,4.447185518334245e-05,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,llama-3-3-70B-it,preempt_recompute,0.3223434417962632,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-74.94698367314768,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.061141707117424664,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.014975831858976824,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.224727260896941,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,8.455964297063311e-06,False
+"L4a preemptions, ours (H6)",RelativeLeastSquares,qwen-3.5-35B-A3B,preempt_recompute,0.01495350624393354,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,100.7968266129187,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06380914879417889,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.04344702376571092,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,0.8796866299003976,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads,5.9726707778174296e-05,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,gemma-4-12B-it,preempt_recompute,0.034287713916308166,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.032347399872868506,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.017799794564808853,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.1048189876460937,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads,7.757637221255853e-06,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,preempt_recompute,0.0,True
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,622.4758559588889,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.1944530524856856,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23453683796850602,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.30091673896836,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads,8.301274929881891e-05,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,preempt_recompute,0.13427656893023077,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,0.0,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.06361219690252586,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.014894287978085556,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.022014767020066,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,7.364323429740117e-06,False
+"L4b preemptions, maintainer (H6)",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,preempt_recompute,0.014784351736426228,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,gemma-4-12B-it,fixed,100.79682661292009,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06380914879417876,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.04344702376571093,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,gemma-4-12B-it,out_per_running,0.8796866299004056,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,gemma-4-12B-it,kv_reads,5.9726707778174316e-05,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,gemma-4-12B-it,preempt_recompute,0.034287713916308145,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,gemma-4-E4B-it,fixed,-98.02451477413167,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.03145172869308474,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.018474830595221474,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.642112735717073,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,gemma-4-E4B-it,kv_reads,7.104144103681591e-06,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,gemma-4-E4B-it,preempt_recompute,0.0,True
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,llama-3-3-70B-it,fixed,622.4758559588653,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.1944530524856856,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23453683796850658,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.300916738968347,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,llama-3-3-70B-it,kv_reads,8.301274929881886e-05,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,llama-3-3-70B-it,preempt_recompute,0.1342765689302307,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-74.17835428077119,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.061304817629405026,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.01497610073274656,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.217216976900751,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,8.198116948640063e-06,False
+"L4b preemptions, maintainer (H6)",RelativeLeastSquares,qwen-3.5-35B-A3B,preempt_recompute,0.012771285645101563,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,100.5746056368567,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.0634816174587172,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,0.8664207478626771,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads,6.050359523200409e-05,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-12B-it,prefill_with_recompute,0.04343873566560181,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.032347399872868506,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.1048189876460937,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads,7.757637221255853e-06,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,prefill_with_recompute,0.017799794564808853,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,632.3500621560466,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.19750392598043556,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.229431909804074,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads,7.66130422668763e-05,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,prefill_with_recompute,0.23465084609986878,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,0.0,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.06318530066058099,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.045723802651795,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,8.034755777654647e-06,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,prefill_with_recompute,0.014891145320835105,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-12B-it,fixed,100.57460563686912,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06348161745871705,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-12B-it,out_per_running,0.8664207478626712,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-12B-it,kv_reads,6.0503595232004046e-05,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-12B-it,prefill_with_recompute,0.043438735665601774,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-E4B-it,fixed,-98.02451477413167,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.03145172869308474,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.642112735717077,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-E4B-it,kv_reads,7.104144103681598e-06,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-E4B-it,prefill_with_recompute,0.01847483059522147,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,llama-3-3-70B-it,fixed,632.3500621560211,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.19750392598043565,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.229431909804113,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,llama-3-3-70B-it,kv_reads,7.661304226687623e-05,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,llama-3-3-70B-it,prefill_with_recompute,0.2346508460998689,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-74.93473594100439,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.06114446660084779,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.224539969611387,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,8.452411918844794e-06,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,qwen-3.5-35B-A3B,prefill_with_recompute,0.014975834771852391,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,101.55775668856049,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06458847501208342,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,0.9079719376845677,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads,5.790615413851261e-05,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,gemma-4-12B-it,prefill_with_recompute,0.043463339514003,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.032347399872868506,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.1048189876460937,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads,7.757637221255853e-06,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,prefill_with_recompute,0.017799794564808853,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,698.6777297450091,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.22168140598580782,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.138468184078604,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads,2.2751416877016766e-05,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,prefill_with_recompute,0.2359301858947296,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,0.0,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.06362743187913156,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.02105655154903,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,7.342030458558334e-06,False
+"L4c-b recompute as prefill, maintainer",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,prefill_with_recompute,0.014894393482870957,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,gemma-4-12B-it,fixed,101.55775668856555,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06458847501208329,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,gemma-4-12B-it,out_per_running,0.9079719376845492,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,gemma-4-12B-it,kv_reads,5.790615413851259e-05,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,gemma-4-12B-it,prefill_with_recompute,0.04346333951400292,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,gemma-4-E4B-it,fixed,-98.02451477413167,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.03145172869308474,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.642112735717077,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,gemma-4-E4B-it,kv_reads,7.104144103681598e-06,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,gemma-4-E4B-it,prefill_with_recompute,0.01847483059522147,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,llama-3-3-70B-it,fixed,698.677729745002,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.221681405985808,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.138468184078626,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,llama-3-3-70B-it,kv_reads,2.2751416877016735e-05,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,llama-3-3-70B-it,prefill_with_recompute,0.23593018589472944,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-72.62163095790542,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.06165269184139155,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.194286218647179,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,7.742439339575889e-06,False
+"L4c-b recompute as prefill, maintainer",RelativeLeastSquares,qwen-3.5-35B-A3B,prefill_with_recompute,0.014976457541232602,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,98.76585251204045,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06427778323221409,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.04331311846796275,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,0.8297287098392505,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads,5.936683454773464e-05,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-12B-it,preempt_recompute,0.05031804629439789,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens|file_type=dst,0.002189396079906884,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens|file_type=yaml,0.0,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens|decoding=xgrammar,0.0,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens|decoding=guidance,0.0,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.031864714059432496,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.01764077674789428,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.0211418543436626,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads,7.639466939975364e-06,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,preempt_recompute,0.0,True
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens|file_type=dst,0.0026818547791864367,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens|file_type=yaml,0.0,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens|decoding=xgrammar,0.001799861760844264,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens|decoding=guidance,0.0019748360756248716,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,686.7741302542249,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.20914463748816067,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.2340084747198333,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,25.830131269172362,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads,5.2975087557769554e-05,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,preempt_recompute,0.3004360578136208,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens|file_type=dst,0.009453088528286826,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens|file_type=yaml,0.0,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens|decoding=xgrammar,0.0,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens|decoding=guidance,0.0,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,0.0,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.06392131012574188,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.014884196382390953,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.02050293701141,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,7.248424842750527e-06,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,preempt_recompute,0.018506156431953046,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens|file_type=dst,0.0003629405619556797,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens|file_type=yaml,0.0,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens|decoding=xgrammar,0.0,False
+"L5a format + backend (H1, H2), on L4a",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens|decoding=guidance,0.0,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-12B-it,fixed,99.24495719635888,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06658790362713025,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.043285372165847415,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-12B-it,out_per_running,0.7829619526404122,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-12B-it,kv_reads,5.910941569756176e-05,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-12B-it,preempt_recompute,0.05151354767626857,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens|file_type=dst,0.0006450635866858895,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens|file_type=yaml,-0.002362858733627676,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens|decoding=xgrammar,-0.0033540634797919323,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens|decoding=guidance,-0.0023048449782304544,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-E4B-it,fixed,-96.51551517557891,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.03110009811265974,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.018337426274290695,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.550078637339597,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-E4B-it,kv_reads,7.009125901618539e-06,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-E4B-it,preempt_recompute,0.0,True
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens|file_type=dst,0.002281935580534661,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens|file_type=yaml,-0.0018529185182362294,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens|decoding=xgrammar,0.0018151179678139752,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens|decoding=guidance,0.0019008822643284556,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,llama-3-3-70B-it,fixed,690.6302591690536,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.2193630864860619,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.2341652991936349,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,llama-3-3-70B-it,out_per_running,25.586508951012473,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,llama-3-3-70B-it,kv_reads,4.788775699606214e-05,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,llama-3-3-70B-it,preempt_recompute,0.3151099022896708,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens|file_type=dst,0.003319571592093358,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens|file_type=yaml,-0.009852141991620057,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens|decoding=xgrammar,-0.011995045420668194,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens|decoding=guidance,-0.01472864067956081,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-88.0310343260612,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.05960836879731129,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.015031576816584805,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.23571665157802,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,1.1150449954738895e-05,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,qwen-3.5-35B-A3B,preempt_recompute,0.005426091137971218,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens|file_type=dst,-0.0026287361666619694,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens|file_type=yaml,-0.0023292168843780975,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens|decoding=xgrammar,-0.0013707286561211638,False
+"L5a format + backend (H1, H2), on L4a",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens|decoding=guidance,-0.0013770903139824786,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,98.54645820323027,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06417959157256564,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.043307695786302766,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,0.8258414295810608,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads,5.96089842134293e-05,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-12B-it,preempt_recompute,0.03393342145346612,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens|file_type=dst,0.00224800365629316,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens|file_type=yaml,0.0,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens|decoding=xgrammar,0.0,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens|decoding=guidance,0.0,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.031864714059432496,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.01764077674789428,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.0211418543436626,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads,7.639466939975364e-06,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,preempt_recompute,0.0,True
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens|file_type=dst,0.0026818547791864367,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens|file_type=yaml,0.0,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens|decoding=xgrammar,0.001799861760844264,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens|decoding=guidance,0.0019748360756248716,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,645.7918422232705,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.1939434525115272,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23312215731617789,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,25.951766440769152,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads,8.645136393028967e-05,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,preempt_recompute,0.12936858307165935,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens|file_type=dst,0.010561897865825112,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens|file_type=yaml,0.0,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens|decoding=xgrammar,0.0,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens|decoding=guidance,0.0,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,0.0,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.06398807435703374,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.014888007017039852,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.014566771952428,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,7.021038994173297e-06,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,preempt_recompute,0.01566791870294067,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens|file_type=dst,0.00026806374125955187,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens|file_type=yaml,0.0,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens|decoding=xgrammar,0.0,False
+"L5b format + backend (H1, H2), on L4b",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens|decoding=guidance,0.0,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-12B-it,fixed,99.00179934952824,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06643166683925338,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.04327917724747284,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-12B-it,out_per_running,0.778318806048565,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-12B-it,kv_reads,5.943204862200276e-05,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-12B-it,preempt_recompute,0.03436737470355169,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens|file_type=dst,0.0007230678968812085,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens|file_type=yaml,-0.002352316578665222,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens|decoding=xgrammar,-0.00331645827540764,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens|decoding=guidance,-0.002250740727306029,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-E4B-it,fixed,-96.51551517557891,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.03110009811265974,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.018337426274290695,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.550078637339597,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-E4B-it,kv_reads,7.009125901618539e-06,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-E4B-it,preempt_recompute,0.0,True
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens|file_type=dst,0.002281935580534661,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens|file_type=yaml,-0.0018529185182362294,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens|decoding=xgrammar,0.0018151179678139752,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens|decoding=guidance,0.0019008822643284556,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,llama-3-3-70B-it,fixed,647.007124681603,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.20302467548449207,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23320293064217792,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,llama-3-3-70B-it,out_per_running,25.725438253727102,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,llama-3-3-70B-it,kv_reads,8.367942804303919e-05,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,llama-3-3-70B-it,preempt_recompute,0.13449870898693866,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens|file_type=dst,0.00458167854476262,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens|file_type=yaml,-0.008958647713364746,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens|decoding=xgrammar,-0.011959663808613453,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens|decoding=guidance,-0.014701196801336738,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-88.03677480929264,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.0596011065445937,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.01503299445703033,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.234583885689684,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,1.1112106100341544e-05,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,qwen-3.5-35B-A3B,preempt_recompute,0.00449868060167939,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens|file_type=dst,-0.002669603688027975,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens|file_type=yaml,-0.0023394869026138244,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens|decoding=xgrammar,-0.0013665253421217738,False
+"L5b format + backend (H1, H2), on L4b",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens|decoding=guidance,-0.0013723677334528772,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,72.70255110231099,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.038831779884867676,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.04275178714008937,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,0.8633920249475706,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads_windowed,0.00011480894727592457,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.024568430501571776,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.01767872055407869,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.1003927535844307,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads_windowed,2.450243176867343e-05,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,530.5618895325892,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.1587093592545675,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23250782596463415,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.510494482026957,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads_windowed,0.00016262574876774785,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,0.0,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.06158722193687473,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.014879156208765721,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.153024339245016,False
+"X1 L3w, share by attention ops",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads_windowed,1.034155490721083e-05,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,gemma-4-12B-it,fixed,72.70255110231547,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.038831779884867516,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.042751787140089356,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,gemma-4-12B-it,out_per_running,0.863392024947571,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,gemma-4-12B-it,kv_reads_windowed,0.00011480894727592456,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,gemma-4-E4B-it,fixed,-102.24641241656111,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.02406537298954266,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.018398062101612624,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.6557547627992584,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,gemma-4-E4B-it,kv_reads_windowed,2.28434637004346e-05,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,llama-3-3-70B-it,fixed,530.5618895326159,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.15870935925456733,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23250782596463407,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.51049448202695,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,llama-3-3-70B-it,kv_reads_windowed,0.00016262574876774795,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-82.83981703228382,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.059318340282714176,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.014972822810877442,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.351097967457513,False
+"X1 L3w, share by attention ops",RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads_windowed,1.081998600114577e-05,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,96.49896297019994,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.0629404206990699,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.04204842073454232,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,0.7833653468399545,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads,6.388730123861387e-05,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-12B-it,prefill_attention,2.3811720331320493e-06,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.03427694755864472,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.01614200043586278,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.155754528920058,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads,5.12012841700592e-06,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,prefill_attention,2.8024171396184684e-06,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,530.561889532593,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.15870935925456742,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23250782596463415,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.51049448202694,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads,0.00016262574876774798,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,prefill_attention,0.0,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,0.0,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.061587221936874846,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.014879156208765721,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.153024339245011,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,1.0341554907210759e-05,False
+X2 L3 + prefill attention,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,prefill_attention,0.0,False
+X2 L3 + prefill attention,RelativeLeastSquares,gemma-4-12B-it,fixed,96.49896297020966,False
+X2 L3 + prefill attention,RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.0629404206990697,False
+X2 L3 + prefill attention,RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.042048420734542305,False
+X2 L3 + prefill attention,RelativeLeastSquares,gemma-4-12B-it,out_per_running,0.7833653468399581,False
+X2 L3 + prefill attention,RelativeLeastSquares,gemma-4-12B-it,kv_reads,6.38873012386139e-05,False
+X2 L3 + prefill attention,RelativeLeastSquares,gemma-4-12B-it,prefill_attention,2.3811720331320565e-06,False
+X2 L3 + prefill attention,RelativeLeastSquares,gemma-4-E4B-it,fixed,-96.71769729531105,False
+X2 L3 + prefill attention,RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.033104011314083054,False
+X2 L3 + prefill attention,RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.017056511790990322,False
+X2 L3 + prefill attention,RelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.678250970943394,False
+X2 L3 + prefill attention,RelativeLeastSquares,gemma-4-E4B-it,kv_reads,4.870664201061695e-06,False
+X2 L3 + prefill attention,RelativeLeastSquares,gemma-4-E4B-it,prefill_attention,2.3823834060261864e-06,False
+X2 L3 + prefill attention,RelativeLeastSquares,llama-3-3-70B-it,fixed,507.95595385959433,False
+X2 L3 + prefill attention,RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.14612692423499032,False
+X2 L3 + prefill attention,RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.2468649120516159,False
+X2 L3 + prefill attention,RelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.40781531330151,False
+X2 L3 + prefill attention,RelativeLeastSquares,llama-3-3-70B-it,kv_reads,0.00018004149467134862,False
+X2 L3 + prefill attention,RelativeLeastSquares,llama-3-3-70B-it,prefill_attention,-2.4185024253175223e-05,False
+X2 L3 + prefill attention,RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-72.41525239493846,False
+X2 L3 + prefill attention,RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.05856470390845535,False
+X2 L3 + prefill attention,RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.015062670774573145,False
+X2 L3 + prefill attention,RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.344922445755794,False
+X2 L3 + prefill attention,RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,1.1477835556053822e-05,False
+X2 L3 + prefill attention,RelativeLeastSquares,qwen-3.5-35B-A3B,prefill_attention,-3.0829846544807335e-07,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,97.15036606838503,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.0672780449605347,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,0.9173774925064471,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads,5.447399014026699e-05,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-12B-it,prefill_attention,3.4560917719129217e-06,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-12B-it,prefill_with_recompute,0.041557938570219013,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.03427694755864472,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.155754528920058,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads,5.12012841700592e-06,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,prefill_attention,2.8024171396184684e-06,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,prefill_with_recompute,0.01614200043586278,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,701.8892766835942,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.22476317164696982,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.1839716382702,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads,1.959949031214302e-05,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,prefill_attention,8.636985831853264e-06,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,prefill_with_recompute,0.23075314979505604,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,0.0,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.06362743187913131,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.021056551549053,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,7.342030458558351e-06,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,prefill_attention,0.0,False
+X3 L4c-b + prefill attention,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,prefill_with_recompute,0.014894393482870957,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,gemma-4-12B-it,fixed,97.15036606838459,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06727804496053465,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,gemma-4-12B-it,out_per_running,0.9173774925064423,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,gemma-4-12B-it,kv_reads,5.44739901402669e-05,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,gemma-4-12B-it,prefill_attention,3.456091771912992e-06,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,gemma-4-12B-it,prefill_with_recompute,0.04155793857021899,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,gemma-4-E4B-it,fixed,-96.71769729531105,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.03310401131408307,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,gemma-4-E4B-it,out_per_running,3.6782509709433975,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,gemma-4-E4B-it,kv_reads,4.870664201061699e-06,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,gemma-4-E4B-it,prefill_attention,2.382383406026172e-06,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,gemma-4-E4B-it,prefill_with_recompute,0.017056511790990325,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,llama-3-3-70B-it,fixed,701.8892766836005,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.2247631716469696,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.183971638270222,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,llama-3-3-70B-it,kv_reads,1.959949031214293e-05,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,llama-3-3-70B-it,prefill_attention,8.636985831853271e-06,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,llama-3-3-70B-it,prefill_with_recompute,0.23075314979505593,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-57.06426157284561,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.06055233048572664,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,8.183652226513043,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,8.69324651429686e-06,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,qwen-3.5-35B-A3B,prefill_attention,-4.579975835707684e-07,False
+X3 L4c-b + prefill attention,RelativeLeastSquares,qwen-3.5-35B-A3B,prefill_with_recompute,0.015110033866779622,False
+X4 L3 without batch-shared decode,NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,113.74786881345814,False
+X4 L3 without batch-shared decode,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06244908014527298,False
+X4 L3 without batch-shared decode,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.04334415606670789,False
+X4 L3 without batch-shared decode,NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads,6.753937401020087e-05,False
+X4 L3 without batch-shared decode,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,3.753969857497951,False
+X4 L3 without batch-shared decode,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.03810461485505103,False
+X4 L3 without batch-shared decode,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.018896425627366997,False
+X4 L3 without batch-shared decode,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads,9.552293960543093e-06,False
+X4 L3 without batch-shared decode,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,851.5146400051557,False
+X4 L3 without batch-shared decode,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.183659822840565,False
+X4 L3 without batch-shared decode,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23146973422886313,False
+X4 L3 without batch-shared decode,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads,0.00024550674038360164,False
+X4 L3 without batch-shared decode,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,13.20935691005876,False
+X4 L3 without batch-shared decode,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.10313555020294307,False
+X4 L3 without batch-shared decode,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.015110903889020477,False
+X4 L3 without batch-shared decode,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,1.8522678969995464e-05,False
+X4 L3 without batch-shared decode,RelativeLeastSquares,gemma-4-12B-it,fixed,113.74786881345689,False
+X4 L3 without batch-shared decode,RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06244908014527267,False
+X4 L3 without batch-shared decode,RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.043344156066707905,False
+X4 L3 without batch-shared decode,RelativeLeastSquares,gemma-4-12B-it,kv_reads,6.753937401020088e-05,False
+X4 L3 without batch-shared decode,RelativeLeastSquares,gemma-4-E4B-it,fixed,3.75396985749684,False
+X4 L3 without batch-shared decode,RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.03810461485505102,False
+X4 L3 without batch-shared decode,RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.018896425627366997,False
+X4 L3 without batch-shared decode,RelativeLeastSquares,gemma-4-E4B-it,kv_reads,9.552293960543093e-06,False
+X4 L3 without batch-shared decode,RelativeLeastSquares,llama-3-3-70B-it,fixed,851.514640005134,False
+X4 L3 without batch-shared decode,RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.18365982284056523,False
+X4 L3 without batch-shared decode,RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23146973422886302,False
+X4 L3 without batch-shared decode,RelativeLeastSquares,llama-3-3-70B-it,kv_reads,0.00024550674038360153,False
+X4 L3 without batch-shared decode,RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,13.209356910060297,False
+X4 L3 without batch-shared decode,RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.10313555020294313,False
+X4 L3 without batch-shared decode,RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.01511090388902048,False
+X4 L3 without batch-shared decode,RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,1.852267896999547e-05,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,gemma-4-12B-it,time_s,235.32320102958937,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.03495071539504742,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.027786960007564525,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,0.0,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads,3.9402456420621214e-05,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,time_s,134.37081163315557,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.01932176167102562,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.015186446323432223,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,0.0,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads,1.043488866344586e-05,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,time_s,743.5414815020285,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.09296141275470196,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.09669948363901715,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,9.779221279996868,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads,4.75585952956644e-05,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,time_s,282.8691466284396,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.03304054015978214,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.008453393120856854,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,2.0838281014516324,False
+O3 static power x time + L3 work,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,2.302710204208797e-06,False
+O3 static power x time + L3 work,RelativeLeastSquares,gemma-4-12B-it,time_s,244.97052687988136,False
+O3 static power x time + L3 work,RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.034871725417787665,False
+O3 static power x time + L3 work,RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.027175237759422412,False
+O3 static power x time + L3 work,RelativeLeastSquares,gemma-4-12B-it,out_per_running,-0.5538632736687947,False
+O3 static power x time + L3 work,RelativeLeastSquares,gemma-4-12B-it,kv_reads,3.898256088389423e-05,False
+O3 static power x time + L3 work,RelativeLeastSquares,gemma-4-E4B-it,time_s,136.15767759287218,False
+O3 static power x time + L3 work,RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.019239775767285992,False
+O3 static power x time + L3 work,RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.01516958752070756,False
+O3 static power x time + L3 work,RelativeLeastSquares,gemma-4-E4B-it,out_per_running,-0.09045404575020409,False
+O3 static power x time + L3 work,RelativeLeastSquares,gemma-4-E4B-it,kv_reads,1.0498700594710599e-05,False
+O3 static power x time + L3 work,RelativeLeastSquares,llama-3-3-70B-it,time_s,743.5414815020282,False
+O3 static power x time + L3 work,RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.09296141275470185,False
+O3 static power x time + L3 work,RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.09669948363901724,False
+O3 static power x time + L3 work,RelativeLeastSquares,llama-3-3-70B-it,out_per_running,9.779221279996865,False
+O3 static power x time + L3 work,RelativeLeastSquares,llama-3-3-70B-it,kv_reads,4.755859529566438e-05,False
+O3 static power x time + L3 work,RelativeLeastSquares,qwen-3.5-35B-A3B,time_s,282.86914662843935,False
+O3 static power x time + L3 work,RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.03304054015978217,False
+O3 static power x time + L3 work,RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.008453393120856849,False
+O3 static power x time + L3 work,RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,2.083828101451626,False
+O3 static power x time + L3 work,RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,2.302710204208767e-06,False
+B Wilkins,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens,0.00484213202530736,False
+B Wilkins,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.052116983346279816,False
+B Wilkins,NonNegativeRelativeLeastSquares,gemma-4-12B-it,attention,0.0001160523887787386,False
+B Wilkins,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens,0.0018359634787677257,False
+B Wilkins,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.022106287140193335,False
+B Wilkins,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,attention,3.1895845370705735e-05,False
+B Wilkins,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens,0.019384584024256392,False
+B Wilkins,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.0,False
+B Wilkins,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,attention,0.0005199155272960804,False
+B Wilkins,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens,0.015422395278392355,False
+B Wilkins,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.10377318443023159,False
+B Wilkins,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,attention,0.0,False
+B Wilkins,RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens,0.004842132025307358,False
+B Wilkins,RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.05211698334627969,False
+B Wilkins,RelativeLeastSquares,gemma-4-12B-it,attention,0.00011605238877873867,False
+B Wilkins,RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens,0.0018359634787677257,False
+B Wilkins,RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.02210628714019337,False
+B Wilkins,RelativeLeastSquares,gemma-4-E4B-it,attention,3.1895845370705714e-05,False
+B Wilkins,RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens,0.024182845528255465,False
+B Wilkins,RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,-0.2373280225304424,False
+B Wilkins,RelativeLeastSquares,llama-3-3-70B-it,attention,0.0007044191102095769,False
+B Wilkins,RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens,0.015203770489268359,False
+B Wilkins,RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.11457484281202654,False
+B Wilkins,RelativeLeastSquares,qwen-3.5-35B-A3B,attention,-7.018230402352806e-06,False
+B Wilkins + c0,NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,1491.7239655909107,False
+B Wilkins + c0,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens,0.003477658756604711,False
+B Wilkins + c0,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06721006880765976,False
+B Wilkins + c0,NonNegativeRelativeLeastSquares,gemma-4-12B-it,attention,0.00010255199726451633,False
+B Wilkins + c0,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,341.94893600017576,False
+B Wilkins + c0,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens,0.0015200342924190891,False
+B Wilkins + c0,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.02501567951994478,False
+B Wilkins + c0,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,attention,2.9484996644284694e-05,False
+B Wilkins + c0,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,8082.3041722054295,False
+B Wilkins + c0,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens,0.014508921295377916,False
+B Wilkins + c0,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.0,False
+B Wilkins + c0,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,attention,0.0004913389700064772,False
+B Wilkins + c0,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,42.59999034707433,False
+B Wilkins + c0,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens,0.015381894261930172,False
+B Wilkins + c0,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.10388769014582193,False
+B Wilkins + c0,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,attention,0.0,False
+B Wilkins + c0,RelativeLeastSquares,gemma-4-12B-it,fixed,1491.7239655909082,False
+B Wilkins + c0,RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens,0.0034776587566047136,False
+B Wilkins + c0,RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06721006880765973,False
+B Wilkins + c0,RelativeLeastSquares,gemma-4-12B-it,attention,0.00010255199726451633,False
+B Wilkins + c0,RelativeLeastSquares,gemma-4-E4B-it,fixed,341.9489360001753,False
+B Wilkins + c0,RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens,0.0015200342924190878,False
+B Wilkins + c0,RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.025015679519944788,False
+B Wilkins + c0,RelativeLeastSquares,gemma-4-E4B-it,attention,2.948499664428468e-05,False
+B Wilkins + c0,RelativeLeastSquares,llama-3-3-70B-it,fixed,7798.869168423533,False
+B Wilkins + c0,RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens,0.016912064921693382,False
+B Wilkins + c0,RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,-0.11040547891969069,False
+B Wilkins + c0,RelativeLeastSquares,llama-3-3-70B-it,attention,0.0005781725516909532,False
+B Wilkins + c0,RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,82.43128181449829,False
+B Wilkins + c0,RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens,0.015104190443785368,False
+B Wilkins + c0,RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.1158443552761089,False
+B Wilkins + c0,RelativeLeastSquares,qwen-3.5-35B-A3B,attention,-7.699117155230648e-06,False
+B Vellaisamy,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_requests,1.4488235540337682,False
+B Vellaisamy,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.176508391547656,False
+B Vellaisamy,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_requests,0.5871819686963689,False
+B Vellaisamy,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.060005223875634235,False
+B Vellaisamy,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_requests,4.4468967912394675,False
+B Vellaisamy,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.5528657614998207,False
+B Vellaisamy,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_requests,7.4887383611192755,False
+B Vellaisamy,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.14378237692832505,False
+B Vellaisamy,RelativeLeastSquares,gemma-4-12B-it,n_requests,1.448823554033769,False
+B Vellaisamy,RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.176508391547656,False
+B Vellaisamy,RelativeLeastSquares,gemma-4-E4B-it,n_requests,0.5871819686963696,False
+B Vellaisamy,RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.06000522387563422,False
+B Vellaisamy,RelativeLeastSquares,llama-3-3-70B-it,n_requests,4.446896791239465,False
+B Vellaisamy,RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.5528657614998203,False
+B Vellaisamy,RelativeLeastSquares,qwen-3.5-35B-A3B,n_requests,7.4887383611192755,False
+B Vellaisamy,RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.14378237692832502,False
+B Vellaisamy + c0,NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,2050.595003315362,False
+B Vellaisamy + c0,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_requests,0.7713706671056663,False
+B Vellaisamy + c0,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.1706744784798545,False
+B Vellaisamy + c0,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,550.8777774059795,False
+B Vellaisamy + c0,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_requests,0.4011065255358877,False
+B Vellaisamy + c0,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.058389866205953926,False
+B Vellaisamy + c0,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,11006.585200249467,False
+B Vellaisamy + c0,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_requests,2.5107955941388256,False
+B Vellaisamy + c0,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.46504012728063243,False
+B Vellaisamy + c0,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,2518.9770584110815,False
+B Vellaisamy + c0,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_requests,6.509680289039129,False
+B Vellaisamy + c0,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.1375064193265378,False
+B Vellaisamy + c0,RelativeLeastSquares,gemma-4-12B-it,fixed,2050.5950033153595,False
+B Vellaisamy + c0,RelativeLeastSquares,gemma-4-12B-it,n_requests,0.7713706671056716,False
+B Vellaisamy + c0,RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.17067447847985434,False
+B Vellaisamy + c0,RelativeLeastSquares,gemma-4-E4B-it,fixed,550.8777774059794,False
+B Vellaisamy + c0,RelativeLeastSquares,gemma-4-E4B-it,n_requests,0.40110652553588805,False
+B Vellaisamy + c0,RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.058389866205953926,False
+B Vellaisamy + c0,RelativeLeastSquares,llama-3-3-70B-it,fixed,11006.585200249456,False
+B Vellaisamy + c0,RelativeLeastSquares,llama-3-3-70B-it,n_requests,2.5107955941388296,False
+B Vellaisamy + c0,RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.46504012728063243,False
+B Vellaisamy + c0,RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,2518.9770584110784,False
+B Vellaisamy + c0,RelativeLeastSquares,qwen-3.5-35B-A3B,n_requests,6.509680289039131,False
+B Vellaisamy + c0,RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.13750641932653773,False
+B option 1,NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,105.41280045183024,False
+B option 1,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.04311563432334443,False
+B option 1,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_cached,9.693517354900938e-05,False
+B option 1,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06028373113968517,False
+B option 1,NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads,6.867953443754245e-05,False
+B option 1,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+B option 1,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.01784862348761906,False
+B option 1,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_cached,0.0002197603820002253,False
+B option 1,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.033510249168231115,False
+B option 1,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads,1.2312499997464008e-05,False
+B option 1,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,860.7862998935831,False
+B option 1,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.22909085106395366,False
+B option 1,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_cached,0.0006171312446635477,False
+B option 1,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.16812892858613232,False
+B option 1,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads,0.0002540882406135036,False
+B option 1,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,30.136662034514313,False
+B option 1,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.01511584359691407,False
+B option 1,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_cached,0.004223557673432023,False
+B option 1,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.10623213862144064,False
+B option 1,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,1.1796468892748097e-05,False
+B option 1,RelativeLeastSquares,gemma-4-12B-it,fixed,105.41280045183032,False
+B option 1,RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.04311563432334443,False
+B option 1,RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_cached,9.693517354901144e-05,False
+B option 1,RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.060283731139685194,False
+B option 1,RelativeLeastSquares,gemma-4-12B-it,kv_reads,6.867953443754246e-05,False
+B option 1,RelativeLeastSquares,gemma-4-E4B-it,fixed,-6.617176050437931,False
+B option 1,RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.0178997765151613,False
+B option 1,RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_cached,0.00022130840215536668,False
+B option 1,RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.033484696504017655,False
+B option 1,RelativeLeastSquares,gemma-4-E4B-it,kv_reads,1.2308732667844234e-05,False
+B option 1,RelativeLeastSquares,llama-3-3-70B-it,fixed,860.7862998935861,False
+B option 1,RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.22909085106395344,False
+B option 1,RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_cached,0.000617131244663558,False
+B option 1,RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.16812892858613204,False
+B option 1,RelativeLeastSquares,llama-3-3-70B-it,kv_reads,0.00025408824061350343,False
+B option 1,RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,30.136662034524075,False
+B option 1,RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.015115843596914069,False
+B option 1,RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_cached,0.004223557673432066,False
+B option 1,RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.10623213862144064,False
+B option 1,RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,1.1796468892748115e-05,False

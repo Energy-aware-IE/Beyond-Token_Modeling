@@ -1,0 +1,9 @@
+# Override of config/analysis/energy_model.yaml: price a real short pilot run (P1_short_pilot serves the first 50
+# requests per window key, evaluators' --limit) instead of a random sample (2026-11-28). The pilot's output length is
+# the first 50 requests of another full run (the run effect of a separate short run is 0.1-4 %, scripts/
+# pilot_runs_check.py); one draw (deterministic). Use:
+#   energy-model-predictive --config-override config/analysis/energy_model_pilot_first_n.yaml \
+#     --windows-from data/energy_model/2026-11-14_ladder2/windows.csv --output-dir data/energy_model/2026-11-28_predictive_first_n
+predictive:
+  pilot_sampler: {_target_: energy_ie_llm.analysis.energy_model.predictive.FirstNPilotSampler}
+  pilot_draws: 1

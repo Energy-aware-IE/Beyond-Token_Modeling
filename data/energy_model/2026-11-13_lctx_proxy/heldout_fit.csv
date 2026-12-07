@@ -1,0 +1,57 @@
+proxy,split,model,mape,mape_preempted,n_preempted
+count only,"leave-one-out(max_num_seqs,max_num_batched_tokens)",gemma-4-12B-it,2.7563313962365315,4.6270258432441524,483
+count only,"leave-one-out(max_num_seqs,max_num_batched_tokens)",gemma-4-E4B-it,4.571055227259428,,0
+count only,"leave-one-out(max_num_seqs,max_num_batched_tokens)",llama-3-3-70B-it,2.4288340363977867,3.223653397022687,865
+count only,"leave-one-out(max_num_seqs,max_num_batched_tokens)",qwen-3.5-35B-A3B,1.5390095282253726,2.563894955743301,486
+count only,leave-one-out(task),gemma-4-12B-it,5.466183400276058,39.45204991686085,483
+count only,leave-one-out(task),gemma-4-E4B-it,5.143676215783975,,0
+count only,leave-one-out(task),llama-3-3-70B-it,4.185763434165487,22.25244993706543,865
+count only,leave-one-out(task),qwen-3.5-35B-A3B,1.869057830709152,10.240707905114206,486
+computed prompt + 0 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",gemma-4-12B-it,2.803170066330092,5.928205594559364,483
+computed prompt + 0 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",gemma-4-E4B-it,4.571055227259428,,0
+computed prompt + 0 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",llama-3-3-70B-it,2.418787534698566,2.9719528795614165,865
+computed prompt + 0 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",qwen-3.5-35B-A3B,1.5471876957492354,2.694060789772299,486
+computed prompt + 0 output,leave-one-out(task),gemma-4-12B-it,5.506462301367116,39.45204991686085,483
+computed prompt + 0 output,leave-one-out(task),gemma-4-E4B-it,5.143676215783975,,0
+computed prompt + 0 output,leave-one-out(task),llama-3-3-70B-it,4.175269519815282,22.008479797433225,865
+computed prompt + 0 output,leave-one-out(task),qwen-3.5-35B-A3B,1.883222714823293,10.240449805498534,486
+computed prompt + 0.5 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",gemma-4-12B-it,2.824277408027534,6.3975345285098175,483
+computed prompt + 0.5 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",gemma-4-E4B-it,4.571055227259428,,0
+computed prompt + 0.5 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",llama-3-3-70B-it,2.4557592713839687,3.6035256984472244,865
+computed prompt + 0.5 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",qwen-3.5-35B-A3B,1.5433692211030554,2.6385906940229624,486
+computed prompt + 0.5 output,leave-one-out(task),gemma-4-12B-it,5.522380977323788,39.45204991686085,483
+computed prompt + 0.5 output,leave-one-out(task),gemma-4-E4B-it,5.143676215783975,,0
+computed prompt + 0.5 output,leave-one-out(task),llama-3-3-70B-it,4.057545130375654,21.95972488288811,865
+computed prompt + 0.5 output,leave-one-out(task),qwen-3.5-35B-A3B,1.8767483998951695,10.240345524438638,486
+computed prompt + 1 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",gemma-4-12B-it,2.840584578499912,6.761837617640863,483
+computed prompt + 1 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",gemma-4-E4B-it,4.571055227259428,,0
+computed prompt + 1 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",llama-3-3-70B-it,2.4736284295367437,3.8911169590234636,865
+computed prompt + 1 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",qwen-3.5-35B-A3B,1.5410720779652494,2.5973332534325047,486
+computed prompt + 1 output,leave-one-out(task),gemma-4-12B-it,5.536431410999001,39.45204991686085,483
+computed prompt + 1 output,leave-one-out(task),gemma-4-E4B-it,5.143676215783975,,0
+computed prompt + 1 output,leave-one-out(task),llama-3-3-70B-it,4.001336365149788,21.948000791678616,865
+computed prompt + 1 output,leave-one-out(task),qwen-3.5-35B-A3B,1.8729197441478207,10.240251897068116,486
+full prompt + 0 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",gemma-4-12B-it,2.782897033013098,5.340842518183932,483
+full prompt + 0 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",gemma-4-E4B-it,4.571055227259428,,0
+full prompt + 0 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",llama-3-3-70B-it,2.4405445542611175,3.361686708474552,865
+full prompt + 0 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",qwen-3.5-35B-A3B,1.5418999125758954,2.6240856204790166,486
+full prompt + 0 output,leave-one-out(task),gemma-4-12B-it,5.4845827739646635,39.45204991686085,483
+full prompt + 0 output,leave-one-out(task),gemma-4-E4B-it,5.143676215783975,,0
+full prompt + 0 output,leave-one-out(task),llama-3-3-70B-it,4.115686412405598,21.985046558805518,865
+full prompt + 0 output,leave-one-out(task),qwen-3.5-35B-A3B,1.8738995800195022,10.239792413233669,486
+full prompt + 0.5 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",gemma-4-12B-it,2.792026489582522,5.5685445393793875,483
+full prompt + 0.5 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",gemma-4-E4B-it,4.571055227259428,,0
+full prompt + 0.5 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",llama-3-3-70B-it,2.4478655996723364,3.4821446587524303,865
+full prompt + 0.5 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",qwen-3.5-35B-A3B,1.5407270955728165,2.601038427640252,486
+full prompt + 0.5 output,leave-one-out(task),gemma-4-12B-it,5.491544102007233,39.45204991686085,483
+full prompt + 0.5 output,leave-one-out(task),gemma-4-E4B-it,5.143676215783975,,0
+full prompt + 0.5 output,leave-one-out(task),llama-3-3-70B-it,4.089473168884993,21.970477540564055,865
+full prompt + 0.5 output,leave-one-out(task),qwen-3.5-35B-A3B,1.8719746632484133,10.239783904092015,486
+full prompt + 1 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",gemma-4-12B-it,2.800157421486052,5.76865070128213,483
+full prompt + 1 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",gemma-4-E4B-it,4.571055227259428,,0
+full prompt + 1 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",llama-3-3-70B-it,2.454218674286232,3.5860079290984728,865
+full prompt + 1 output,"leave-one-out(max_num_seqs,max_num_batched_tokens)",qwen-3.5-35B-A3B,1.5397796047850527,2.58110532785458,486
+full prompt + 1 output,leave-one-out(task),gemma-4-12B-it,5.498030816163908,39.45204991686085,483
+full prompt + 1 output,leave-one-out(task),gemma-4-E4B-it,5.143676215783975,,0
+full prompt + 1 output,leave-one-out(task),llama-3-3-70B-it,4.067788428486141,21.961021032821865,865
+full prompt + 1 output,leave-one-out(task),qwen-3.5-35B-A3B,1.8705047092603064,10.23977411515069,486

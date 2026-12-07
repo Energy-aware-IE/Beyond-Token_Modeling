@@ -1,0 +1,5 @@
+model,task,serving_cells,formats,cells,windows,studies,client_protocols
+gemma-4-12B-it,bfcl,9,2,18,54,B3_bfcl_grid,post
+gemma-4-E4B-it,bfcl,9,2,18,54,B3_bfcl_grid,post
+llama-3-3-70B-it,bfcl,9,1,9,27,B3_bfcl_grid,post
+qwen-3.5-35B-A3B,bfcl,6,2,12,36,B3_bfcl_grid,post

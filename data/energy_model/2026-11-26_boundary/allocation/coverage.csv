@@ -1,0 +1,17 @@
+model,task,serving_cells,formats,cells,windows,studies,client_protocols
+gemma-4-12B-it,ee,9,7,31,651,B0_serving_sweep_ee_postfix;B1_extended_formats,post
+gemma-4-12B-it,masakha,9,7,31,9408,B0_serving_baseline_kv_masakha_re_postfix;B0_serving_sweep;B1_extended_formats,post;pre
+gemma-4-12B-it,ner,9,7,31,6510,B0_serving_sweep_ner_postfix;B1_extended_formats,post
+gemma-4-12B-it,re,9,7,31,672,B0_serving_baseline_kv_masakha_re_postfix;B0_serving_sweep;B1_extended_formats,post;pre
+gemma-4-E4B-it,ee,9,7,31,651,B0_serving_sweep_ee_postfix;B1_extended_formats,post
+gemma-4-E4B-it,masakha,9,7,31,9408,B0_serving_baseline_kv_masakha_re_postfix;B0_serving_sweep;B1_extended_formats,post;pre
+gemma-4-E4B-it,ner,9,7,31,6510,B0_serving_sweep_ner_postfix;B1_extended_formats,post
+gemma-4-E4B-it,re,9,7,31,672,B0_serving_baseline_kv_masakha_re_postfix;B0_serving_sweep;B1_extended_formats,post;pre
+llama-3-3-70B-it,ee,9,7,31,651,B0_serving_sweep_ee_postfix;B1_extended_formats,post
+llama-3-3-70B-it,masakha,9,7,31,9408,B0_serving_baseline_kv_masakha_re_postfix;B0_serving_sweep;B1_extended_formats,post;pre
+llama-3-3-70B-it,ner,9,7,31,6510,B0_serving_sweep_ner_postfix;B1_extended_formats,post
+llama-3-3-70B-it,re,9,7,31,672,B0_serving_baseline_kv_masakha_re_postfix;B0_serving_sweep;B1_extended_formats,post;pre
+qwen-3.5-35B-A3B,ee,6,7,22,462,B0_serving_sweep_ee_postfix;B1_extended_formats,post
+qwen-3.5-35B-A3B,masakha,6,7,22,6762,B0_serving_baseline_kv_masakha_re_postfix;B0_serving_sweep;B1_extended_formats,post;pre
+qwen-3.5-35B-A3B,ner,6,7,22,4620,B0_serving_sweep_ner_postfix;B1_extended_formats,post
+qwen-3.5-35B-A3B,re,6,7,22,483,B0_serving_baseline_kv_masakha_re_postfix;B0_serving_sweep;B1_extended_formats,post;pre

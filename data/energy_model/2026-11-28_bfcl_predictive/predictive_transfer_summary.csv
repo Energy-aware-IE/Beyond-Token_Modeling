@@ -1,0 +1,5 @@
+rung,source,model,cells,median_pct,max_pct,median_signed_pct,passes
+"L4c-a recompute as prefill, ours",IE B0,gemma-4-12B-it,18,1.5590042726757791,9.169863066841499,-1.5590042726757791,True
+"L4c-a recompute as prefill, ours",IE B0,gemma-4-E4B-it,18,7.459295322930088,13.398168806243282,-7.459295322930088,True
+"L4c-a recompute as prefill, ours",IE B0,llama-3-3-70B-it,9,4.270834213111185,7.235440275325922,4.270834213111185,True
+"L4c-a recompute as prefill, ours",IE B0,qwen-3.5-35B-A3B,12,9.788149929584428,17.10979631460371,-9.788149929584428,True

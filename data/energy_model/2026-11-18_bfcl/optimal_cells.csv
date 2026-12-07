@@ -1,0 +1,8 @@
+model,task,file_type,decoding,study,n_cells,energy_best_cell,time_best_cell,same_cell,energy_penalty_of_time_best_pct,time_penalty_of_energy_best_pct,energy_saving_vs_reference_pct
+gemma-4-12B-it,bfcl,fc,none,B3_bfcl_grid,9,512/16384,768/16384,False,0.011919161094597897,0.4280964716336211,0.0
+gemma-4-12B-it,bfcl,pycall,none,B3_bfcl_grid,9,256/8192,768/16384,False,1.927095011502411,0.37659374674667845,-2.189730720130756
+gemma-4-E4B-it,bfcl,fc,none,B3_bfcl_grid,9,768/32768,768/8192,False,0.32747431346498157,2.142970404455946,-0.6279172120189802
+gemma-4-E4B-it,bfcl,pycall,none,B3_bfcl_grid,9,256/8192,512/32768,False,1.9570808699563624,0.6468431010478337,-3.001982011878346
+llama-3-3-70B-it,bfcl,pycall,none,B3_bfcl_grid,9,768/8192,256/16384,False,0.08143557282398461,0.1334301636534141,-0.825032269220749
+qwen-3.5-35B-A3B,bfcl,fc,none,B3_bfcl_grid,6,256/8192,256/8192,True,0.0,0.0,-3.8680354307559783
+qwen-3.5-35B-A3B,bfcl,pycall,none,B3_bfcl_grid,6,256/8192,256/8192,True,0.0,0.0,-2.349718406337098

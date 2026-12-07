@@ -1,0 +1,49 @@
+# Exploratory override for the B2 MFU grid (2026-11-17, energy_prediction.md §8.2; proposal, not a decision):
+# rungs with vLLM's measured per-window inputs (mfu_windows) next to L3 / L4c-a. Use after
+# config/analysis/energy_model_mfu.yaml:
+#   energy-model --config-override config/analysis/energy_model_mfu.yaml \
+#     --config-override config/analysis/energy_model_mfu_measured.yaml --windows-from <B2 windows.csv> ...
+# M1 measured prefill (computed prompt + recompute), M2 measured KV context, M3 both, M4 M3 with
+# measured engine steps instead of n_gen / running_mean. Added after seeing the B2 data.
+static_split_rungs: ["L3 KV reads (H8)"]
+ladder:
+  _target_: energy_ie_llm.analysis.energy_model.features.ConfiguredLadder
+  _convert_: all
+  configured:
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "L3 KV reads (H8)",
+       terms: [{_target_: energy_ie_llm.analysis.energy_model.features.Intercept},
+               {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: n_gen_tokens},
+               {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: n_prompt_tokens_computed},
+               {_target_: energy_ie_llm.analysis.energy_model.features.BatchSharedDecode},
+               {_target_: energy_ie_llm.analysis.energy_model.features.KvReads}]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "L4c-a recompute as prefill, ours", parent: "L3 KV reads (H8)",
+       terms: [{_target_: energy_ie_llm.analysis.energy_model.features.Intercept},
+               {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: n_gen_tokens},
+               {_target_: energy_ie_llm.analysis.energy_model.features.BatchSharedDecode},
+               {_target_: energy_ie_llm.analysis.energy_model.features.KvReads},
+               {_target_: energy_ie_llm.analysis.energy_model.features.PrefillWithRecompute,
+                proxy: {_target_: energy_ie_llm.analysis.energy_model.features.PromptOutputContext, prompt: n_prompt_tokens_computed, output_share: 0.0}}]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "M1 measured prefill (recompute incl.)", parent: "L3 KV reads (H8)",
+       terms: [{_target_: energy_ie_llm.analysis.energy_model.features.Intercept},
+               {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: n_gen_tokens},
+               {_target_: energy_ie_llm.analysis.energy_model.features.BatchSharedDecode},
+               {_target_: energy_ie_llm.analysis.energy_model.features.KvReads},
+               {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: mfu_prefill_tokens}]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "M2 measured KV reads", parent: "L3 KV reads (H8)",
+       terms: [{_target_: energy_ie_llm.analysis.energy_model.features.Intercept},
+               {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: n_gen_tokens},
+               {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: n_prompt_tokens_computed},
+               {_target_: energy_ie_llm.analysis.energy_model.features.BatchSharedDecode},
+               {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: mfu_decode_context}]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "M3 measured prefill + KV", parent: "M1 measured prefill (recompute incl.)",
+       terms: [{_target_: energy_ie_llm.analysis.energy_model.features.Intercept},
+               {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: n_gen_tokens},
+               {_target_: energy_ie_llm.analysis.energy_model.features.BatchSharedDecode},
+               {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: mfu_prefill_tokens},
+               {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: mfu_decode_context}]}
+    - {_target_: energy_ie_llm.analysis.energy_model.features.Rung, name: "M4 M3 with engine steps instead of batch-shared", parent: "M3 measured prefill + KV",
+       terms: [{_target_: energy_ie_llm.analysis.energy_model.features.Intercept},
+               {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: n_gen_tokens},
+               {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: mfu_steps},
+               {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: mfu_prefill_tokens},
+               {_target_: energy_ie_llm.analysis.energy_model.features.Column, name: mfu_decode_context}]}

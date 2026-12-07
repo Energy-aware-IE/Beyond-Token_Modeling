@@ -1,0 +1,10 @@
+evaluation,scenario,unit,n_cells,mean_cell_ape,low,high,reference,delta,delta_low,delta_high,draws,used_share,skipped_splits
+"other tasks, 10 partial runs",measured inputs,LLM x task,140,8.190401454510477,4.127703447691948,12.610705898664213,measured inputs,0.0,0.0,0.0,20,0.3046535190965778,0.0
+"other tasks, 3 partial runs",measured inputs,LLM x task,140,19.37203129121219,14.4054311829492,25.07830303578144,measured inputs,0.0,0.0,0.0,20,0.4251996443834925,0.0
+"other tasks, 5 partial runs",measured inputs,LLM x task,140,11.509253739754598,7.634141516956866,15.681104593626605,measured inputs,0.0,0.0,0.0,20,0.34048297693267005,0.0
+"other tasks, 10 partial runs","pilot, corrected cache share",LLM x task,140,10.763469284811526,6.6021707381247055,15.377535138715782,"pilot, corrected cache share",0.0,0.0,0.0,20,0.3046535190965778,0.0
+"other tasks, 3 partial runs","pilot, corrected cache share",LLM x task,140,22.08322054755601,16.993513063781457,28.18517824003043,"pilot, corrected cache share",0.0,0.0,0.0,20,0.4251996443834925,0.0
+"other tasks, 5 partial runs","pilot, corrected cache share",LLM x task,140,14.041976777256744,10.269069962384295,18.147009883953103,"pilot, corrected cache share",0.0,0.0,0.0,20,0.34048297693267005,0.0
+"other tasks, 10 partial runs","pilot, template cache share",LLM x task,140,13.068855978313149,9.005921373891953,17.267701824281364,"pilot, template cache share",0.0,0.0,0.0,20,0.3046535190965778,0.0
+"other tasks, 3 partial runs","pilot, template cache share",LLM x task,140,23.24911620665616,17.923381245067592,29.55468297350631,"pilot, template cache share",0.0,0.0,0.0,20,0.4251996443834925,0.0
+"other tasks, 5 partial runs","pilot, template cache share",LLM x task,140,16.452099016703887,12.3905869480694,20.654344962566242,"pilot, template cache share",0.0,0.0,0.0,20,0.34048297693267005,0.0

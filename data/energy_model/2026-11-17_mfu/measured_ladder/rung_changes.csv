@@ -1,0 +1,41 @@
+evaluation,rung,parent,estimator,delta_mean_cell_ape,delta_mape_preempted,judged,exploratory,verdict
+held-out cells,"L4c-a recompute as prefill, ours",L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.2162959313246,-0.4142765073690846,False,False,not judged
+held-out cells,"L4c-a recompute as prefill, ours",L3 KV reads (H8),RelativeLeastSquares,-0.21823419290173307,-0.40880952139554094,False,False,not judged
+held-out cells,M1 measured prefill (recompute incl.),L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.426395774664875,-0.6760246394119946,False,False,not judged
+held-out cells,M1 measured prefill (recompute incl.),L3 KV reads (H8),RelativeLeastSquares,-0.5238921156508403,-0.6641716655176899,False,False,not judged
+held-out cells,M2 measured KV reads,L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.0476529578692797,0.05944131303482236,False,False,not judged
+held-out cells,M2 measured KV reads,L3 KV reads (H8),RelativeLeastSquares,-0.07002126260147179,0.0597778580037962,False,False,not judged
+held-out cells,M3 measured prefill + KV,M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,-0.015890327726721942,0.0035135745177774513,False,False,not judged
+held-out cells,M3 measured prefill + KV,M1 measured prefill (recompute incl.),RelativeLeastSquares,-0.016254256894778996,0.003513574517786111,False,False,not judged
+held-out cells,M4 M3 with engine steps instead of batch-shared,M3 measured prefill + KV,NonNegativeRelativeLeastSquares,-0.13589374286425326,0.11066525126320648,False,False,not judged
+held-out cells,M4 M3 with engine steps instead of batch-shared,M3 measured prefill + KV,RelativeLeastSquares,-0.1523439130093065,0.05542813166401439,False,False,not judged
+held-out task,"L4c-a recompute as prefill, ours",L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.8294821675453496,-4.352248103715343,False,False,not judged
+held-out task,"L4c-a recompute as prefill, ours",L3 KV reads (H8),RelativeLeastSquares,-0.8378473278298415,-4.366017089808912,False,False,not judged
+held-out task,M1 measured prefill (recompute incl.),L3 KV reads (H8),NonNegativeRelativeLeastSquares,6.888917526398211,0.2968424640206191,False,False,not judged
+held-out task,M1 measured prefill (recompute incl.),L3 KV reads (H8),RelativeLeastSquares,7.8717004445641585,6.869521474513519,False,False,not judged
+held-out task,M2 measured KV reads,L3 KV reads (H8),NonNegativeRelativeLeastSquares,-3.5815306591219613,-3.3259500985937205,False,False,not judged
+held-out task,M2 measured KV reads,L3 KV reads (H8),RelativeLeastSquares,-4.854374396882934,-5.723200696600834,False,False,not judged
+held-out task,M3 measured prefill + KV,M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,-11.394770686587517,-7.338348576609206,False,False,not judged
+held-out task,M3 measured prefill + KV,M1 measured prefill (recompute incl.),RelativeLeastSquares,-10.546253116934595,-6.149238550408953,False,False,not judged
+held-out task,M4 M3 with engine steps instead of batch-shared,M3 measured prefill + KV,NonNegativeRelativeLeastSquares,-1.1417738002227007,-2.427255144331999,False,False,not judged
+held-out task,M4 M3 with engine steps instead of batch-shared,M3 measured prefill + KV,RelativeLeastSquares,2.9854018649399237,3.444064024666254,False,False,not judged
+held-out task (baseline cell),"L4c-a recompute as prefill, ours",L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.6673190742332666,-3.3950265974965177,False,False,not judged
+held-out task (baseline cell),"L4c-a recompute as prefill, ours",L3 KV reads (H8),RelativeLeastSquares,1.0456144406238028,5.10306488509509,False,False,not judged
+held-out task (baseline cell),M1 measured prefill (recompute incl.),L3 KV reads (H8),NonNegativeRelativeLeastSquares,9.84563454344747,17.11212237871659,False,False,not judged
+held-out task (baseline cell),M1 measured prefill (recompute incl.),L3 KV reads (H8),RelativeLeastSquares,12.598839902028109,28.956785158917526,False,False,not judged
+held-out task (baseline cell),M2 measured KV reads,L3 KV reads (H8),NonNegativeRelativeLeastSquares,-2.5779756452595484,-2.0868186647530296,False,False,not judged
+held-out task (baseline cell),M2 measured KV reads,L3 KV reads (H8),RelativeLeastSquares,-2.558087367153485,-5.29388732070155,False,False,not judged
+held-out task (baseline cell),M3 measured prefill + KV,M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,-9.365958880481955,-7.944389316294362,False,False,not judged
+held-out task (baseline cell),M3 measured prefill + KV,M1 measured prefill (recompute incl.),RelativeLeastSquares,-8.851114316203088,1.7362445008921839,False,False,not judged
+held-out task (baseline cell),M4 M3 with engine steps instead of batch-shared,M3 measured prefill + KV,NonNegativeRelativeLeastSquares,-2.2625996231690007,-10.683028245485495,False,False,not judged
+held-out task (baseline cell),M4 M3 with engine steps instead of batch-shared,M3 measured prefill + KV,RelativeLeastSquares,-2.35598947613704,-24.382409917341118,False,False,not judged
+held-out serving cell,"L4c-a recompute as prefill, ours",L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.19823723897395396,-0.470391472772113,False,False,not judged
+held-out serving cell,"L4c-a recompute as prefill, ours",L3 KV reads (H8),RelativeLeastSquares,-0.19729788070483467,-0.464171256510858,False,False,not judged
+held-out serving cell,M1 measured prefill (recompute incl.),L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.3786717746200976,-0.7460782947569733,False,False,not judged
+held-out serving cell,M1 measured prefill (recompute incl.),L3 KV reads (H8),RelativeLeastSquares,-0.4442300022429855,-0.7285636175018502,False,False,not judged
+held-out serving cell,M2 measured KV reads,L3 KV reads (H8),NonNegativeRelativeLeastSquares,-0.0410797872985047,0.06351493241021355,False,False,not judged
+held-out serving cell,M2 measured KV reads,L3 KV reads (H8),RelativeLeastSquares,-0.04920390087340887,0.06659882212799584,False,False,not judged
+held-out serving cell,M3 measured prefill + KV,M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,0.01793634557521817,-3.9092145771135733e-05,False,False,not judged
+held-out serving cell,M3 measured prefill + KV,M1 measured prefill (recompute incl.),RelativeLeastSquares,0.01793634557521373,-3.9092145776020715e-05,False,False,not judged
+held-out serving cell,M4 M3 with engine steps instead of batch-shared,M3 measured prefill + KV,NonNegativeRelativeLeastSquares,-0.08580236217981052,0.12731974220840825,False,False,not judged
+held-out serving cell,M4 M3 with engine steps instead of batch-shared,M3 measured prefill + KV,RelativeLeastSquares,-0.09900263879763416,0.0669852502459316,False,False,not judged

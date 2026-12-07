@@ -1,0 +1,20 @@
+# Override of config/analysis/energy_model.yaml for the maintainer's B0_serving_re_below_capacity (RQ2 serving beyond
+# the B0 grid; decisions register 2026-11-27). Use: energy-model --config-override
+#   config/analysis/energy_model_re_capacity.yaml --runs-root $MAIN_DATA_ROOT/outputs/runs --windows-only
+#   --output-dir data/energy_model/<date>_re_capacity
+# One BF16 cell: RE, JSON, bf16 KV, max_num_seqs 128 / max_num_batched_tokens 16384 (below the measured KV capacity of
+# Llama 70B and Qwen 35B, ~0.77-0.79 of their steady running count), Gemma 12B / Llama 70B / Qwen 35B, 7 reps,
+# post-fix. Compared with the post-fix 512 / 16384 RE cell of B0_serving_baseline_kv_masakha_re_postfix (same
+# generation) by scripts/re_below_capacity.py; windows only (one serving cell).
+studies:
+  - study: B0_serving_re_below_capacity
+    tasks: []
+    client_protocol: post
+    reason: >-
+      BF16 RE cell below KV capacity (no preemption): extends the serving lever beyond the B0 grid, where every
+      BF16 RE cell of Llama 70B and Qwen 35B preempts.
+    decided: 2026-11-27
+idle_power:
+  _target_: energy_ie_llm.analysis.energy_model.static_power.IdlePowerJsonReader
+  roots:
+    B0_serving_re_below_capacity: agent/outputs/analysis

@@ -1,0 +1,4 @@
+model,task,serving_cells,formats,cells,windows,studies,client_protocols
+gemma-4-12B-it,re,1,1,1,21,B0_serving_re_below_capacity,post
+llama-3-3-70B-it,re,1,1,1,21,B0_serving_re_below_capacity,post
+qwen-3.5-35B-A3B,re,1,1,1,21,B0_serving_re_below_capacity,post

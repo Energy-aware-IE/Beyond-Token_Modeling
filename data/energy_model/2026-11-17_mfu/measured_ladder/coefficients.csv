@@ -1,0 +1,241 @@
+rung,estimator,model,term,coefficient,unfitted
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,144.55711626748567,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.0693027722200738,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.043389430993674566,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,0.40408478321016533,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads,6.126751327220551e-05,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.028817185899112172,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.018557189041088606,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,4.310667580408623,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads,7.1865350496481845e-06,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,0.0,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.1836049032566056,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23228586776691504,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,27.02234339626622,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads,0.00015254566032394602,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,0.0,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.055391595784571965,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.014881489417408281,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,10.06188406683942,False
+L3 KV reads (H8),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,8.867588753543605e-06,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-12B-it,fixed,144.55711626750005,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06930277222007379,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.043389430993674545,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-12B-it,out_per_running,0.4040847832101632,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-12B-it,kv_reads,6.126751327220553e-05,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-E4B-it,fixed,-54.33995164553224,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.02839075827714329,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.018981643515203397,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-E4B-it,out_per_running,4.511145084277155,False
+L3 KV reads (H8),RelativeLeastSquares,gemma-4-E4B-it,kv_reads,6.953125822726684e-06,False
+L3 KV reads (H8),RelativeLeastSquares,llama-3-3-70B-it,fixed,-42.30494153669928,False
+L3 KV reads (H8),RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.1835301294075637,False
+L3 KV reads (H8),RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.23268649267057379,False
+L3 KV reads (H8),RelativeLeastSquares,llama-3-3-70B-it,out_per_running,27.067056132710597,False
+L3 KV reads (H8),RelativeLeastSquares,llama-3-3-70B-it,kv_reads,0.00015240231281463782,False
+L3 KV reads (H8),RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-78.7443099828793,False
+L3 KV reads (H8),RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.05052780469608384,False
+L3 KV reads (H8),RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.015058892944191287,False
+L3 KV reads (H8),RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,10.21009904631272,False
+L3 KV reads (H8),RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,1.0714321575350837e-05,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,146.62461762338393,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.07141601930000759,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,0.46446614970820227,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads,5.585758713033269e-05,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-12B-it,prefill_with_recompute,0.04352547388219663,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.028817185899112172,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,4.310667580408623,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads,7.1865350496481845e-06,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,gemma-4-E4B-it,prefill_with_recompute,0.018557189041088606,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,88.07426571291053,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.2226765482742513,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.8302751642697,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads,6.351779042945257e-05,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,llama-3-3-70B-it,prefill_with_recompute,0.235416634021235,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,0.0,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.05611866068790375,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,9.973714504963363,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,6.346314609866377e-06,False
+"L4c-a recompute as prefill, ours",NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,prefill_with_recompute,0.01492816499498977,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-12B-it,fixed,146.6246176233806,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.07141601930000759,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-12B-it,out_per_running,0.4644661497082088,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-12B-it,kv_reads,5.5857587130332746e-05,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-12B-it,prefill_with_recompute,0.043525473882196616,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-E4B-it,fixed,-54.33995164553224,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.028390758277143303,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-E4B-it,out_per_running,4.511145084277155,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-E4B-it,kv_reads,6.953125822726687e-06,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,gemma-4-E4B-it,prefill_with_recompute,0.018981643515203404,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,llama-3-3-70B-it,fixed,88.07426571288897,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.22267654827425107,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,llama-3-3-70B-it,out_per_running,26.83027516426972,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,llama-3-3-70B-it,kv_reads,6.35177904294526e-05,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,llama-3-3-70B-it,prefill_with_recompute,0.23541663402123497,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-72.82035044308084,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.05163403369010374,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,10.109946660810186,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,8.023470557935546e-06,False
+"L4c-a recompute as prefill, ours",RelativeLeastSquares,qwen-3.5-35B-A3B,prefill_with_recompute,0.015092556697522129,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,327.1188482012088,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.07889539386457739,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,0.48188803045651096,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,gemma-4-12B-it,kv_reads,4.9621408758641584e-05,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,gemma-4-12B-it,mfu_prefill_tokens,0.041297258361028495,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,22.045502713891853,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.030067694901574828,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,4.559740627896869,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,kv_reads,6.761397183552665e-06,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,gemma-4-E4B-it,mfu_prefill_tokens,0.017737238867128004,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,267.1141612126224,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.2233701676929193,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,27.03332606123231,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,kv_reads,6.667141492118015e-05,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,llama-3-3-70B-it,mfu_prefill_tokens,0.23238857186451273,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,44.13808285962525,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.055939505712639365,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,10.106748184392558,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,5.512706597657467e-06,False
+M1 measured prefill (recompute incl.),NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,mfu_prefill_tokens,0.01490634193296122,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,gemma-4-12B-it,fixed,327.1188482012152,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.0788953938645775,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,gemma-4-12B-it,out_per_running,0.4818880304565124,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,gemma-4-12B-it,kv_reads,4.9621408758641584e-05,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,gemma-4-12B-it,mfu_prefill_tokens,0.04129725836102848,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,gemma-4-E4B-it,fixed,22.045502713887448,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.030067694901574803,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,gemma-4-E4B-it,out_per_running,4.559740627896864,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,gemma-4-E4B-it,kv_reads,6.76139718355267e-06,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,gemma-4-E4B-it,mfu_prefill_tokens,0.01773723886712803,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,llama-3-3-70B-it,fixed,267.1141612125851,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.22337016769291923,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,llama-3-3-70B-it,out_per_running,27.033326061232287,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,llama-3-3-70B-it,kv_reads,6.667141492118007e-05,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,llama-3-3-70B-it,mfu_prefill_tokens,0.23238857186451284,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,44.13808285962839,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.05593950571263871,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,10.10674818439257,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,qwen-3.5-35B-A3B,kv_reads,5.512706597657787e-06,False
+M1 measured prefill (recompute incl.),RelativeLeastSquares,qwen-3.5-35B-A3B,mfu_prefill_tokens,0.014906341932961236,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,167.0385149794254,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06800156903327109,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.043167950834791496,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,0.3991615750053184,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,gemma-4-12B-it,mfu_decode_context,6.14535768317323e-05,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,0.0,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.02861394744782236,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.01858840423599385,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,4.315678747981723,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,mfu_decode_context,7.23448039986778e-06,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,2.431560146880485,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.1795979235130688,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.2316605513756555,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,27.202643260942953,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,mfu_decode_context,0.00015364291057504451,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,0.0,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.0547789758512485,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.01489397610201559,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,10.0516880196748,False
+M2 measured KV reads,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,mfu_decode_context,9.147668394050974e-06,False
+M2 measured KV reads,RelativeLeastSquares,gemma-4-12B-it,fixed,167.0385149794289,False
+M2 measured KV reads,RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.06800156903327124,False
+M2 measured KV reads,RelativeLeastSquares,gemma-4-12B-it,n_prompt_tokens_computed,0.04316795083479149,False
+M2 measured KV reads,RelativeLeastSquares,gemma-4-12B-it,out_per_running,0.39916157500532257,False
+M2 measured KV reads,RelativeLeastSquares,gemma-4-12B-it,mfu_decode_context,6.145357683173229e-05,False
+M2 measured KV reads,RelativeLeastSquares,gemma-4-E4B-it,fixed,-44.77103290137998,False
+M2 measured KV reads,RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.028328633723661498,False
+M2 measured KV reads,RelativeLeastSquares,gemma-4-E4B-it,n_prompt_tokens_computed,0.01893119161623835,False
+M2 measured KV reads,RelativeLeastSquares,gemma-4-E4B-it,out_per_running,4.484427792540971,False
+M2 measured KV reads,RelativeLeastSquares,gemma-4-E4B-it,mfu_decode_context,6.945924234123702e-06,False
+M2 measured KV reads,RelativeLeastSquares,llama-3-3-70B-it,fixed,2.4315601468026617,False
+M2 measured KV reads,RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.17959792351306877,False
+M2 measured KV reads,RelativeLeastSquares,llama-3-3-70B-it,n_prompt_tokens_computed,0.2316605513756553,False
+M2 measured KV reads,RelativeLeastSquares,llama-3-3-70B-it,out_per_running,27.202643260942956,False
+M2 measured KV reads,RelativeLeastSquares,llama-3-3-70B-it,mfu_decode_context,0.00015364291057504462,False
+M2 measured KV reads,RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-75.20963591367375,False
+M2 measured KV reads,RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.05014868372398462,False
+M2 measured KV reads,RelativeLeastSquares,qwen-3.5-35B-A3B,n_prompt_tokens_computed,0.015061107437461342,False
+M2 measured KV reads,RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,10.19768294742629,False
+M2 measured KV reads,RelativeLeastSquares,qwen-3.5-35B-A3B,mfu_decode_context,1.087565970849419e-05,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,345.65379902357705,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.07808387854716226,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,gemma-4-12B-it,out_per_running,0.5041866817948997,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,gemma-4-12B-it,mfu_prefill_tokens,0.041082486175838914,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,gemma-4-12B-it,mfu_decode_context,4.942678399099733e-05,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,29.15781795137242,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.03055065883029705,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,out_per_running,4.578601886132856,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,mfu_prefill_tokens,0.017628672425498502,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,mfu_decode_context,5.929870343231902e-06,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,286.9109476341999,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.2213994862526051,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,out_per_running,27.035180060178913,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,mfu_prefill_tokens,0.23193319804519763,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,mfu_decode_context,6.794300305595399e-05,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,49.72744285490832,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.05643684654928739,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,10.114103215093884,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,mfu_prefill_tokens,0.01488294217788188,False
+M3 measured prefill + KV,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,mfu_decode_context,5.209085923616022e-06,False
+M3 measured prefill + KV,RelativeLeastSquares,gemma-4-12B-it,fixed,345.6537990235874,False
+M3 measured prefill + KV,RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.07808387854716212,False
+M3 measured prefill + KV,RelativeLeastSquares,gemma-4-12B-it,out_per_running,0.5041866817948815,False
+M3 measured prefill + KV,RelativeLeastSquares,gemma-4-12B-it,mfu_prefill_tokens,0.041082486175838887,False
+M3 measured prefill + KV,RelativeLeastSquares,gemma-4-12B-it,mfu_decode_context,4.942678399099735e-05,False
+M3 measured prefill + KV,RelativeLeastSquares,gemma-4-E4B-it,fixed,29.15781795137081,False
+M3 measured prefill + KV,RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.030550658830296996,False
+M3 measured prefill + KV,RelativeLeastSquares,gemma-4-E4B-it,out_per_running,4.578601886132845,False
+M3 measured prefill + KV,RelativeLeastSquares,gemma-4-E4B-it,mfu_prefill_tokens,0.017628672425498513,False
+M3 measured prefill + KV,RelativeLeastSquares,gemma-4-E4B-it,mfu_decode_context,5.929870343231903e-06,False
+M3 measured prefill + KV,RelativeLeastSquares,llama-3-3-70B-it,fixed,286.9109476341877,False
+M3 measured prefill + KV,RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.22139948625260505,False
+M3 measured prefill + KV,RelativeLeastSquares,llama-3-3-70B-it,out_per_running,27.03518006017889,False
+M3 measured prefill + KV,RelativeLeastSquares,llama-3-3-70B-it,mfu_prefill_tokens,0.23193319804519769,False
+M3 measured prefill + KV,RelativeLeastSquares,llama-3-3-70B-it,mfu_decode_context,6.794300305595396e-05,False
+M3 measured prefill + KV,RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,49.72744285489321,False
+M3 measured prefill + KV,RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.056436846549287045,False
+M3 measured prefill + KV,RelativeLeastSquares,qwen-3.5-35B-A3B,out_per_running,10.114103215093918,False
+M3 measured prefill + KV,RelativeLeastSquares,qwen-3.5-35B-A3B,mfu_prefill_tokens,0.014882942177881902,False
+M3 measured prefill + KV,RelativeLeastSquares,qwen-3.5-35B-A3B,mfu_decode_context,5.209085923616198e-06,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,gemma-4-12B-it,fixed,316.54983827695287,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.07750249497464483,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,gemma-4-12B-it,mfu_steps,1.1339466950329589,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,gemma-4-12B-it,mfu_prefill_tokens,0.040936218510060705,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,gemma-4-12B-it,mfu_decode_context,4.77235995899599e-05,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,fixed,31.000772097408806,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.03348767894737479,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,mfu_steps,4.644144203130572,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,mfu_prefill_tokens,0.016548787753185194,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,gemma-4-E4B-it,mfu_decode_context,1.2929571197857788e-06,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,fixed,0.0,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.2351303567772691,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,mfu_steps,25.311319451055514,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,mfu_prefill_tokens,0.22142280530600383,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,llama-3-3-70B-it,mfu_decode_context,6.105652185829157e-05,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,fixed,0.0,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.06913755681682007,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,mfu_steps,8.136893585062166,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,mfu_prefill_tokens,0.014798882515229168,False
+M4 M3 with engine steps instead of batch-shared,NonNegativeRelativeLeastSquares,qwen-3.5-35B-A3B,mfu_decode_context,0.0,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,gemma-4-12B-it,fixed,316.5498382769576,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,gemma-4-12B-it,n_gen_tokens,0.07750249497464477,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,gemma-4-12B-it,mfu_steps,1.133946695032963,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,gemma-4-12B-it,mfu_prefill_tokens,0.04093621851006068,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,gemma-4-12B-it,mfu_decode_context,4.772359958995986e-05,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,gemma-4-E4B-it,fixed,31.000772097402496,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,gemma-4-E4B-it,n_gen_tokens,0.033487678947374776,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,gemma-4-E4B-it,mfu_steps,4.644144203130571,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,gemma-4-E4B-it,mfu_prefill_tokens,0.01654878775318521,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,gemma-4-E4B-it,mfu_decode_context,1.2929571197857771e-06,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,llama-3-3-70B-it,fixed,-255.50619971314433,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,llama-3-3-70B-it,n_gen_tokens,0.23513905715100772,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,llama-3-3-70B-it,mfu_steps,26.078834986406218,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,llama-3-3-70B-it,mfu_prefill_tokens,0.22342628476478935,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,llama-3-3-70B-it,mfu_decode_context,5.730206779834446e-05,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,qwen-3.5-35B-A3B,fixed,-86.31730096102017,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,qwen-3.5-35B-A3B,n_gen_tokens,0.06782827584544589,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,qwen-3.5-35B-A3B,mfu_steps,8.809808750479485,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,qwen-3.5-35B-A3B,mfu_prefill_tokens,0.014786841473960489,False
+M4 M3 with engine steps instead of batch-shared,RelativeLeastSquares,qwen-3.5-35B-A3B,mfu_decode_context,-2.280990081240697e-06,False

@@ -1,0 +1,16 @@
+model,task,serving_cells,formats,cells,windows,studies,client_protocols
+gemma-4-12B-it,ee,1,1,1,6,P1_short_pilot,post
+gemma-4-12B-it,masakha,1,1,1,84,P1_short_pilot,post
+gemma-4-12B-it,ner,1,1,1,60,P1_short_pilot,post
+gemma-4-12B-it,re,1,1,1,6,P1_short_pilot,post
+gemma-4-E4B-it,ee,1,1,1,6,P1_short_pilot,post
+gemma-4-E4B-it,masakha,1,1,1,84,P1_short_pilot,post
+gemma-4-E4B-it,re,1,1,1,6,P1_short_pilot,post
+llama-3-3-70B-it,ee,1,1,1,6,P1_short_pilot,post
+llama-3-3-70B-it,masakha,1,1,1,84,P1_short_pilot,post
+llama-3-3-70B-it,ner,1,1,1,60,P1_short_pilot,post
+llama-3-3-70B-it,re,1,1,1,6,P1_short_pilot,post
+qwen-3.5-35B-A3B,ee,1,1,1,6,P1_short_pilot,post
+qwen-3.5-35B-A3B,masakha,1,1,1,84,P1_short_pilot,post
+qwen-3.5-35B-A3B,ner,1,1,1,60,P1_short_pilot,post
+qwen-3.5-35B-A3B,re,1,1,1,6,P1_short_pilot,post

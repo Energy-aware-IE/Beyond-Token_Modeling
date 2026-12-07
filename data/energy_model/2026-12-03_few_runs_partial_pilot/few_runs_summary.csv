@@ -1,0 +1,16 @@
+evaluation,scenario,unit,n_cells,mean_cell_ape,low,high,reference,delta,delta_low,delta_high,draws,used_share,skipped_splits
+"own task, 2 settings x 1 rep",measured inputs,LLM x task,132,2.077238380213737,1.659741912132437,2.527058443506227,measured inputs,0.0,0.0,0.0,20,1.0,0.0
+"own task, 2 settings, 1 languages",measured inputs,LLM x task,132,3.705709803578507,2.8409415524005386,4.729326793434848,measured inputs,0.0,0.0,0.0,20,0.5414054174299489,0.0
+"own task, 2 settings, 2 languages",measured inputs,LLM x task,132,2.4608149194657924,2.041683620373997,2.9016660974939086,measured inputs,0.0,0.0,0.0,20,0.5859904279237778,0.0
+"own task, 2 settings, 3 languages",measured inputs,LLM x task,132,2.2431566037684876,1.847214386048033,2.63415881692581,measured inputs,0.0,0.0,0.0,20,0.6284595214909258,0.0
+"own task, 2 settings, 5 languages",measured inputs,LLM x task,132,2.1424823592324187,1.7620542066147695,2.5400661836408087,measured inputs,0.0,0.0,0.0,20,0.7113261061555355,0.0
+"own task, 2 settings x 1 rep",own runs' cache share,LLM x task,132,3.954232742813512,2.842192795801308,5.204864159564341,own runs' cache share,0.0,0.0,0.0,20,1.0,0.0
+"own task, 2 settings, 1 languages",own runs' cache share,LLM x task,132,7.549233488252813,5.028943293151923,10.54078346333865,own runs' cache share,0.0,0.0,0.0,20,0.5414054174299489,0.0
+"own task, 2 settings, 2 languages",own runs' cache share,LLM x task,132,6.033866309530765,4.264920172303569,8.169185193205271,own runs' cache share,0.0,0.0,0.0,20,0.5859904279237778,0.0
+"own task, 2 settings, 3 languages",own runs' cache share,LLM x task,132,5.760165890639149,4.0637243860477525,7.711906279080685,own runs' cache share,0.0,0.0,0.0,20,0.6284595214909258,0.0
+"own task, 2 settings, 5 languages",own runs' cache share,LLM x task,132,5.288547692119086,3.8772281342417534,6.9184875901011615,own runs' cache share,0.0,0.0,0.0,20,0.7113261061555355,0.0
+"own task, 2 settings x 1 rep","pilot, corrected cache share",LLM x task,132,5.008240930986787,3.9951755781916125,6.087328698192182,"pilot, corrected cache share",0.0,0.0,0.0,20,1.0,0.0
+"own task, 2 settings, 1 languages","pilot, corrected cache share",LLM x task,132,6.473304310060396,5.61410278616349,7.385768879811734,"pilot, corrected cache share",0.0,0.0,0.0,20,0.5414054174299489,0.0
+"own task, 2 settings, 2 languages","pilot, corrected cache share",LLM x task,132,5.400524673563844,4.540786456194712,6.332295022756505,"pilot, corrected cache share",0.0,0.0,0.0,20,0.5859904279237778,0.0
+"own task, 2 settings, 3 languages","pilot, corrected cache share",LLM x task,132,5.081706417057008,4.135995414477478,6.094228349716356,"pilot, corrected cache share",0.0,0.0,0.0,20,0.6284595214909258,0.0
+"own task, 2 settings, 5 languages","pilot, corrected cache share",LLM x task,132,5.220079811681566,4.196472314594432,6.340947011402135,"pilot, corrected cache share",0.0,0.0,0.0,20,0.7113261061555355,0.0

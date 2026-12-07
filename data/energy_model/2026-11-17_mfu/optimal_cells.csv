@@ -1,0 +1,17 @@
+model,task,file_type,decoding,study,n_cells,energy_best_cell,time_best_cell,same_cell,energy_penalty_of_time_best_pct,time_penalty_of_energy_best_pct,energy_saving_vs_reference_pct
+gemma-4-12B-it,ee,json,none,B2_mfu_counters,9,768/32768,768/16384,False,0.9885288406709325,0.5330044874974016,-1.3445031255455375
+gemma-4-12B-it,masakha,json,none,B2_mfu_counters,9,512/32768,512/32768,True,0.0,0.0,-0.6775202496764998
+gemma-4-12B-it,ner,json,none,B2_mfu_counters,9,768/8192,512/16384,False,1.71026039401585,1.519126471176957,-1.681502325714701
+gemma-4-12B-it,re,json,none,B2_mfu_counters,9,256/16384,256/32768,False,0.8450646299702047,0.7604128475294791,-10.554981695206179
+gemma-4-E4B-it,ee,json,none,B2_mfu_counters,9,768/16384,512/32768,False,0.9616846121178968,0.8518333144693191,-2.487348152880964
+gemma-4-E4B-it,masakha,json,none,B2_mfu_counters,9,512/16384,512/8192,False,2.083207475725457,1.7000845136502685,0.0
+gemma-4-E4B-it,ner,json,none,B2_mfu_counters,9,768/16384,768/16384,True,0.0,0.0,-5.6908864241745905
+gemma-4-E4B-it,re,json,none,B2_mfu_counters,9,768/16384,512/8192,False,0.6378560461681948,1.951446936234813,-2.4861455466338667
+llama-3-3-70B-it,ee,json,none,B2_mfu_counters,9,768/8192,768/8192,True,0.0,0.0,-0.009266919163963827
+llama-3-3-70B-it,masakha,json,none,B2_mfu_counters,9,768/32768,768/16384,False,1.3857057952948004,0.30270377504169055,-1.5629335688486456
+llama-3-3-70B-it,ner,json,none,B2_mfu_counters,9,768/8192,768/16384,False,0.32388942986545377,0.11851987667188535,-2.374096416345528
+llama-3-3-70B-it,re,json,none,B2_mfu_counters,9,256/8192,256/8192,True,0.0,0.0,-2.4988822724313464
+qwen-3.5-35B-A3B,ee,json,none,B2_mfu_counters,6,512/16384,256/16384,False,2.6241917101172074,0.10517159650251795,0.0
+qwen-3.5-35B-A3B,masakha,json,none,B2_mfu_counters,6,256/8192,256/8192,True,0.0,0.0,-1.7610186162573593
+qwen-3.5-35B-A3B,ner,json,none,B2_mfu_counters,6,256/16384,256/8192,False,0.9415772884496576,1.9298649883783048,-0.8674387429097208
+qwen-3.5-35B-A3B,re,json,none,B2_mfu_counters,6,256/8192,256/8192,True,0.0,0.0,-3.657001505888835

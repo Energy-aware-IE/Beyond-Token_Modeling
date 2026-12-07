@@ -1,0 +1,9 @@
+{
+  "runs": "92e276d6085381c438e3c67acdd8fbb2d32102d536931e8e05cbb69c2eda533c",
+  "runs_root": "<DATA_ROOT>/outputs/runs",
+  "sampler": "first_n",
+  "seeds": [
+    0
+  ],
+  "size": 50
+}
