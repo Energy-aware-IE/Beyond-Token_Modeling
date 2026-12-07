@@ -1,0 +1,5 @@
+model,task,group,n_requests,n_prompt_tokens,pilot_t_out,pilot_t_out_sq,cached_share
+gemma-4-12B-it,ee,en,924,776747.0,16.24,364.16,0.7833284196784797
+gemma-4-E4B-it,ee,en,924,773051.0,18.26,425.62,0.7899297717744366
+llama-3-3-70B-it,ee,en,924,763501.0,19.56,447.56,0.7959963379222817
+qwen-3.5-35B-A3B,ee,en,924,787119.0,19.56,489.36,0.0
